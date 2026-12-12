@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MBN-Bil AB, bilverkstad och bilhall i Torsby: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för MBN-Bil AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --asphalt:#1d2126; --board:#15181c; --cell:#23272d; --signal:#c4441a; --signal-dk:#9c3410;
+    --paper:#f2f3f1; --white:#fff; --ink:#1d2126; --steel:#5b646e; --line:#d5d9dc;
+    --plate:#0a3a8c; --go:#3fbf6f; --stop:#e5531a;
+    --cond:"Saira Condensed", "Arial Narrow", sans-serif; --sans:"Saira", "Segoe UI", sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--sans); color:var(--ink); background:var(--paper); overflow-x:hidden; }
+  ::selection { background:var(--signal); color:#fff; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline:2px solid var(--signal); outline-offset:3px; border-radius:3px; }
+  h1, h2, h3 { margin:0; font-family:var(--cond); font-weight:800; line-height:.95; text-wrap:balance; }
+  p { margin:0; }
+  h1, h2, h3, p, blockquote, dd, li { overflow-wrap:break-word; hyphens:auto; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .pv { background:var(--asphalt); color:#c9cfd5; font-size:13.5px; text-align:center; padding:8px 16px; border-bottom:3px solid var(--signal); }
+
+  header { position:sticky; top:0; z-index:30; background:var(--paper); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; line-height:1; }
+  .brand b { font-family:var(--cond); font-weight:800; font-size:32px; letter-spacing:.01em; }
+  .brand b i { font-style:normal; color:var(--signal); }
+  .brand span { display:block; font-size:12.5px; color:var(--steel); margin-top:3px; }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--steel); }
+  nav a:hover { color:var(--ink); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; padding:12px 22px; border-radius:4px; font:600 15.5px var(--sans); text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-sig { background:var(--signal); color:#fff; }
+  .btn-sig:hover { background:var(--signal-dk); color:#fff; }
+  .btn-line { border-color:var(--ink); color:var(--ink); }
+  .btn-line:hover { background:var(--ink); color:#fff; }
+  nav .btn { min-height:42px; padding:8px 16px; color:#fff; }
+
+  .hero { padding:72px 0 88px; }
+  .hero .wrap { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .hero h1 { font-size:clamp(56px,7.8vw,112px); text-transform:none; letter-spacing:-.01em; }
+  .hero .lede { font-size:19px; color:var(--steel); max-width:44ch; margin:24px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  /* Signature moment: a split-flap board that flips to show what is open right now */
+  .board { background:var(--board); border-radius:10px; padding:24px 22px 20px; color:#e9ecef; box-shadow:0 18px 40px -18px rgba(21,24,28,.55); }
+  .board-top { display:flex; justify-content:space-between; align-items:baseline; font-size:13.5px; color:#9aa3ad; margin-bottom:16px; }
+  .board-top time { font-family:var(--cond); font-weight:700; font-size:22px; color:#fff; font-variant-numeric:tabular-nums; }
+  .line { padding:14px 0; border-top:1px solid #2c3138; }
+  .line h2 { font-family:var(--sans); font-weight:500; font-size:14px; color:#9aa3ad; margin-bottom:8px; }
+  .flaps { display:flex; flex-wrap:wrap; gap:3px; }
+  .flap { position:relative; display:inline-grid; place-items:center; width:30px; height:42px; background:var(--cell); border-radius:3px; font:700 26px/1 var(--cond); color:#fff; overflow:hidden; }
+  .flap::after { content:""; position:absolute; left:0; right:0; top:50%; height:1px; background:#0d0f12; }
+  .flap.sp { background:transparent; width:12px; }
+  .flap.go { color:var(--go); }
+  .flap.stop { color:#ff7a45; }
+  .flap.tick { animation:tick .07s linear; }
+  @keyframes tick { 0% { transform:scaleY(.6); } 100% { transform:scaleY(1); } }
+  .line p { margin-top:8px; font-size:15px; color:#c9cfd5; font-variant-numeric:tabular-nums; }
+
+  section { padding:96px 0; }
+  .head { display:flex; justify-content:space-between; align-items:end; gap:40px; margin-bottom:44px; flex-wrap:wrap; }
+  .head h2 { font-size:clamp(46px,5.6vw,76px); }
+  .head p { color:var(--steel); font-size:18px; max-width:46ch; }
+
+  .depts { display:grid; grid-template-columns:repeat(3,1fr); border-top:3px solid var(--ink); }
+  .dept { padding:28px 28px 32px 0; border-bottom:1px solid var(--line); }
+  .dept:not(:nth-child(3n+1)) { padding-left:28px; border-left:1px solid var(--line); }
+  .dept h3 { font-size:34px; margin-bottom:10px; }
+  .dept p { color:var(--steel); }
+  .partners { margin-top:36px; display:flex; flex-wrap:wrap; gap:10px 28px; font-size:16px; color:var(--steel); }
+  .partners b { color:var(--ink); font-weight:600; }
+
+  .book { background:var(--asphalt); color:#e9ecef; }
+  .book .wrap { display:grid; grid-template-columns:.85fr 1.15fr; gap:64px; align-items:start; }
+  .book h2 { font-size:clamp(46px,5.6vw,76px); color:#fff; }
+  .book .lede { color:#b7bfc7; font-size:18px; margin:18px 0 30px; max-width:40ch; }
+  .people { list-style:none; margin:0; padding:0; }
+  .people li { display:flex; justify-content:space-between; gap:16px; padding:14px 0; border-top:1px solid #343a42; flex-wrap:wrap; }
+  .people span { color:#9aa3ad; font-size:14.5px; display:block; }
+  .people a { color:#fff; font-weight:600; font-variant-numeric:tabular-nums; }
+
+  form { background:var(--white); color:var(--ink); border-radius:10px; padding:30px; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  form .full { grid-column:1 / -1; }
+  label { display:grid; gap:6px; font-size:14.5px; font-weight:500; color:var(--steel); }
+  input, select, textarea { font:16px var(--sans); color:var(--ink); background:var(--white); border:1.5px solid #c3c9ce; border-radius:4px; padding:12px 13px; width:100%; }
+  textarea { min-height:100px; resize:vertical; }
+  .plate { display:flex; border:2px solid var(--ink); border-radius:6px; overflow:hidden; background:#fff; }
+  .plate i { display:grid; place-items:center; width:38px; background:var(--plate); color:#fff; font:700 13px var(--sans); font-style:normal; flex:none; }
+  .plate input { border:0; border-radius:0; font:700 26px var(--cond); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; }
+  fieldset { border:0; margin:0; padding:0; }
+  legend { font-size:14.5px; font-weight:500; color:var(--steel); margin-bottom:8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips label { display:inline-flex; align-items:center; gap:8px; border:1.5px solid #c3c9ce; border-radius:999px; padding:9px 15px; color:var(--ink); cursor:pointer; }
+  .chips input { width:auto; accent-color:var(--signal); }
+  .sent { display:none; background:#e4f4ea; color:#1f6b3d; border-radius:6px; padding:12px 14px; font-weight:500; }
+  form.is-sent .sent { display:block; }
+  .note { font-size:13.5px; color:var(--steel); }
+
+  .visit .wrap { display:grid; grid-template-columns:1fr 1fr; gap:64px; }
+  .visit h2 { font-size:clamp(46px,5.6vw,76px); }
+  .visit address { font-style:normal; font-size:19px; line-height:1.85; margin-top:20px; }
+  .visit .norge { margin-top:24px; color:var(--steel); max-width:46ch; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-family:var(--cond); font-weight:800; font-size:34px; padding-bottom:8px; }
+  th, td { text-align:left; padding:14px 0; border-bottom:1px solid var(--line); font-weight:400; vertical-align:top; }
+  th { font-weight:600; width:42%; }
+  td small { display:block; color:var(--steel); font-size:14.5px; }
+
+  .foot { background:var(--board); color:#9aa3ad; font-size:14px; padding:28px 0 34px; }
+  .foot .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  .foot a { color:#e9ecef; }
+
+  .ring { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .book .wrap, .visit .wrap { grid-template-columns:1fr; gap:40px; }
+    .depts { grid-template-columns:1fr 1fr; }
+    .dept { padding:24px 0 28px !important; border-left:0 !important; }
+    .dept:nth-child(2n) { padding-left:24px !important; border-left:1px solid var(--line) !important; }
+  }
+  @media (max-width:760px) {
+    body { font-size:16px; padding-bottom:74px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    section { padding:68px 0; }
+    .hero { padding:44px 0 64px; }
+    .depts { grid-template-columns:1fr; }
+    .dept:nth-child(2n) { padding-left:0 !important; border-left:0 !important; }
+    form { grid-template-columns:1fr; padding:22px; }
+    .flap { width:22px; height:32px; font-size:20px; }
+    .flap.sp { width:8px; }
+    .ring { display:grid; grid-template-columns:1.3fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:40; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(242,243,241,.97); border-top:1px solid var(--line); }
+    .ring .btn { min-height:50px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="pv" role="note">Förhandsvisning gjord av AppMend för MBN-Bil AB. Detta är inte den officiella hemsidan.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><b>MBN<i>-</i>Bil</b><span>Södra Industrigatan 7, Torsby</span></a>
+    <nav aria-label="Huvudmeny">
+      <a href="#verksamhet">Verkstad &amp; bilhall</a>
+      <a href="#boka">Boka service</a>
+      <a href="#hitta">Öppettider</a>
+      <a class="btn btn-sig" href="tel:+4656014484">Ring 0560-144 84</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Bilverkstad och bilhall i Torsby.</h1>
+        <p class="lede">Välkommen till ett lättskött och tryggt bilägande. MBN-Bil är en fullserviceanläggning: nya och begagnade bilar, service, skadeverkstad, däck och rekond under samma tak.</p>
+        <div class="row">
+          <a class="btn btn-sig" href="#boka">Boka service</a>
+          <a class="btn btn-line" href="tel:+4656014484">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Ring växeln</a>
+        </div>
+      </div>
+      <div class="board" aria-live="polite">
+        <div class="board-top"><span>Just nu hos MBN-Bil</span><time id="clock">--.--</time></div>
+        <div class="line">
+          <h2>Verkstad</h2>
+          <div class="flaps" id="f-verkstad" aria-label="Verkstad"></div>
+          <p id="s-verkstad">Mån–fre 07.00–16.30</p>
+        </div>
+        <div class="line">
+          <h2>Försäljning</h2>
+          <div class="flaps" id="f-salj" aria-label="Försäljning"></div>
+          <p id="s-salj">Mån–fre 09.00–18.00. Övriga tider efter överenskommelse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="verksamhet" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2>Allt för bilen, på ett ställe</h2>
+        <p>Auktoriserade för KGM och anslutna till Autoexperten och Euromaster.</p>
+      </div>
+      <div class="depts">
+        <div class="dept"><h3>Nya &amp; begagnade bilar</h3><p>Försäljning av nya och begagnade fordon, även transport- och företagsbilar. Hittar du inte bilen du söker, letar vi upp den åt dig.</p></div>
+        <div class="dept"><h3>Serviceverkstad</h3><p>Service och mekaniska reparationer på i princip alla bilmärken. Auktoriserade för KGM och för AC, och service registreras digitalt eller i serviceboken.</p></div>
+        <div class="dept"><h3>Skadeverkstad</h3><p>Plåt- och skadereparationer och lackering, oavsett bilmärke. Vi byter vindrutor och lagar stenskott.</p></div>
+        <div class="dept"><h3>Däck</h3><p>Däck och däckbyte genom vårt samarbete med Euromaster.</p></div>
+        <div class="dept"><h3>Reservdelar &amp; tillbehör</h3><p>Butik med reservdelar och tillbehör till din bil.</p></div>
+        <div class="dept"><h3>Rekond &amp; uthyrning</h3><p>Rekond, tvätt och städ. Vi hyr också ut bilar.</p></div>
+      </div>
+      <div class="partners"><span><b>KGM</b> auktoriserad verkstad</span><span><b>Autoexperten</b> ansluten</span><span><b>Euromaster</b> däckpartner</span></div>
+    </div>
+  </section>
+
+  <section class="book" id="boka">
+    <div class="wrap">
+      <div>
+        <h2>Boka service</h2>
+        <p class="lede">Fyll i uppgifterna så kontaktar vi dig och bekräftar bokningen. Du kan också ringa någon av oss direkt.</p>
+        <ul class="people">
+          <li><div>Mats Andersson<span>Servicerådgivare</span></div><a href="tel:+4656014499">0560-144 99</a></li>
+          <li><div>Stefan Olsson<span>Servicerådgivare</span></div><a href="tel:+46560765029">0560-76 50 29</a></li>
+          <li><div>Moa Schröder<span>Verkstad</span></div><a href="tel:+4656014460">0560-144 60</a></li>
+          <li><div>Andreas Frykestam<span>Försäljning, även utanför öppettid</span></div><a href="tel:+46724536710">072-453 67 10</a></li>
+        </ul>
+      </div>
+      <form id="service" novalidate>
+        <label class="full">Registreringsnummer
+          <span class="plate"><i aria-hidden="true">S</i><input name="regnr" maxlength="7" autocomplete="off" placeholder="ABC 123" aria-label="Registreringsnummer"></span>
+        </label>
+        <label>Namn <input name="namn" autocomplete="name"></label>
+        <label>Telefon <input name="tel" type="tel" autocomplete="tel"></label>
+        <label>E-post <input name="epost" type="email" autocomplete="email"></label>
+        <label>Bilmärke och modell <input name="modell"></label>
+        <label>Årsmodell <input name="ar" inputmode="numeric"></label>
+        <label>Mätarställning (km) <input name="km" inputmode="numeric"></label>
+        <fieldset class="full">
+          <legend>Typ av service</legend>
+          <div class="chips">
+            <label><input type="radio" name="typ" value="service" checked> Service</label>
+            <label><input type="radio" name="typ" value="reparation"> Reparation</label>
+            <label><input type="radio" name="typ" value="montering"> Montering</label>
+            <label><input type="radio" name="typ" value="skada"> Skadeverkstad</label>
+          </div>
+        </fieldset>
+        <label class="full">Meddelande <textarea name="meddelande"></textarea></label>
+        <button class="btn btn-sig full" type="submit">Skicka bokningsförfrågan</button>
+        <p class="sent full" role="status">Det här är en förhandsvisning, så inget skickades. På den riktiga sidan hamnar förfrågan direkt hos verkstaden.</p>
+        <p class="note full">Förhandsvisning: formuläret skickar ingenting.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="visit" id="hitta">
+    <div class="wrap">
+      <div>
+        <h2>Hitta hit</h2>
+        <address>
+          MBN-Bil AB<br>
+          Södra Industrigatan 7, 685 34 Torsby<br>
+          Växel <a href="tel:+4656014484">0560-144 84</a><br>
+          <a href="mailto:info@mbnbil.se">info@mbnbil.se</a>
+        </address>
+        <p class="norge"><b>Kunder från Norge:</b> vi ligger bara 35 km från gränsen, 8 mil från Kongsvinger och 17 mil från Oslo. Många norska kunder kommer tillbaka till oss för service. Välkomna!</p>
+      </div>
+      <table>
+        <caption>Öppettider</caption>
+        <tr data-dept="verkstad"><th>Verkstad</th><td>Mån–fre 07.00–16.30</td></tr>
+        <tr data-dept="salj"><th>Försäljning</th><td>Mån–fre 09.00–18.00<small>Övriga tider efter överenskommelse med Andreas Frykestam, 072-453 67 10.</small></td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>MBN-Bil AB, Södra Industrigatan 7, 685 34 Torsby</span>
+    <span>Förhandsvisning av AppMend. Innehållet är hämtat från <a href="https://mbnbil.se" rel="nofollow">mbnbil.se</a>.</span>
+  </div>
+</footer>
+
+<div class="ring">
+  <a class="btn btn-sig" href="tel:+4656014484">Ring 0560-144 84</a>
+  <a class="btn btn-line" href="#boka">Boka</a>
+</div>
+
+<script>
+  (function () {
+    var hours = { verkstad:[7*60, 16*60+30], salj:[9*60, 18*60] };
+    var days = ['sön','mån','tis','ons','tor','fre','lör'];
+    var now = new Date(), d = now.getDay(), m = now.getHours()*60 + now.getMinutes();
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    document.getElementById('clock').textContent = days[d] + ' ' + pad(now.getHours()) + '.' + pad(now.getMinutes());
+
+    function status(key) {
+      var h = hours[key], weekday = d >= 1 && d <= 5;
+      var fmt = function (x) { return pad(Math.floor(x/60)) + '.' + pad(x%60); };
+      if (weekday && m >= h[0] && m < h[1]) return { txt:'ÖPPET', cls:'go', sub:'Öppet till ' + fmt(h[1]) + ' i dag.' };
+      var next = (weekday && m < h[0]) ? 'i dag' : (d >= 5 || d === 0 ? 'på måndag' : 'i morgon');
+      return { txt:'STÄNGT', cls:'stop', sub:'Öppnar ' + next + ' kl. ' + fmt(h[0]) + '.' };
+    }
+
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var abc = 'ABCDEFGHIJKLMNOPRSTUVÄÖ0123456789';
+    function build(el, s) {
+      el.setAttribute('aria-label', el.getAttribute('aria-label') + ': ' + s.txt.toLowerCase());
+      s.txt.split('').forEach(function (ch, i) {
+        var c = document.createElement('span');
+        c.className = 'flap' + (ch === ' ' ? ' sp' : '');
+        c.setAttribute('aria-hidden', 'true');
+        el.appendChild(c);
+        if (ch === ' ') return;
+        if (reduce) { c.textContent = ch; c.classList.add(s.cls); return; }
+        var turns = 6 + i * 2, n = 0;
+        var t = setInterval(function () {
+          c.classList.remove('tick'); void c.offsetWidth; c.classList.add('tick');
+          if (++n >= turns) { clearInterval(t); c.textContent = ch; c.classList.add(s.cls); return; }
+          c.textContent = abc[Math.floor(Math.random() * abc.length)];
+        }, 55);
+      });
+    }
+    ['verkstad','salj'].forEach(function (k) {
+      var s = status(k);
+      build(document.getElementById('f-' + k), s);
+      var p = document.getElementById('s-' + k);
+      p.textContent = s.sub + ' ' + p.textContent;
+    });
+
+    document.getElementById('service').addEventListener('submit', function (e) {
+      e.preventDefault();
+      this.classList.add('is-sent');
+    });
+  })();
+</script>
+</body>
+</html>

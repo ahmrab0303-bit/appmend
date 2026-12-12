@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sävsjö Rörtjänst AB, VVS i Sävsjö: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för Sävsjö Rörtjänst AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lake:#1d4e89; --lake-dk:#163d6c; --deep:#10263f; --porcelain:#f1f5f8; --white:#fff;
+    --grout:#d4dee7; --ink:#10263f; --muted:#4d6077; --heat:#c9412a; --water:#5d9bd6;
+    --sans:"Familjen Grotesk", "Segoe UI", sans-serif; --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--sans); color:var(--ink); background:var(--porcelain); overflow-x:hidden; }
+  ::selection { background:var(--water); color:#fff; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:2px solid var(--lake); outline-offset:3px; border-radius:4px; }
+  h1, h2, h3 { margin:0; font-weight:700; line-height:1; text-wrap:balance; letter-spacing:-.025em; }
+  p { margin:0; }
+  h1, h2, h3, p, blockquote, dd, li { overflow-wrap:break-word; hyphens:auto; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 28px; }
+
+  .pv { background:var(--deep); color:#c5d3e2; font-size:13.5px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:30; background:rgba(241,245,248,.96); border-bottom:1px solid var(--grout); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; display:flex; align-items:center; gap:11px; }
+  .brand svg { width:34px; height:34px; flex:none; }
+  .brand b { display:block; font-size:21px; line-height:1; letter-spacing:-.02em; }
+  .brand span { font-size:12.5px; color:var(--muted); }
+  nav { display:flex; align-items:center; gap:26px; font-size:15.5px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; padding:12px 22px; border-radius:8px; font:600 16px var(--sans); text-decoration:none; border:1.5px solid transparent; cursor:pointer; transition:background .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-lake { background:var(--lake); color:#fff; }
+  .btn-lake:hover { background:var(--lake-dk); color:#fff; }
+  .btn-line { border-color:var(--lake); color:var(--lake); }
+  .btn-line:hover { background:var(--lake); color:#fff; }
+  nav .btn { min-height:42px; padding:8px 16px; }
+
+  .hero { padding:72px 0 88px; }
+  .hero .wrap { display:grid; grid-template-columns:1.15fr .85fr; gap:56px; align-items:center; }
+  .hero h1 { font-size:clamp(48px,6.8vw,94px); }
+  .hero .lede { font-size:20px; color:var(--muted); max-width:44ch; margin:24px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  /* Signature moment: water rises up a tiled bathroom wall and settles at the 1965 mark */
+  .wall { width:100%; height:auto; display:block; border-radius:6px; }
+  .water { transform-box:fill-box; transform:translateY(100%); animation:rise 2.4s var(--ease) .3s forwards; }
+  .wave { animation:sway 2.6s ease-in-out .3s 2 alternate; }
+  .mark { opacity:0; animation:show .6s var(--ease) 2.4s forwards; }
+  @keyframes rise { to { transform:translateY(0); } }
+  @keyframes sway { to { transform:translateX(-60px); } }
+  @keyframes show { to { opacity:1; } }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(40px,5vw,64px); }
+  .head p { color:var(--muted); font-size:18px; max-width:48ch; }
+
+  .svc { display:grid; grid-template-columns:1fr 1fr; border-top:2px solid var(--ink); }
+  .svc div { padding:30px 32px 34px 0; border-bottom:1px solid var(--grout); }
+  .svc div:nth-child(2n) { padding:30px 0 34px 32px; border-left:1px solid var(--grout); }
+  .svc h3 { font-size:32px; margin-bottom:10px; }
+  .svc p { color:var(--muted); max-width:46ch; }
+  .svc .heat h3 { color:var(--heat); }
+
+  .thermia { background:var(--deep); color:#dbe5f0; }
+  .thermia .wrap { display:grid; grid-template-columns:auto 1fr; gap:64px; align-items:center; }
+  .thermia .yr { font-size:clamp(90px,14vw,190px); font-weight:700; line-height:.85; color:#fff; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+  .thermia h2 { font-size:clamp(32px,3.6vw,46px); color:#fff; margin-bottom:16px; }
+  .thermia p { color:#b3c4d7; font-size:18px; max-width:56ch; }
+
+  .trust dl { margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--grout); }
+  .trust dl div { padding:26px 28px 30px 0; border-bottom:1px solid var(--grout); }
+  .trust dt { font-weight:700; font-size:21px; margin-bottom:6px; }
+  .trust dd { margin:0; color:var(--muted); font-size:16px; max-width:36ch; }
+
+  .show { background:var(--white); border-block:1px solid var(--grout); }
+  .show .wrap { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .show h2 { font-size:clamp(40px,5vw,64px); }
+  .show p { color:var(--muted); font-size:18px; margin-top:16px; max-width:48ch; }
+  .brands { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+  .brands span { border:1.5px solid var(--grout); border-radius:999px; padding:8px 16px; font-weight:600; }
+  .team { list-style:none; margin:0; padding:0; }
+  .team li { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 0; border-bottom:1px solid var(--grout); flex-wrap:wrap; }
+  .team b { display:block; font-size:20px; }
+  .team span { color:var(--muted); font-size:15px; }
+  .team a { font-weight:600; color:var(--lake); font-variant-numeric:tabular-nums; }
+
+  .contact .wrap { display:grid; grid-template-columns:1fr 1fr; gap:72px; }
+  .contact h2 { font-size:clamp(40px,5vw,64px); }
+  .contact address { font-style:normal; font-size:19px; line-height:1.85; margin:22px 0 34px; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-weight:700; font-size:26px; padding-bottom:6px; letter-spacing:-.02em; }
+  th, td { text-align:left; padding:12px 0; border-bottom:1px solid var(--grout); font-weight:400; }
+  th { font-weight:600; }
+  .xmas { margin-top:28px; background:var(--white); border:1px solid var(--grout); border-radius:10px; padding:20px 22px; }
+  .xmas h3 { font-size:19px; margin-bottom:8px; letter-spacing:-.01em; }
+  .xmas p { color:var(--muted); font-size:15.5px; }
+  form { background:var(--white); border:1px solid var(--grout); border-radius:12px; padding:30px; display:grid; gap:16px; align-self:start; }
+  form h3 { font-size:28px; }
+  label { display:grid; gap:6px; font-size:14.5px; font-weight:600; color:var(--muted); }
+  input, textarea { font:16px var(--sans); color:var(--ink); background:#fff; border:1.5px solid #bfccd8; border-radius:8px; padding:12px 13px; width:100%; }
+  textarea { min-height:110px; resize:vertical; }
+  .sent { display:none; background:#e3eefa; color:var(--lake-dk); border-radius:8px; padding:12px 14px; font-weight:600; }
+  form.is-sent .sent { display:block; }
+  .note { font-size:13.5px; color:var(--muted); }
+
+  .foot { background:var(--deep); color:#9fb2c7; font-size:14px; padding:28px 0 34px; }
+  .foot .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  .foot a { color:#fff; }
+
+  .ring { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .show .wrap, .contact .wrap { grid-template-columns:1fr; gap:36px; }
+    .wall { max-width:460px; }
+    .thermia .wrap { grid-template-columns:1fr; gap:20px; }
+    .trust dl { grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:760px) {
+    body { font-size:16px; padding-bottom:74px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    section { padding:68px 0; }
+    .hero { padding:44px 0 64px; }
+    .hero .lede { font-size:18px; }
+    .svc { grid-template-columns:1fr; }
+    .svc div, .svc div:nth-child(2n) { padding:24px 0 28px; border-left:0; }
+    .trust dl { grid-template-columns:1fr; }
+    form { padding:22px; }
+    .ring { display:grid; grid-template-columns:1.3fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:40; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(241,245,248,.97); border-top:1px solid var(--grout); }
+    .ring .btn { min-height:50px; padding:10px 12px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    .water { transform:none; }
+    .mark { opacity:1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="pv" role="note">Förhandsvisning gjord av AppMend för Sävsjö Rörtjänst AB. Detta är inte den officiella hemsidan.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#1d4e89"/><path d="M17 7c4 5 7 8.6 7 12a7 7 0 0 1-14 0c0-3.4 3-7 7-12z" fill="#fff"/></svg>
+      <span><b>Sävsjö Rörtjänst</b><span>Bad, värme och vatten sedan 1965</span></span>
+    </a>
+    <nav aria-label="Huvudmeny">
+      <a href="#tjanster">Tjänster</a>
+      <a href="#varmepump">Värmepump</a>
+      <a href="#utstallning">Utställning</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-lake" href="tel:+4638261531">Ring 0382-615 31</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>VVS i Sävsjö, sedan 1965.</h1>
+        <p class="lede">Vi är ett erfaret team på tre personer med lång kunskap inom bad, värme och vatten. Alla installationer görs av VVS-certifierade montörer, för både hem och företag.</p>
+        <div class="row">
+          <a class="btn btn-lake" href="tel:+4638261531">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Ring 0382-615 31</a>
+          <a class="btn btn-line" href="#kontakt">Begär offert</a>
+        </div>
+      </div>
+      <svg class="wall" viewBox="0 0 420 460" aria-hidden="true">
+        <defs>
+          <pattern id="kakel" width="60" height="60" patternUnits="userSpaceOnUse">
+            <rect width="60" height="60" fill="#ffffff"/>
+            <path d="M60 0V60H0" fill="none" stroke="#d4dee7" stroke-width="3"/>
+          </pattern>
+          <clipPath id="tank"><rect width="420" height="460" rx="6"/></clipPath>
+        </defs>
+        <rect width="420" height="460" rx="6" fill="url(#kakel)"/>
+        <g clip-path="url(#tank)">
+          <g class="water">
+            <g class="wave">
+              <path d="M-40 200 Q 0 186 40 200 T 120 200 T 200 200 T 280 200 T 360 200 T 440 200 T 520 200 V 470 H -40 Z" fill="#5d9bd6" fill-opacity=".55"/>
+              <path d="M-40 212 Q 0 200 40 212 T 120 212 T 200 212 T 280 212 T 360 212 T 440 212 T 520 212 V 470 H -40 Z" fill="#1d4e89" fill-opacity=".7"/>
+            </g>
+          </g>
+        </g>
+        <g class="mark">
+          <path d="M24 200 H 120" stroke="#10263f" stroke-width="2" stroke-dasharray="6 6"/>
+          <rect x="128" y="182" width="108" height="36" rx="6" fill="#10263f"/>
+          <text x="182" y="206" text-anchor="middle" font-family="Familjen Grotesk, sans-serif" font-weight="700" font-size="18" fill="#fff">sedan 1965</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="tjanster" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2>Det här gör vi</h2>
+        <p>VVS-service, badrumsrenoveringar, servicearbeten och entreprenader, från idé till färdigt badrum.</p>
+      </div>
+      <div class="svc">
+        <div><h3>Service</h3><p>Vi installerar blandare, badrumsmöbler, duschar, WC-stolar, vattenlås, varmvattenberedare, ventiler med mera.</p></div>
+        <div><h3>Badrum</h3><p>Ett välfungerande och tryggt badrum som uppfyller branschens regler för Säker Vatteninstallation.</p></div>
+        <div class="heat"><h3>Värmesystem</h3><p>Värmepumpar, jordvärme, luft/vatten-värmepumpar, varmvattenberedare, golvvärme, solpaneler och vedpannor.</p></div>
+        <div><h3>Vattenfilter</h3><p>Allt från analys av vattenprov till installation av de filtersystem som behövs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="thermia" id="varmepump">
+    <div class="wrap">
+      <p class="yr">1976</p>
+      <div>
+        <h2>Thermia värmepumpar i 50 år</h2>
+        <p>Redan 1976 började vi installera Thermia värmepumpar. I dag är vi en av regionens erfarna aktörer inom energieffektiva värmelösningar, och vi ger gärna råd om smarta energilösningar för bostaden, fastigheten eller verksamheten.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="wrap">
+      <div class="head">
+        <h2>Tryggt från första samtalet</h2>
+        <p>Vi kommer i tid, arbetar effektivt och ser till att jobbet blir rätt utfört till rätt pris.</p>
+      </div>
+      <dl>
+        <div><dt>Säker Vatteninstallation</dt><dd>Auktoriserat VVS-företag. Montörerna är utbildade enligt branschreglerna, som minskar risken för vattenskador.</dd></div>
+        <div><dt>Installatörsföretagen</dt><dd>Medlem i branschorganisationen för installationsföretag.</dd></div>
+        <div><dt>Svenska Kyl &amp; Värmepumpföreningen</dt><dd>Medlem i föreningen som bland annat certifierar installatörer av värmepumpar.</dd></div>
+        <div><dt>Kreditbetyg AAA</dt><dd>Det högsta kreditbetyget.</dd></div>
+        <div><dt>ROT-avdrag</dt><dd>Vi ansöker om ROT-avdraget för arbetet vi har gjort åt dig.</dd></div>
+        <div><dt>Miljö</dt><dd>Farligt avfall tas om hand korrekt, och lokalen värms med solpaneler och värmepump.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="show" id="utstallning">
+    <div class="wrap">
+      <div>
+        <h2>Utställning på Torslundsgatan</h2>
+        <p>I utställningen hittar du ledande varumärken inom badrumsmöbler, kranar, duschar och WC, utvalda för kvalitet, funktion och design. Badrumsmöblerna är Svanenmärkta.</p>
+        <div class="brands"><span>Smedbo</span><span>Dansani</span></div>
+      </div>
+      <ul class="team">
+        <li><div><b>Johnny Eriksson</b><span>VD, VVS-montör och arbetsledare</span></div><a href="tel:+46708150748">0708-15 07 48</a></li>
+        <li><div><b>Johan Eriksson</b><span>VVS-ingenjör och VVS-montör</span></div><a href="tel:+46708150749">0708-15 07 49</a></li>
+        <li><div><b>Niklas Claesson</b><span>VVS-montör</span></div><a href="tel:+46708150747">0708-15 07 47</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap">
+      <div>
+        <h2>Ring eller begär offert</h2>
+        <address>
+          Sävsjö Rörtjänst AB<br>
+          Torslundsgatan 1, 576 31 Sävsjö<br>
+          <a href="tel:+4638261531">0382-615 31</a><br>
+          <a href="mailto:info@savsjorortjanst.se">info@savsjorortjanst.se</a>
+        </address>
+        <table>
+          <caption>Öppettider</caption>
+          <tr><th>Måndag–torsdag</th><td>11.00–17.00</td></tr>
+          <tr><th>Fredag</th><td>11.00–15.00</td></tr>
+          <tr><th>Lunchstängt</th><td>13.00–14.00</td></tr>
+        </table>
+        <div class="xmas">
+          <h3>Stängt under jul och nyår</h3>
+          <p>24, 25, 26 och 31 december, 1 januari och 6 januari. God jul och gott nytt år!</p>
+        </div>
+      </div>
+      <form id="offert" novalidate>
+        <h3>Begär offert</h3>
+        <label>Namn <input name="namn" autocomplete="name"></label>
+        <label>Telefon <input name="tel" type="tel" autocomplete="tel"></label>
+        <label>E-post <input name="epost" type="email" autocomplete="email"></label>
+        <label>Vad vill du ha hjälp med? <textarea name="meddelande" placeholder="T.ex. nytt badrum, byte av varmvattenberedare eller värmepump"></textarea></label>
+        <button class="btn btn-lake" type="submit">Skicka förfrågan</button>
+        <p class="sent" role="status">Det här är en förhandsvisning, så inget skickades. På den riktiga sidan går förfrågan direkt till Sävsjö Rörtjänst.</p>
+        <p class="note">Förhandsvisning: formuläret skickar ingenting.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Sävsjö Rörtjänst AB, Torslundsgatan 1, 576 31 Sävsjö</span>
+    <span>Förhandsvisning av AppMend. Innehållet är hämtat från <a href="https://www.savsjorortjanst.se" rel="nofollow">savsjorortjanst.se</a>.</span>
+  </div>
+</footer>
+
+<div class="ring">
+  <a class="btn btn-lake" href="tel:+4638261531">Ring 0382-615 31</a>
+  <a class="btn btn-line" href="#kontakt">Offert</a>
+</div>
+
+<script>
+  document.getElementById('offert').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.classList.add('is-sent');
+  });
+</script>
+</body>
+</html>
