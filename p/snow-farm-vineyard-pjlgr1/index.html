@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Snow Farm Vineyard and Inn, South Hero VT: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of Snow Farm Vineyard and Inn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lake:#13323f; --lake-2:#1d4656; --vine:#4f6b3c; --grape:#5b2f4a; --dusk:#e9a27c; --gold:#f2cf8a;
+    --page:#eef2ef; --white:#fff; --line:#d3dcd8; --ink:#16252b; --muted:#55666b;
+    --ok:#dcefe2; --ok-ink:#21543a;
+    --serif:"Instrument Serif", "Iowan Old Style", Georgia, serif;
+    --sans:Karla, "Segoe UI", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.65 var(--sans); color:var(--ink); background:var(--page); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--dusk); outline-offset:3px; border-radius:4px; }
+  h1, h2, h3 { margin:0; font-family:var(--serif); font-weight:400; line-height:1; letter-spacing:-.01em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:#0a1c24; color:#c9d6da; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(19,50,63,.96); color:#eef2ef; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.05; }
+  .brand b { display:block; font-family:var(--serif); font-weight:400; font-size:28px; }
+  .brand span { font-size:13px; color:#a9c0c8; }
+  nav { display:flex; align-items:center; gap:24px; font-size:15px; }
+  nav a { text-decoration:none; color:#c9d6da; }
+  nav a:hover { color:#fff; text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:13px 20px; border-radius:999px; font-weight:700; font-size:15px; text-decoration:none; border:1.5px solid transparent; transition:background .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-dusk, nav .btn { background:var(--gold); color:var(--lake); }
+  .btn-dusk:hover, nav .btn:hover { background:#fff; color:var(--lake); text-decoration:none; }
+  .btn-line { border-color:currentColor; }
+  .btn-line:hover { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .btn-deep { background:var(--lake); color:#fff; }
+  .btn-deep:hover { background:var(--lake-2); }
+
+  /* Signature moment: the sun sets into Lake Champlain once, on load */
+  .hero { position:relative; color:#fff; background:var(--lake); overflow:hidden; }
+  .scene { position:absolute; inset:0; width:100%; height:100%; }
+  .sky1 { animation:fadeout 3.6s var(--ease) .2s forwards; }
+  .sun { animation:set 3.6s var(--ease) .2s forwards; }
+  .glint { opacity:0; animation:glint 3.6s var(--ease) .2s forwards; }
+  @keyframes set { from { transform:translateY(-120px); } to { transform:translateY(0); } }
+  @keyframes fadeout { to { opacity:0; } }
+  @keyframes glint { 40% { opacity:.9; } 100% { opacity:.55; } }
+  .hero .wrap { position:relative; padding-top:96px; padding-bottom:300px; }
+  .hero h1 { font-size:clamp(54px,8.6vw,128px); max-width:11ch; }
+  .hero .lede { font-size:20px; color:#dbe5e8; max-width:46ch; margin:26px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  .hours { background:var(--white); border-bottom:1px solid var(--line); }
+  .hours .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px 32px; flex-wrap:wrap; padding-top:20px; padding-bottom:20px; }
+  .status { display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:14px; border-radius:999px; padding:5px 12px; background:#e3e9e6; color:var(--muted); }
+  .status::before { content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
+  .status.open { background:var(--ok); color:var(--ok-ink); }
+  .hours p { color:var(--muted); }
+  .hours b { color:var(--ink); }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(44px,5.6vw,76px); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .three { display:grid; grid-template-columns:repeat(3,1fr); gap:36px; }
+  .three h3 { font-size:36px; padding-bottom:12px; border-bottom:2px solid var(--ink); margin-bottom:12px; }
+  .three p { color:var(--muted); }
+  .three a { display:inline-block; margin-top:14px; font-weight:700; }
+
+  .inn { background:var(--white); border-block:1px solid var(--line); }
+  .inn .terms { display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--line); border-radius:12px; margin-bottom:40px; }
+  .inn .terms div { padding:20px 22px; border-left:1px solid var(--line); }
+  .inn .terms div:first-child { border-left:0; }
+  .inn .terms b { display:block; font-family:var(--serif); font-size:34px; line-height:1.05; font-weight:400; }
+  .inn .terms span { font-size:15px; color:var(--muted); }
+  .rooms { list-style:none; margin:0; padding:0; }
+  .rooms li { display:grid; grid-template-columns:1fr 2fr auto; gap:32px; align-items:baseline; padding:24px 0; border-top:1px solid var(--line); }
+  .rooms li:last-child { border-bottom:1px solid var(--line); }
+  .rooms h3 { font-size:34px; }
+  .rooms p { color:var(--muted); }
+  .rooms .rate { font-family:var(--serif); font-size:28px; white-space:nowrap; }
+  .rooms .rate small { font-family:var(--sans); font-size:14px; color:var(--muted); }
+  .inn .book { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; margin-top:40px; }
+  .inn .book p { color:var(--muted); max-width:62ch; }
+
+  .spirits { background:var(--grape); color:#f2e6ec; }
+  .spirits .head p { color:#dcc6d2; }
+  .spirits h2 { color:#fff; }
+  .spirits ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:12px; }
+  .spirits li { font-family:var(--serif); font-size:30px; border:1px solid rgba(255,255,255,.3); border-radius:999px; padding:6px 22px; }
+  .spirits .more { margin-top:32px; color:#dcc6d2; }
+
+  .quotes { display:grid; grid-template-columns:1fr 1fr; gap:40px 56px; }
+  blockquote { margin:0; }
+  blockquote p { font-family:var(--serif); font-size:26px; line-height:1.3; }
+  blockquote cite { display:block; margin-top:14px; font-style:normal; font-size:15px; color:var(--muted); }
+
+  .wed { background:var(--lake); color:#dbe5e8; }
+  .wed h2 { color:#fff; }
+  .wed .head p { color:#a9c0c8; }
+  .wed blockquote p { color:#fff; }
+  .wed blockquote cite { color:#a9c0c8; }
+  .wed .row { margin-top:44px; }
+
+  .contact .wrap { display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+  .place { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:28px; }
+  .place h3 { font-size:34px; margin-bottom:10px; }
+  .place address { font-style:normal; line-height:1.9; }
+  .place table { width:100%; border-collapse:collapse; margin-top:16px; }
+  .place th, .place td { text-align:left; padding:10px 0; border-top:1px solid var(--line); font-weight:400; }
+  tr.is-today th, tr.is-today td { font-weight:700; }
+  .maple { margin-top:40px; color:var(--muted); max-width:70ch; }
+
+  footer { background:#0a1c24; color:#a9c0c8; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#fff; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .head, .contact .wrap, .quotes { grid-template-columns:1fr; gap:32px; }
+    .three { grid-template-columns:1fr; gap:40px; }
+    .inn .terms { grid-template-columns:1fr 1fr; }
+    .inn .terms div:nth-child(3) { border-left:0; }
+    .inn .terms div:nth-child(n+3) { border-top:1px solid var(--line); }
+    .rooms li { grid-template-columns:1fr auto; gap:8px 24px; }
+    .rooms li p { grid-column:1 / -1; grid-row:2; }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    .brand b { font-size:24px; }
+    nav .btn { display:none; }
+    .hero .wrap { padding-top:56px; padding-bottom:220px; }
+    .hero .lede { font-size:18px; }
+    section { padding:64px 0; }
+    .inn .terms { grid-template-columns:1fr; }
+    .inn .terms div, .inn .terms div:nth-child(3) { border-left:0; }
+    .inn .terms div + div { border-top:1px solid var(--line); }
+    .rooms h3 { font-size:30px; }
+    .spirits li { font-size:24px; }
+    blockquote p { font-size:22px; }
+    .mbar { display:grid; grid-template-columns:1fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -10px 30px -16px rgba(19,50,63,.45); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+    .sky1 { opacity:0; }
+    .glint { opacity:.55; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for Snow Farm Vineyard and Inn. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Snow Farm home"><b>Snow Farm</b><span>Vineyard, distillery and inn, South Hero</span></a>
+    <nav aria-label="Main">
+      <a href="#visit">Visit</a>
+      <a href="#inn">Stay</a>
+      <a href="#weddings">Weddings</a>
+      <a href="#contact">Hours and contact</a>
+      <a class="btn" href="tel:+18023729463"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>802.372.9463</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1" style="padding:0">
+    <svg class="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13323f"/><stop offset=".55" stop-color="#5b2f4a"/><stop offset=".82" stop-color="#e9a27c"/></linearGradient>
+        <linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4656"/><stop offset=".6" stop-color="#6b8f9a"/><stop offset=".82" stop-color="#f2cf8a"/></linearGradient>
+        <clipPath id="above"><rect x="0" y="0" width="1200" height="640"/></clipPath>
+      </defs>
+      <rect width="1200" height="640" fill="url(#dusk)"/>
+      <rect class="sky1" width="1200" height="640" fill="url(#day)"/>
+      <g clip-path="url(#above)"><circle class="sun" cx="600" cy="640" r="74" fill="#f2cf8a"/></g>
+      <path d="M0 610 C120 590 230 600 330 586 C420 574 500 596 600 600 C700 604 760 584 860 592 C960 600 1080 588 1200 596 V640 H0 Z" fill="#203e3a"/>
+      <rect y="640" width="1200" height="160" fill="#0e2732"/>
+      <g class="glint" stroke="#f2cf8a" stroke-linecap="round">
+        <path d="M550 662 H650" stroke-width="4"/><path d="M566 684 H634" stroke-width="3"/><path d="M580 706 H620" stroke-width="3"/><path d="M590 728 H610" stroke-width="2"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <h1 id="h1">Taste, stay and listen on Lake Champlain</h1>
+      <p class="lede">Craft wines and spirits from a 140-acre family-owned farm in Vermont's Champlain Islands, with a 200-year farming history. Only 30 minutes from Burlington.</p>
+      <div class="row">
+        <a class="btn btn-dusk" href="#visit">Plan a visit</a>
+        <a class="btn btn-line" href="#inn">Stay at the inn</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="hours">
+    <div class="wrap">
+      <p><span class="status" id="status">Tasting room</span> <b id="today">Open daily</b></p>
+      <p>190 West Shore Rd., South Hero, VT 05486 · <a href="tel:+18023729463">802.372.9463</a></p>
+    </div>
+  </div>
+
+  <section id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="visit-h">Relax on island time</h2>
+        <p>Wines and spirits made on site, a lawn full of music in summer, and an 1820s farmhouse inn just down the road.</p>
+      </div>
+      <div class="three">
+        <div><h3>Wines and spirits</h3><p>Taste in the tasting room, then ship your favorites home or pick them up in person. The wine club sends them straight to your door.</p></div>
+        <div><h3>Summer concerts</h3><p>One of the most popular summer concert series in Vermont, and free to attend. Bring a blanket; food trucks keep everyone fed.</p></div>
+        <div><h3>Stay a while</h3><p>The historic inn sits on the shore of Lake Champlain. Bike, hike and walk the vines, then watch the sun go down over the lake.</p><a href="#inn">See the rooms</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="inn" id="inn" aria-labelledby="inn-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="inn-h">The Snow Farm Inn</h2>
+        <p>A classic farm stay in an 1820s farmhouse, hosted by Dave and Julie Lane. Continental breakfast in a dining room with a brick beehive oven, a private beach, and the tasting room less than half a mile away.</p>
+      </div>
+      <div class="terms">
+        <div><b>$199</b><span>per night, every room</span></div>
+        <div><b>Breakfast</b><span>continental, included</span></div>
+        <div><b>2 nights</b><span>minimum stay</span></div>
+        <div><b>May to Oct</b><span>full season, May 1 to October 31</span></div>
+      </div>
+      <ul class="rooms">
+        <li><h3>The Vermont Room</h3><p>Spacious, downstairs, overlooking the castle gardens. Queen bed, private bathroom with shower and tub. A favorite for bridal parties getting ready.</p><span class="rate">$199<small> / night</small></span></li>
+        <li><h3>The Garden Room</h3><p>South side, over the castle garden with the lake behind it. Queen bed, cottage furniture, hand-painted stenciling, private bathroom with shower and tub.</p><span class="rate">$199<small> / night</small></span></li>
+        <li><h3>Mountain Lake Room</h3><p>Looks straight at Mount Mansfield, with a view of the garden and lake. Queen bed, maple furniture, private old-fashioned bathroom just down the hall.</p><span class="rate">$199<small> / night</small></span></li>
+        <li><h3>The Winery Room</h3><p>Mount Mansfield to the east and the vineyard on Fox Hill to the north. Queen bed with a spiral headboard, large bathroom with stall shower and soaking tub.</p><span class="rate">$199<small> / night</small></span></li>
+      </ul>
+      <div class="book">
+        <p>Book direct with the innkeepers. Full refund if you cancel more than 30 days before arrival. Smoke-free, and please leave pets at home: the farm has its own animals, including Charlotte the cat.</p>
+        <div class="row">
+          <a class="btn btn-deep" href="tel:+18023245563">Call the inn: 802.324.5563</a>
+          <a class="btn btn-line" href="mailto:lanes@snowfarm.com?subject=Snow%20Farm%20Inn%20reservation">Email to reserve</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="spirits" aria-labelledby="sp-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="sp-h">Not just wine</h2>
+        <p>Small-batch Vermont spirits from the Snow Farm distillery, sold only on site.</p>
+      </div>
+      <ul>
+        <li>Gin</li><li>Grappa</li><li>Maple liqueur</li><li>Raspberry liqueur</li><li>Port-style fortified wine</li>
+      </ul>
+      <p class="more">Fox Hill Maple syrup from the family's own sugar house is sold in the tasting room too.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="rev-h">From people who came by</h2>
+        <p>Words from visitors, as shown on snowfarm.com.</p>
+      </div>
+      <div class="quotes">
+        <blockquote><p>One of the loveliest unpretentious wineries has been Snow Farm Vineyard in South Hero, Vermont.</p><cite>Anna A., who has visited over 30 wineries</cite></blockquote>
+        <blockquote><p>The wines and grappa are delicious and made on site, the owners and staff are friendly knowledgeable and relaxed and the views are amazing. The real Vermont deal.</p><cite>Michelle Miller</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="wed" id="weddings" aria-labelledby="wed-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="wed-h">Weddings on the shore</h2>
+        <p>Ceremonies and receptions at the vineyard on Lake Champlain, with the inn down the road for the wedding party.</p>
+      </div>
+      <div class="quotes">
+        <blockquote><p>The venue itself is absolutely stunning. Our guests couldn't stop talking about how beautiful the property was.</p><cite>Lauren Wroblewski</cite></blockquote>
+        <blockquote><p>It was absolutely a flawless event. Nick was an amazing coordinator and did everything to make our event the very best.</p><cite>Tanya Nicolay</cite></blockquote>
+      </div>
+      <div class="row">
+        <a class="btn btn-dusk" href="mailto:lanes@snowfarm.com?subject=Wedding%20inquiry">Ask about your date</a>
+        <a class="btn btn-line" href="tel:+18023729463">Call 802.372.9463</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <div class="wrap">
+      <div class="place">
+        <h3 id="con-h">Tasting room</h3>
+        <address>190 West Shore Rd., South Hero, VT 05486<br><a href="tel:+18023729463">802.372.9463</a> · <a href="mailto:lanes@snowfarm.com">lanes@snowfarm.com</a></address>
+        <table>
+          <tbody id="week">
+            <tr data-d="0"><th scope="row">Sunday</th><td>11 am to 4 pm</td></tr>
+            <tr data-d="1"><th scope="row">Monday</th><td>11 am to 4 pm</td></tr>
+            <tr data-d="2"><th scope="row">Tuesday</th><td>11 am to 4 pm</td></tr>
+            <tr data-d="3"><th scope="row">Wednesday</th><td>11 am to 4 pm</td></tr>
+            <tr data-d="4"><th scope="row">Thursday</th><td>11 am to 4 pm</td></tr>
+            <tr data-d="5"><th scope="row">Friday</th><td>12 pm to 7 pm</td></tr>
+            <tr data-d="6"><th scope="row">Saturday</th><td>11 am to 5 pm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="place">
+        <h3>Snow Farm Inn</h3>
+        <address>153 West Shore Rd., South Hero, VT 05486<br><a href="tel:+18023245563">802.324.5563</a> · <a href="mailto:lanes@snowfarm.com">lanes@snowfarm.com</a></address>
+        <p class="maple">Innkeepers Julie and Dave Lane. Open May 1 to October 31. Country roads from the farm join the bike path across the Lake Champlain causeway into Burlington.</p>
+        <div class="row" style="margin-top:24px">
+          <a class="btn btn-deep" href="https://www.google.com/maps/search/?api=1&amp;query=190+West+Shore+Rd+South+Hero+VT+05486" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content from snowfarm.com, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+18023729463">802.372.9463</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-deep" href="tel:+18023729463">Call tasting room</a>
+  <a class="btn btn-line" href="tel:+18023245563">Call the inn</a>
+</div>
+
+<script>
+(function () {
+  // Tasting room hours in Vermont time: Sun-Thu 11-4, Fri 12-7, Sat 11-5.
+  var hrs = { 0:[660,960], 1:[660,960], 2:[660,960], 3:[660,960], 4:[660,960], 5:[720,1140], 6:[660,1020] };
+  var label = { 960:'4 pm', 1140:'7 pm', 1020:'5 pm', 660:'11 am', 720:'12 pm' };
+  var p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23' })
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var mins = (+p.hour % 24) * 60 + +p.minute, h = hrs[day];
+  var s = document.getElementById('status'), t = document.getElementById('today');
+  if (mins >= h[0] && mins < h[1]) { s.textContent = 'Tasting room open'; s.classList.add('open'); t.textContent = 'until ' + label[h[1]] + ' today'; }
+  else if (mins < h[0]) { s.textContent = 'Tasting room closed'; t.textContent = 'opens at ' + label[h[0]] + ' today'; }
+  else { var n = hrs[(day + 1) % 7]; s.textContent = 'Tasting room closed'; t.textContent = 'opens at ' + label[n[0]] + ' tomorrow'; }
+  var row = document.querySelector('#week tr[data-d="' + day + '"]');
+  if (row) row.classList.add('is-today');
+})();
+</script>
+</body>
+</html>

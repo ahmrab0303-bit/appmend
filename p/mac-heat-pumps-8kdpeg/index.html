@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MAC Heat Pumps, Bangor ME: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of MAC Heat Pumps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --snow:#f2f4f3; --white:#fff; --line:#d3dbd8; --mist:#e4ebe8;
+    --ink:#0f2a26; --pine:#173d37; --muted:#4f6460; --heat:#c9501c; --heat-dk:#9e3d13; --cold:#2f6f9f; --ice:#b9d8ea;
+    --wide:Archivo, "Arial Black", sans-serif;
+    --sans:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:18px/1.6 var(--sans); color:var(--ink); background:var(--snow); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--heat); outline-offset:3px; border-radius:4px; }
+  h1, h2, h3 { margin:0; font-family:var(--wide); font-stretch:112%; font-weight:800; line-height:1.02; letter-spacing:-.02em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:#081b18; color:#c4d4d0; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(242,244,243,.95); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.1; }
+  .brand b { display:block; font-family:var(--wide); font-stretch:125%; font-weight:800; font-size:22px; letter-spacing:-.01em; }
+  .brand span { font-size:13px; color:var(--muted); }
+  nav { display:flex; align-items:center; gap:24px; font-size:16px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:13px 20px; border-radius:4px; font-weight:700; font-size:16px; text-decoration:none; border:2px solid transparent; transition:background .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-heat, nav .btn { background:var(--heat); color:#fff; }
+  .btn-heat:hover, nav .btn:hover { background:var(--heat-dk); color:#fff; text-decoration:none; }
+  .btn-line { border-color:currentColor; }
+  .btn-line:hover { background:var(--ink); color:#fff; border-color:var(--ink); }
+
+  .hero { padding:80px 0 72px; }
+  .hero h1 { font-size:clamp(44px,7vw,104px); max-width:14ch; }
+  .hero .split { display:grid; grid-template-columns:1.2fr 1fr; gap:56px; margin-top:36px; align-items:end; }
+  .lede { font-size:21px; color:var(--muted); max-width:46ch; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+  .hero .row { justify-content:flex-end; }
+  .values { display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
+  .values span { font-weight:600; font-size:15px; border:1px solid var(--line); background:var(--white); border-radius:999px; padding:5px 14px; }
+
+  /* Signature moment: MAC's own running CO2 estimate, ticking live */
+  .counter { background:var(--pine); color:#d9e6e2; padding:72px 0; position:relative; overflow:hidden; }
+  .counter::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(201,80,28,.22), transparent 45%, rgba(47,111,159,.28)); pointer-events:none; }
+  .counter .wrap { position:relative; }
+  .counter p.k { font-size:17px; color:#a8c0ba; }
+  .num { font-family:var(--wide); font-stretch:112%; font-weight:800; font-size:clamp(38px,8.4vw,124px); line-height:1; color:#fff; margin:14px 0 10px; font-variant-numeric:tabular-nums; letter-spacing:-.03em; white-space:nowrap; }
+  .num small { font-size:.32em; font-stretch:100%; color:var(--ice); letter-spacing:0; margin-left:.3em; }
+  .counter .sub { font-size:19px; max-width:60ch; }
+  .counter .sub b { color:#fff; }
+  .counter blockquote { margin:40px 0 0; padding-left:20px; border-left:3px solid var(--heat); max-width:68ch; }
+  .counter blockquote p { font-size:19px; color:#d9e6e2; }
+  .counter cite { display:block; margin-top:10px; font-style:normal; color:#a8c0ba; font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(34px,4.6vw,60px); }
+  .head p { color:var(--muted); font-size:19px; max-width:50ch; }
+
+  .work { display:grid; grid-template-columns:repeat(3,1fr); gap:36px; }
+  .work h3 { font-size:28px; padding-bottom:12px; border-bottom:4px solid var(--ink); margin-bottom:12px; }
+  .work .heat h3 { border-color:var(--heat); }
+  .work .cold h3 { border-color:var(--cold); }
+  .work p { color:var(--muted); }
+  .brands { margin-top:56px; display:flex; flex-wrap:wrap; align-items:baseline; gap:12px 36px; border-top:1px solid var(--line); padding-top:28px; }
+  .brands b { font-weight:600; color:var(--muted); font-size:16px; }
+  .brands span { font-family:var(--wide); font-weight:800; font-size:28px; letter-spacing:-.01em; }
+
+  .money { background:var(--white); border-block:1px solid var(--line); }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  .card { border:1px solid var(--line); border-radius:6px; padding:30px; background:var(--snow); }
+  .card h3 { font-size:26px; margin-bottom:12px; }
+  .card p { color:var(--muted); }
+  .card p + p { margin-top:10px; }
+  .refer { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:18px 0; }
+  .refer div { background:var(--white); border:1px solid var(--line); border-radius:6px; padding:16px; }
+  .refer strong { display:block; font-family:var(--wide); font-size:40px; line-height:1; color:var(--heat); }
+  .refer div:last-child strong { color:var(--cold); }
+  .refer span { font-size:15px; color:var(--muted); }
+
+  .contact .wrap { display:grid; grid-template-columns:1.1fr 1fr; gap:72px; align-items:start; }
+  .contact h2 { font-size:clamp(34px,4.6vw,60px); }
+  .contact .lede { margin:18px 0 28px; font-size:19px; }
+  .contact address { font-style:normal; font-size:19px; line-height:1.9; background:var(--white); border:1px solid var(--line); border-radius:6px; padding:28px; }
+  .contact address b { display:block; font-family:var(--wide); font-size:24px; margin-bottom:6px; }
+
+  footer { background:#081b18; color:#a8c0ba; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#fff; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .split, .head, .contact .wrap, .cards { grid-template-columns:1fr; gap:32px; }
+    .hero .row { justify-content:flex-start; }
+    .work { grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:640px) {
+    body { font-size:17px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:64px; }
+    .brand b { font-size:19px; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 56px; }
+    .lede { font-size:19px; }
+    section, .counter { padding:64px 0; }
+    .work, .refer { grid-template-columns:1fr; }
+    .num { font-size:clamp(30px,9.6vw,44px); }
+    .card { padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.4fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -10px 30px -16px rgba(15,42,38,.45); }
+    .mbar .btn-line { color:var(--ink); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for MAC Heat Pumps. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="MAC Heat Pumps home"><b>MAC Heat Pumps</b><span>Maine's Alternative Comfort, Bangor</span></a>
+    <nav aria-label="Main">
+      <a href="#work">Services</a>
+      <a href="#financing">Financing</a>
+      <a href="#refer">Refer a friend</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:+12079473851"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(207) 947-3851</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <h1 id="h1">Mini-split heat pumps for Maine homes.</h1>
+      <div class="split">
+        <div>
+          <p class="lede">Installed, cleaned and repaired by a Bangor team that has been proudly serving Maine since 2011. Lower heating costs and a cleaner way to heat than oil.</p>
+          <div class="values" aria-label="Company values"><span>Integrity</span><span>Responsibility</span><span>Community</span></div>
+        </div>
+        <div class="row">
+          <a class="btn btn-heat" href="tel:+12079473851"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (207) 947-3851</a>
+          <a class="btn btn-line" href="mailto:info.macheatpumps@gmail.com">Email the office</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="counter" aria-labelledby="co2-k">
+    <div class="wrap">
+      <p class="k" id="co2-k">CO<sub>2</sub> displaced by MAC Heat Pumps installs, by the company's own running estimate</p>
+      <p class="num" aria-live="off"><span id="co2">35,000,000</span><small>lbs</small></p>
+      <p class="sub">That is about <b id="cars">3,000</b> cars off the road for a year. The average Maine household heating with oil emits over <b>17,000 lbs of CO<sub>2</sub></b> a year.</p>
+      <blockquote>
+        <p>"I started this company in order to do my part in reducing CO2 emissions here in Maine. After doing extensive research, I found that mini-split heat pumps are the most cost-effective way for Maine homeowners to do just that."</p>
+        <cite>Adam Barker-Hoyt, owner</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="work-h">Install, clean, repair</h2>
+        <p>One company for the whole life of your heat pump, from the first install to the yearly cleaning and the service call.</p>
+      </div>
+      <div class="work">
+        <div class="heat"><h3>Installation</h3><p>Ductless mini-split heat pumps that pay themselves off quickly and work for most homes.</p></div>
+        <div><h3>Cleaning and maintenance</h3><p>Scheduled cleaning and maintenance for the heat pumps you already have.</p></div>
+        <div class="cold"><h3>Repair and service</h3><p>Service and repairs for mini-split heat pumps.</p></div>
+      </div>
+      <div class="brands" aria-label="Brands">
+        <b>Brands we work with</b>
+        <span>Fujitsu</span><span>Daikin</span><span>Samsung</span><span>Mitsubishi</span><span>GE</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="money" id="financing" aria-labelledby="fin-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="fin-h">Paying for it, and getting paid</h2>
+        <p>Spread the cost of a new system, or earn back money by sending friends our way.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Financing</h3>
+          <p>Apply for financing through Efficiency Maine or JB Warranties. Ask the office which option fits your install.</p>
+          <p>Licensed and accredited, and a trusted member of the Maine business community.</p>
+        </div>
+        <div class="card" id="refer">
+          <h3>Refer a friend</h3>
+          <p>Know someone who needs a heat pump? When they go ahead with an installation:</p>
+          <div class="refer">
+            <div><strong>$100</strong><span>check for you, as a thank-you</span></div>
+            <div><strong>$100</strong><span>credit for your friend, toward future cleanings or accessories</span></div>
+          </div>
+          <p>No limit on referrals. To refer someone, call <a href="tel:+12079473851">(207) 947-3851</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <div class="wrap">
+      <div>
+        <h2 id="con-h">Start with a conversation</h2>
+        <p class="lede">We are always available to talk about installing, maintaining or repairing a mini-split heat pump.</p>
+        <div class="row">
+          <a class="btn btn-heat" href="tel:+12079473851">Call (207) 947-3851</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=1368+Hammond+St+Bangor+ME+04401" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <address>
+        <b>MAC Heat Pumps</b>
+        1368 Hammond St.<br>Bangor, ME 04401<br>
+        <a href="tel:+12079473851">(207) 947-3851</a><br>
+        <a href="mailto:info.macheatpumps@gmail.com">info.macheatpumps@gmail.com</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content from macheatpumps.com, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+12079473851">(207) 947-3851</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-heat" href="tel:+12079473851">Call (207) 947-3851</a>
+  <a class="btn btn-line" href="mailto:info.macheatpumps@gmail.com">Email</a>
+</div>
+
+<script>
+(function () {
+  // Same formula as the counter on macheatpumps.com: 34,733,250 lbs on 11 May 2017, plus 0.20862 lbs per second.
+  var base = Date.UTC(2017, 4, 11, 4), start = 34733250, rate = 0.20862;
+  var co2 = document.getElementById('co2'), cars = document.getElementById('cars');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function now() { return start + rate * (Date.now() - base) / 1000; }
+  function show(v) {
+    co2.textContent = Math.floor(v).toLocaleString('en-US');
+    cars.textContent = Math.floor(v / 12000).toLocaleString('en-US');
+  }
+  if (still) { show(now()); return; }
+  // Count up from 0 once when the band scrolls into view, then keep ticking every second.
+  var t0 = null, done = false;
+  function climb(ts) {
+    if (t0 === null) t0 = ts;
+    var k = Math.min(1, (ts - t0) / 2200), e = 1 - Math.pow(1 - k, 4);
+    show(now() * e);
+    if (k < 1) requestAnimationFrame(climb); else setInterval(function () { show(now()); }, 1000);
+  }
+  show(0);
+  new IntersectionObserver(function (en, ob) {
+    if (!done && en[0].isIntersecting) { done = true; ob.disconnect(); requestAnimationFrame(climb); }
+  }, { threshold:.4 }).observe(co2);
+})();
+</script>
+</body>
+</html>

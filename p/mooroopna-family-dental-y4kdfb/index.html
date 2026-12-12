@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mooroopna Family Dental Care: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of Mooroopna Family Dental Care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper:#f4f7f6; --white:#fff; --line:#d5e0dd; --mist:#e6efec;
+    --ink:#10302f; --muted:#4c6461; --teal:#1b6a67; --teal-dk:#124f4d; --gum:#8fae9f;
+    --apricot:#f1c79a; --apricot-ink:#6b3d12;
+    --ok:#d9efe3; --ok-ink:#1f5a3a;
+    --serif:Newsreader, "Iowan Old Style", Georgia, serif;
+    --sans:Figtree, "Segoe UI", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--sans); color:var(--ink); background:var(--paper); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--teal); outline-offset:3px; border-radius:4px; }
+  h1, h2, h3 { margin:0; font-family:var(--serif); font-weight:500; line-height:1.06; letter-spacing:-.015em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--ink); color:#cfe0dc; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(244,247,246,.95); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.1; }
+  .brand b { display:block; font-family:var(--serif); font-size:24px; font-weight:600; }
+  .brand span { font-size:13px; color:var(--muted); }
+  nav { display:flex; align-items:center; gap:24px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:13px 20px; border-radius:999px; font-weight:600; font-size:15px; text-decoration:none; border:1.5px solid transparent; transition:background .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-teal, nav .btn { background:var(--teal); color:#fff; }
+  .btn-teal:hover, nav .btn:hover { background:var(--teal-dk); color:#fff; text-decoration:none; }
+  .btn-line { border-color:var(--ink); color:var(--ink); }
+  .btn-line:hover { background:var(--ink); color:#fff; }
+
+  .hero { padding:72px 0 88px; }
+  .hero .wrap { display:grid; grid-template-columns:1.35fr .9fr; gap:64px; align-items:center; }
+  .hero h1 { font-size:clamp(46px,6.6vw,92px); }
+  /* Signature moment: a smile line draws itself under the headline, once */
+  .smile { display:block; width:min(420px,80%); height:auto; margin:14px 0 26px; }
+  .smile path { fill:none; stroke:var(--teal); stroke-width:6; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:draw 1.6s var(--ease) .35s forwards; }
+  .smile circle { fill:var(--gum); opacity:0; animation:pop .5s var(--ease) 1.7s forwards; }
+  @keyframes draw { to { stroke-dashoffset:0; } }
+  @keyframes pop { to { opacity:1; } }
+  .lede { font-size:20px; color:var(--muted); max-width:44ch; margin-bottom:30px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  .offer { background:var(--white); border:1px solid var(--line); border-radius:22px; padding:30px; }
+  .offer .tag { display:inline-block; background:var(--apricot); color:var(--apricot-ink); font-weight:600; font-size:14px; border-radius:999px; padding:4px 12px; }
+  .offer h2 { font-size:30px; margin:16px 0 6px; }
+  .offer .price { font-family:var(--serif); font-size:76px; line-height:1; margin:14px 0 4px; font-variant-numeric:tabular-nums; }
+  .offer .price small { font-family:var(--sans); font-size:16px; color:var(--muted); }
+  .offer .btn { width:100%; margin-top:22px; }
+  .offer hr { border:0; border-top:1px solid var(--line); margin:22px 0 16px; }
+  .status { display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:14px; border-radius:999px; padding:5px 12px; background:var(--mist); color:var(--muted); }
+  .status::before { content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
+  .status.open { background:var(--ok); color:var(--ok-ink); }
+  .offer .today { margin-top:8px; color:var(--muted); font-size:15px; }
+
+  .facts { background:var(--white); border-block:1px solid var(--line); }
+  .facts ul { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); }
+  .facts li { padding:24px 22px; border-left:1px solid var(--line); font-size:15px; color:var(--muted); }
+  .facts li:first-child { border-left:0; padding-left:0; }
+  .facts b { display:block; font-family:var(--serif); font-size:23px; font-weight:500; color:var(--ink); margin-bottom:2px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(38px,4.8vw,64px); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .care { display:grid; grid-template-columns:1fr 1.25fr; gap:56px; }
+  .care h3 { font-size:28px; padding-bottom:12px; border-bottom:3px solid var(--teal); margin-bottom:6px; }
+  .care ul { list-style:none; margin:0; padding:0; }
+  .care li { padding:12px 0; border-bottom:1px solid var(--line); }
+  .care .two { columns:2; column-gap:32px; }
+  .care .two li { break-inside:avoid; }
+
+  .steps { background:var(--ink); color:#d3e2df; }
+  .steps h2 { color:#fff; }
+  .steps .head p { color:#a3bdb8; }
+  .steps ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:28px; counter-reset:s; }
+  .steps li { counter-increment:s; border-top:2px solid #2f5552; padding-top:18px; }
+  .steps li::before { content:"Step " counter(s); display:block; font-size:14px; color:var(--gum); font-weight:600; margin-bottom:8px; }
+  .steps h3 { font-size:25px; color:#fff; margin-bottom:10px; }
+  .steps p { font-size:16px; color:#a3bdb8; }
+  .steps a { color:#fff; }
+
+  .team .wrap { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
+  .team h2 { font-size:clamp(38px,4.8vw,64px); }
+  .team .lede { margin-top:18px; }
+  .doctors { display:grid; gap:16px; }
+  .doc { background:var(--white); border:1px solid var(--line); border-radius:16px; padding:22px 24px; }
+  .doc b { font-family:var(--serif); font-size:26px; font-weight:500; display:block; }
+  .doc span { color:var(--muted); font-size:15px; }
+  .team ul { margin:28px 0 0; padding-left:18px; color:var(--muted); }
+  .team li { padding:4px 0; }
+
+  .reviews { background:var(--mist); }
+  .quotes { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  blockquote { margin:0; }
+  blockquote p { font-family:var(--serif); font-size:22px; line-height:1.4; }
+  blockquote cite { display:block; margin-top:14px; font-style:normal; font-size:15px; color:var(--muted); }
+  .src { margin-top:32px; font-size:14px; color:var(--muted); }
+
+  .funds p { font-size:18px; color:var(--muted); max-width:62ch; }
+  .funds p + p { margin-top:14px; }
+
+  .areas ul { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:10px; }
+  .areas li { border:1px solid var(--line); background:var(--white); border-radius:999px; padding:8px 16px; }
+  .areas li.home { border-color:var(--teal); color:var(--teal-dk); font-weight:600; }
+
+  .contact { background:var(--white); border-top:1px solid var(--line); }
+  .contact .wrap { display:grid; grid-template-columns:1fr 1fr; gap:72px; }
+  .contact h2 { font-size:clamp(38px,4.8vw,64px); }
+  .contact .lede { margin:18px 0 26px; font-size:18px; }
+  .contact address { font-style:normal; font-size:18px; line-height:1.9; }
+  table { width:100%; border-collapse:collapse; }
+  caption { text-align:left; font-family:var(--serif); font-size:30px; padding-bottom:10px; }
+  th, td { text-align:left; padding:13px 0; border-bottom:1px solid var(--line); font-weight:400; }
+  tr.is-today th, tr.is-today td { font-weight:700; }
+  tr.is-today th::after { content:"Today"; margin-left:10px; font-size:12px; font-weight:600; background:var(--ok); color:var(--ok-ink); padding:2px 8px; border-radius:999px; vertical-align:2px; }
+
+  footer { background:var(--ink); color:#a3bdb8; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#fff; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .care, .team .wrap, .contact .wrap { grid-template-columns:1fr; gap:36px; }
+    .facts ul { grid-template-columns:1fr 1fr; }
+    .facts li:nth-child(3) { border-left:0; padding-left:0; }
+    .facts li:nth-child(n+3) { border-top:1px solid var(--line); }
+    .steps ol { grid-template-columns:1fr 1fr; }
+    .quotes { grid-template-columns:1fr; }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:64px; }
+    .brand b { font-size:19px; }
+    .brand span { display:none; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 64px; }
+    .lede { font-size:18px; }
+    .offer { padding:24px; }
+    .offer .price { font-size:64px; }
+    section { padding:68px 0; }
+    .facts ul, .steps ol { grid-template-columns:1fr; }
+    .facts li, .facts li:nth-child(3) { border-left:0; padding:16px 0; }
+    .facts li + li { border-top:1px solid var(--line); }
+    .care .two { columns:1; }
+    .mbar { display:grid; grid-template-columns:1fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -10px 30px -16px rgba(16,48,47,.4); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+    .smile path { stroke-dashoffset:0; }
+    .smile circle { opacity:1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for Mooroopna Family Dental Care. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Mooroopna Family Dental Care home"><b>Mooroopna Family Dental Care</b><span>8 Morrell Street, Mooroopna</span></a>
+    <nav aria-label="Main">
+      <a href="#care">Services</a>
+      <a href="#team">Our team</a>
+      <a href="#funds">Health funds</a>
+      <a href="#contact">Hours and contact</a>
+      <a class="btn" href="tel:+61358251240"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(03) 5825 1240</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Your local family dentist in Mooroopna</h1>
+        <svg class="smile" viewBox="0 0 420 60" aria-hidden="true">
+          <path pathLength="1" d="M8 14 Q210 92 412 14"/>
+          <circle cx="8" cy="14" r="6"/><circle cx="412" cy="14" r="6"/>
+        </svg>
+        <p class="lede">From routine check-ups to implants and Invisalign, for every age. Led by Dr Ruby Gulati and Dr Ashish Gulati, with 20+ years of clinical experience, serving the whole Goulburn Valley.</p>
+        <div class="row">
+          <a class="btn btn-teal" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=ec6d0b74-4beb-42e1-92a3-6e64fb35cf57&amp;iLocationId=9955035&amp;bLocationSelectionDisabled=true" target="_blank" rel="noopener">Book online</a>
+          <a class="btn btn-line" href="tel:+61358251240">Call (03) 5825 1240</a>
+        </div>
+      </div>
+      <aside class="offer" aria-labelledby="offer-h">
+        <span class="tag">New patient special</span>
+        <h2 id="offer-h">Check-up, clean and fluoride</h2>
+        <p class="price">$199<small> for new patients</small></p>
+        <a class="btn btn-teal" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=ec6d0b74-4beb-42e1-92a3-6e64fb35cf57&amp;iLocationId=9955035&amp;bLocationSelectionDisabled=true" target="_blank" rel="noopener">Book your first visit</a>
+        <hr>
+        <span class="status" id="status">Opening hours</span>
+        <p class="today" id="today">Mon to Fri 8:30 am to 5:30 pm</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><b>QIP accredited</b>Meets Australian standards for quality, safety and infection control</li>
+        <li><b>nib preferred provider</b>Most other private health funds accepted</li>
+        <li><b>HICAPS on the spot</b>Claim your fund rebate at the desk</li>
+        <li><b>Zip, Afterpay, DentiCare</b>Flexible payment options</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="care" aria-labelledby="care-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="care-h">Care for the whole family</h2>
+        <p>Children get gentle, age-appropriate check-ups, cleans and fluoride. Adults get everything from fillings to a full smile makeover, planned with written estimates and no pressure.</p>
+      </div>
+      <div class="care">
+        <div>
+          <h3>Everyday dentistry</h3>
+          <ul>
+            <li>General dentistry</li>
+            <li>Preventive dentistry</li>
+            <li>Children's dentistry</li>
+            <li>Restorative dentistry</li>
+            <li>Emergency dental care</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Treatments</h3>
+          <ul class="two">
+            <li>Dental implants</li>
+            <li>All-on-4 and All-on-6</li>
+            <li>Invisalign</li>
+            <li>Teeth whitening</li>
+            <li>Veneers</li>
+            <li>Crowns and bridges</li>
+            <li>Root canal treatment</li>
+            <li>Wisdom teeth removal</li>
+            <li>Gum disease treatment</li>
+            <li>Smile makeover</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="steps-h">What your first visit looks like</h2>
+        <p>Toothache, a broken tooth or swelling? Emergency appointments are available too. Call and the team will find the soonest time.</p>
+      </div>
+      <ol>
+        <li><h3>Book</h3><p>Call <a href="tel:+61358251240">(03) 5825 1240</a> or book online. Reception will find a time that suits you.</p></li>
+        <li><h3>First consultation</h3><p>We take time to understand your dental history, any concerns, and what you want to achieve.</p></li>
+        <li><h3>Your treatment plan</h3><p>Options presented clearly: costs, timelines and what to expect. No pressure, no hidden fees.</p></li>
+        <li><h3>Treatment at your pace</h3><p>You stay informed throughout, and we follow up after complex treatments to check on your recovery.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="team" id="team" aria-labelledby="team-h">
+    <div class="wrap">
+      <div>
+        <h2 id="team-h">Two principal dentists, one local practice</h2>
+        <p class="lede">A child-friendly clinic with no-judgment consultations, and calm help for anxious patients.</p>
+      </div>
+      <div>
+        <div class="doctors">
+          <div class="doc"><b>Dr Ruby Gulati</b><span>Principal Dentist</span></div>
+          <div class="doc"><b>Dr Ashish Gulati</b><span>Principal Dentist</span></div>
+        </div>
+        <ul>
+          <li>Laser, digital x-rays, intraoral camera, scanners and CBCT</li>
+          <li>Implant brands including Osstem and Straumann</li>
+          <li>Written estimates before treatment starts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="rev-h">What patients say</h2>
+        <p>Google reviews, as shown on the practice's current website.</p>
+      </div>
+      <div class="quotes">
+        <blockquote><p>The dentist was excellent with a very anxious patient, practised calming and breathing techniques before treatment and made patient feel very comfortable.</p><cite>Jodie, on Google</cite></blockquote>
+        <blockquote><p>Had a difficult extraction done today. Very happy with dentist and staff. Thanks a lot.</p><cite>Paul Tricarico, on Google</cite></blockquote>
+        <blockquote><p>Always lovely staff. Very professional and caring.</p><cite>K B, on Google</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="funds" id="funds" aria-labelledby="funds-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="funds-h">Health funds and payment</h2>
+        <div>
+          <p>A preferred provider for nib. All major Australian health funds accepted, including Medibank, Bupa, HCF, nib, HBF, AHM, Australian Unity and Peoplecare.</p>
+          <p>Payment is due at the time of consultation. Claim on the spot with HICAPS, or spread the cost with Zip, Afterpay or DentiCare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" aria-labelledby="area-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="area-h">Patients come from across the valley</h2>
+        <p>Mooroopna, Shepparton and the towns around them.</p>
+      </div>
+      <ul>
+        <li class="home">Mooroopna</li><li>Mooroopna North</li><li>Shepparton</li><li>Kialla</li><li>Tatura</li><li>Toolamba</li><li>Ardmona</li><li>Congupna</li><li>Grahamvale</li><li>Orrvale</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <div class="wrap">
+      <div>
+        <h2 id="con-h">Book a visit</h2>
+        <p class="lede">New patients of all ages are welcome. One call or one online booking is all it takes.</p>
+        <address>
+          <a href="tel:+61358251240">(03) 5825 1240</a><br>
+          <a href="mailto:dentalpractice.mooroopna@gmail.com">dentalpractice.mooroopna@gmail.com</a><br>
+          8 Morrell Street, Mooroopna VIC 3629
+        </address>
+        <div class="row" style="margin-top:28px">
+          <a class="btn btn-teal" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=ec6d0b74-4beb-42e1-92a3-6e64fb35cf57&amp;iLocationId=9955035&amp;bLocationSelectionDisabled=true" target="_blank" rel="noopener">Book online</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=8+Morrell+Street+Mooroopna+VIC+3629" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <table>
+        <caption>Opening hours</caption>
+        <tbody id="week">
+          <tr data-d="1"><th scope="row">Monday</th><td>8:30 am to 5:30 pm</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>8:30 am to 5:30 pm</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>8:30 am to 5:30 pm</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>8:30 am to 5:30 pm</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>8:30 am to 5:30 pm</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>9:00 am to 1:00 pm (selected Saturdays)</td></tr>
+          <tr data-d="0"><th scope="row">Sunday and public holidays</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content from mooroopnadental.com.au, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+61358251240">(03) 5825 1240</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-teal" href="tel:+61358251240">Call now</a>
+  <a class="btn btn-line" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=ec6d0b74-4beb-42e1-92a3-6e64fb35cf57&amp;iLocationId=9955035&amp;bLocationSelectionDisabled=true" target="_blank" rel="noopener">Book online</a>
+</div>
+
+<script>
+(function () {
+  // Hours in Mooroopna's own time zone. Public holidays are not detected.
+  var p = {};
+  new Intl.DateTimeFormat('en-AU', { timeZone:'Australia/Melbourne', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23' })
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var mins = (+p.hour % 24) * 60 + +p.minute;
+  var wk = day >= 1 && day <= 5;
+  var open = wk && mins >= 510 && mins < 1050;
+  var s = document.getElementById('status'), t = document.getElementById('today');
+  if (open) { s.textContent = 'Open now'; s.classList.add('open'); t.textContent = 'Today until 5:30 pm'; }
+  else if (day === 6) { s.textContent = 'Saturday'; t.textContent = 'Open 9 am to 1 pm on selected Saturdays. Call to check.'; }
+  else { s.textContent = 'Closed now'; t.textContent = wk && mins < 510 ? 'Opens today at 8:30 am' : 'Opens Monday to Friday at 8:30 am'; }
+  var row = document.querySelector('#week tr[data-d="' + day + '"]');
+  if (row) row.classList.add('is-today');
+})();
+</script>
+</body>
+</html>
