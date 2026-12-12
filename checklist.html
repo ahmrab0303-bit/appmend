@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10-point launch check for AI-built apps | AppMend</title>
+<meta name="description" content="A free checklist that catches the 10 most common problems in apps built with Lovable, Bolt, Cursor or Replit, before you launch.">
+<style>
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#14161a; background:#fbfaf7; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 22px 70px; }
+  a { color:#ff5a36; }
+  h1 { font-size:clamp(30px,5vw,44px); letter-spacing:-.03em; line-height:1.1; margin:10px 0 14px; }
+  .lead { color:#5b6270; font-size:19px; }
+  ol { padding-left:0; list-style:none; counter-reset:c; }
+  li { counter-increment:c; background:#fff; border:1px solid #e4e6eb; border-radius:12px; padding:18px 18px 18px 64px; margin:12px 0; position:relative; }
+  li::before { content:counter(c); position:absolute; left:18px; top:16px; width:32px; height:32px; border-radius:8px; background:#14161a; color:#fff; display:grid; place-items:center; font-weight:700; }
+  li b { display:block; font-size:18px; }
+  code { background:#f1f2f4; padding:1px 6px; border-radius:5px; font-size:15px; }
+  .cta { margin-top:30px; background:#14161a; color:#fff; border-radius:14px; padding:24px; }
+  .cta a { color:#fff; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="index.html">← AppMend</a>
+  <h1>The 10-point launch check for AI-built apps</h1>
+  <p class="lead">AI tools build quickly, and they skip the same things again and again. Go through this list before real users show up. It takes about 30 minutes.</p>
+  <ol>
+    <li><b>No secret keys in the browser</b>Open your live site, press F12, go to Sources and search for <code>sk_</code>, <code>secret</code> and <code>service_role</code>. If any of them turns up, the key is public. Move it to a server function and create a new key.</li>
+    <li><b>Database rules are switched on</b>Supabase: Row Level Security must be on for every table. Firebase: your rules must not say <code>allow read, write: if true</code>. Test it logged out: you should see none of the data.</li>
+    <li><b>Users only see their own data</b>Log in as user A and copy the URL of a private page. Log in as user B and open that URL. If B sees A's data, you have a leak.</li>
+    <li><b>Login survives a refresh</b>Log in, refresh, close the tab and come back. Also test the password reset email end to end.</li>
+    <li><b>Forms check input on the server</b>Send an empty form, a very long text and an email address without an @. The app should refuse all three, not crash.</li>
+    <li><b>Payments use webhooks</b>Stripe: give access only after the webhook confirms the payment, not after the redirect page loads. Test a declined test card.</li>
+    <li><b>Environment variables are set in production</b>The build works locally but fails live? Compare your local <code>.env</code> with the variables set on your host (Vercel, Netlify and so on).</li>
+    <li><b>It works on a phone</b>Open every page at phone width. Watch for text that overflows, buttons under the keyboard and tables that don't scroll.</li>
+    <li><b>Errors are seen, not hidden</b>Check the browser console on every page. Red errors you never saw locally often break things for users.</li>
+    <li><b>You can roll back</b>Your code is in Git, and you know how to go back to the last working version. Make a backup of the database before launch.</li>
+  </ol>
+  <div class="cta">Did something fail and you can't fix it? <a href="index.html#contact">Send us the bug</a>. You get a fixed price within 24 hours, and you pay nothing if we can't fix it.</div>
+</div>
+</body>
+</html>

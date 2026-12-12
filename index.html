@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppMend: websites and apps fixed for a fixed price</title>
+<meta name="description" content="Built your app with Lovable, Bolt, Cursor or Replit and now it breaks? Send the bug, get a fixed price, get it fixed in 48 hours.">
+<style>
+  :root { --ink:#14161a; --muted:#5b6270; --line:#e4e6eb; --bg:#fbfaf7; --accent:#ff5a36; --ok:#1d8a5b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:inherit; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 22px; }
+  header { padding:22px 0; display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-weight:800; letter-spacing:-.02em; font-size:20px; }
+  .logo span { color:var(--accent); }
+  .btn { display:inline-block; background:var(--ink); color:#fff; text-decoration:none; padding:13px 22px; border-radius:10px; font-weight:650; }
+  .btn.alt { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+  .hero { padding:56px 0 48px; }
+  h1 { font-size:clamp(34px,6vw,58px); line-height:1.05; letter-spacing:-.035em; margin:0 0 18px; max-width:15ch; }
+  .lead { font-size:20px; color:var(--muted); max-width:52ch; margin:0 0 28px; }
+  .tools { margin-top:26px; font-size:14px; color:var(--muted); }
+  section { padding:52px 0; border-top:1px solid var(--line); }
+  h2 { font-size:30px; letter-spacing:-.02em; margin:0 0 22px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .card h3 { margin:0 0 6px; font-size:19px; }
+  .price { font-size:34px; font-weight:800; letter-spacing:-.03em; margin:6px 0 10px; }
+  .price small { font-size:15px; color:var(--muted); font-weight:500; }
+  .card ul { padding-left:18px; margin:10px 0 0; color:var(--muted); }
+  .card.pop { border:2px solid var(--accent); }
+  .steps { counter-reset:s; list-style:none; padding:0; margin:0; }
+  .steps li { counter-increment:s; padding:14px 0 14px 52px; position:relative; border-bottom:1px solid var(--line); }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:12px; width:34px; height:34px; border-radius:50%; background:var(--ink); color:#fff; display:grid; place-items:center; font-weight:700; }
+  .check li { list-style:none; padding:6px 0 6px 30px; position:relative; }
+  .check li::before { content:"✓"; position:absolute; left:4px; color:var(--ok); font-weight:800; }
+  .check { padding:0; margin:0; columns:2 260px; }
+  .note { background:#fff4ef; border:1px solid #ffd7c9; border-radius:12px; padding:16px 18px; color:#6b2b18; font-size:15px; }
+  details { border-bottom:1px solid var(--line); padding:14px 0; }
+  summary { cursor:pointer; font-weight:650; }
+  footer { padding:36px 0 60px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">App<span>Mend</span></div>
+    <a class="btn alt" href="#contact">Send your bug</a>
+  </header>
+
+  <div class="hero">
+    <h1>Your website is losing you customers. We fix it.</h1>
+    <p class="lead">Slow, broken on phones, or stuck looking like 2012? We rebuild small-business websites in days, for a fixed price. We also fix apps built with Lovable, Bolt, Cursor or Replit. Before you pay anything, we show you a free preview of your new homepage.</p>
+    <a class="btn" href="#contact">Get a free quote</a>
+    <p class="tools">We work with React, Next.js, Supabase, Firebase, Vercel, Netlify, Stripe and plain HTML/JS.</p>
+  </div>
+
+  <section>
+    <h2>Fixed prices, no hourly surprises</h2>
+    <div class="grid">
+      <div class="card pop">
+        <h3>Website Refresh</h3>
+        <div class="price">$299 <small>per site</small></div>
+        A new, fast, mobile-first website built from your current content.
+        <ul><li>Free homepage preview first</li><li>Up to 5 pages, live in 5 days</li><li>Click-to-call, map, contact form</li><li>Basic Google setup (titles, speed)</li></ul>
+      </div>
+      <div class="card">
+        <h3>Quick Fix</h3>
+        <div class="price">$49 <small>per bug</small></div>
+        One clear bug, such as an error screen, a broken button, a form that won't save or a failed build.
+        <ul><li>Fixed within 48 h</li><li>A short note on what was wrong</li><li>You pay nothing if we can't fix it</li></ul>
+      </div>
+      <div class="card">
+        <h3>App Rescue Sprint</h3>
+        <div class="price">$249 <small>per app</small></div>
+        For an app that is mostly broken, or that you're scared to launch.
+        <ul><li>Up to 5 bugs fixed</li><li>Security check: exposed keys and open database rules</li><li>Deploy that actually works</li><li>A written health report</li></ul>
+      </div>
+      <div class="card">
+        <h3>Launch Check</h3>
+        <div class="price">Free</div>
+        Our 10-point checklist for AI-built apps. Run it yourself before you launch.
+        <ul><li>Catches the most common mistakes</li><li>No email wall</li></ul>
+        <p><a href="checklist.html">Open the checklist →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Send the bug.</b> Tell us what you expected to happen, what happens instead, add a screenshot, and say how we can see the code (GitHub invite or a zip).</li>
+      <li><b>Get a fixed price.</b> Within 24 hours you get a fixed price, or an honest "this isn't worth fixing".</li>
+      <li><b>We fix it.</b> We work on a copy or a branch, never on your live app.</li>
+      <li><b>You check it, then pay.</b> You get the changes plus a plain-English note on what was wrong.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What we fix most</h2>
+    <ul class="check">
+      <li>Login and sign-up that break</li>
+      <li>Database rules that let anyone read your data</li>
+      <li>API keys exposed in the browser</li>
+      <li>Builds and deploys that fail</li>
+      <li>Stripe payments and webhooks</li>
+      <li>Layouts that break on mobile</li>
+      <li>"It worked yesterday" bugs</li>
+      <li>Slow pages and endless loading</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your code stays safe</h2>
+    <div class="note">We never ask for your passwords or live payment keys. Give us read access to the repo, or a copy of it, and test keys. Once the job is done we delete our copy, and you can remove our access.</div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Who does the work?</summary><p>A small developer team that uses AI coding tools under human review. Every fix is tested before you get it.</p></details>
+    <details><summary>What if you can't fix it?</summary><p>Then you don't pay. We tell you why and what we would try next.</p></details>
+    <details><summary>Do I have to pay for the homepage preview?</summary><p>No. If you don't like the preview, you walk away and owe nothing.</p></details>
+    <details><summary>Do you build new apps?</summary><p>No. We rebuild websites and fix apps that already exist. That focus is how we keep the price fixed and the turnaround short.</p></details>
+    <details><summary>How do I pay?</summary><p>By invoice or PayPal, after you've checked the fix.</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>Send your bug</h2>
+    <p>Email us with what's broken, a screenshot and a link to your app. You'll get a fixed price within 24 hours.</p>
+    <a class="btn" href="mailto:CONTACT_EMAIL?subject=Bug%20fix%20quote&body=What%20should%20happen%3A%0AWhat%20happens%20instead%3A%0ABuilt%20with%20(Lovable%2FBolt%2FCursor%2Fother)%3A%0ALink%3A">Email us your bug</a>
+  </section>
+
+  <footer>AppMend fixes apps built with AI tools. We are not affiliated with Lovable, Bolt, Cursor, Replit or any other tool named on this page.</footer>
+</div>
+</body>
+</html>

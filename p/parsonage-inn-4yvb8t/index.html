@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Parsonage Inn, St. Michaels: concept preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brick:#6e2b23; --brick-deep:#4a1c17; --harbor:#2d4756; --fog:#edf0ef; --white:#fbfcfc;
+    --ink:#1f2326; --muted:#4b575d; --brass:#a8843a; --line:#cfd6d6;
+    --serif:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+    --sans:"Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:17px/1.65 var(--sans); color:var(--ink); background:var(--fog); overflow-x:hidden; }
+  ::selection { background:var(--brick); color:var(--white); }
+  h1,h2,h3 { font-family:var(--serif); font-weight:500; line-height:1.05; letter-spacing:-.015em; margin:0; text-wrap:balance; }
+  p { margin:0; }
+  a { color:inherit; text-underline-offset:.2em; }
+  :focus-visible { outline:2px solid var(--brick); outline-offset:3px; border-radius:2px; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--brick-deep); color:#f1dcd7; font-size:13.5px; text-align:center; padding:8px 14px; line-height:1.4; }
+  header { position:sticky; top:0; z-index:20; background:rgba(237,240,239,.94); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:20px; height:72px; }
+  .brand { font-family:var(--serif); font-size:24px; font-weight:700; text-decoration:none; color:var(--brick); white-space:nowrap; }
+  .brand small { display:block; font-family:var(--sans); font-size:12.5px; font-weight:500; color:var(--muted); letter-spacing:.01em; margin-top:-2px; }
+  nav { display:flex; gap:28px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--brick); }
+  .head-cta { display:flex; gap:10px; align-items:center; }
+  .phone { font-weight:600; text-decoration:none; color:var(--harbor); white-space:nowrap; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--brick); color:var(--white); text-decoration:none; padding:13px 22px; border-radius:3px; font-weight:600; font-size:15.5px; border:1.5px solid var(--brick); transition:background .25s var(--ease), color .25s var(--ease); }
+  .btn:hover { background:var(--brick-deep); border-color:var(--brick-deep); }
+  .btn.line { background:transparent; color:var(--brick); }
+  .btn.line:hover { background:var(--brick); color:var(--white); }
+
+  /* hero */
+  .hero { padding:48px 0 80px; }
+  .hero .wrap { display:grid; grid-template-columns:1fr minmax(0,.92fr); gap:64px; align-items:end; }
+  .hero h1 { font-size:clamp(44px,5.6vw,76px); color:var(--brick-deep); }
+  .hero h1 i { font-style:italic; color:var(--harbor); display:block; }
+  .lede { font-size:19px; color:var(--muted); max-width:44ch; margin:24px 0 30px; }
+  .cta-row { display:flex; gap:12px; flex-wrap:wrap; }
+  .facts { display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:40px; padding-top:22px; border-top:1px solid var(--line); font-size:15px; color:var(--muted); }
+  .facts b { color:var(--ink); font-weight:600; }
+  .arch { position:relative; aspect-ratio:4/5; border-radius:999px 999px 4px 4px; overflow:hidden; background:var(--harbor);
+          clip-path:inset(100% 0 0 0 round 999px 999px 4px 4px); animation:rise 1.6s var(--ease) .15s forwards; box-shadow:0 30px 60px -34px rgba(74,28,23,.55); }
+  .arch img { width:100%; height:100%; object-fit:cover; display:block; transform:scale(1.12); animation:settle 2.2s var(--ease) .15s forwards; }
+  .arch-frame { position:relative; }
+  .arch-frame::before { content:""; position:absolute; inset:-14px -14px 0; border:1px solid var(--brass); border-bottom:0; border-radius:999px 999px 0 0; opacity:0; animation:fade 1s ease 1.2s forwards; }
+  .caption { margin-top:12px; font-size:13.5px; color:var(--muted); text-align:right; }
+  @keyframes rise { to { clip-path:inset(0 0 0 0 round 999px 999px 4px 4px); } }
+  @keyframes settle { to { transform:scale(1); } }
+  @keyframes fade { to { opacity:1; } }
+
+  /* book direct */
+  .direct { background:var(--harbor); color:#e3ebee; padding:56px 0; }
+  .direct .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:56px; align-items:start; }
+  .direct h2 { font-size:clamp(32px,3.6vw,46px); color:var(--white); }
+  .direct ul { list-style:none; margin:0; padding:0; display:grid; gap:20px; }
+  .direct li { padding-left:30px; position:relative; }
+  .direct li svg { position:absolute; left:0; top:5px; width:18px; height:18px; color:#d9b968; }
+  .direct li b { color:var(--white); display:block; font-weight:600; }
+
+  section { padding:96px 0; }
+  .sec-head { display:flex; justify-content:space-between; align-items:end; gap:32px; margin-bottom:44px; flex-wrap:wrap; }
+  .sec-head h2 { font-size:clamp(36px,4.4vw,58px); color:var(--brick-deep); max-width:16ch; }
+  .sec-head p { color:var(--muted); max-width:46ch; }
+
+  /* rooms: tiles scaled to floor area */
+  .plan { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:start; }
+  .tiles { display:flex; flex-wrap:wrap; gap:8px; }
+  .tile { flex:var(--a) 1 0; min-width:130px; min-height:calc(var(--a) * .62px); text-align:left; font:inherit; cursor:pointer; background:var(--white); border:1px solid var(--line); border-radius:3px; padding:14px 16px; color:var(--ink); display:flex; flex-direction:column; justify-content:space-between; gap:8px; transition:background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease); }
+  .tile:hover { border-color:var(--brick); }
+  .tile[aria-pressed="true"] { background:var(--brick); border-color:var(--brick); color:var(--white); }
+  .tile .no { font-family:var(--serif); font-size:28px; line-height:1; }
+  .tile .nm { font-size:14.5px; font-weight:600; line-height:1.3; }
+  .tile .dim { font-size:13px; opacity:.8; font-variant-numeric:tabular-nums; }
+  .plan-note { font-size:13.5px; color:var(--muted); margin-top:14px; }
+  .detail { scroll-margin-top:84px; background:var(--white); border:1px solid var(--line); border-radius:3px; overflow:hidden; position:sticky; top:96px; }
+  .detail img { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; }
+  .detail .body { padding:26px 28px 30px; }
+  .detail h3 { font-size:32px; color:var(--brick-deep); }
+  .detail .meta { color:var(--harbor); font-weight:600; font-size:15px; margin:8px 0 14px; }
+  .detail .feat { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 22px; padding:0; list-style:none; }
+  .tags li { font-size:13px; border:1px solid var(--line); padding:4px 10px; border-radius:99px; color:var(--muted); }
+  .fade-swap { animation:swap .45s var(--ease); }
+  @keyframes swap { from { opacity:0; transform:translateY(6px); } }
+
+  /* history */
+  .history { background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .history .wrap { display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; }
+  .history h2 { font-size:clamp(36px,4.4vw,58px); color:var(--brick-deep); }
+  .history .intro { color:var(--muted); margin-top:20px; max-width:40ch; }
+  .years { list-style:none; margin:0; padding:0; }
+  .years li { display:grid; grid-template-columns:110px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--line); }
+  .years li:last-child { border-bottom:1px solid var(--line); }
+  .years .y { font-family:var(--serif); font-size:34px; color:var(--brick); line-height:1; font-variant-numeric:lining-nums; }
+
+  /* breakfast and extras */
+  .stay { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .stay img { width:100%; aspect-ratio:5/4; object-fit:cover; border-radius:3px; display:block; }
+  .stay h2 { font-size:clamp(34px,4vw,52px); color:var(--brick-deep); margin-bottom:18px; }
+  .stay p { color:var(--muted); margin-bottom:14px; max-width:52ch; }
+  .extras { columns:2; column-gap:32px; padding:0; margin:22px 0 0; list-style:none; font-size:15.5px; }
+  .extras li { break-inside:avoid; padding:9px 0; border-top:1px solid var(--line); }
+
+  /* reviews */
+  .reviews { background:var(--brick-deep); color:#f0dfdb; }
+  .reviews h2 { font-size:clamp(34px,4vw,52px); color:var(--white); margin-bottom:48px; }
+  .quotes { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; }
+  blockquote { margin:0; }
+  blockquote p { font-family:var(--serif); font-size:21px; line-height:1.45; color:var(--white); }
+  .quotes blockquote:first-child p { font-size:27px; }
+  blockquote footer { margin-top:18px; font-size:14.5px; color:#d8b9b2; }
+
+  /* visit */
+  .visit .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:start; }
+  .visit h2 { font-size:clamp(36px,4.4vw,58px); color:var(--brick-deep); margin-bottom:18px; }
+  .visit p { color:var(--muted); max-width:46ch; }
+  .card { background:var(--white); border:1px solid var(--line); border-radius:3px; padding:30px; }
+  .card dl { margin:0 0 24px; display:grid; gap:16px; }
+  .card dt { font-size:13.5px; color:var(--muted); }
+  .card dd { margin:2px 0 0; font-weight:600; }
+  .card .cta-row .btn { flex:1; }
+  .sister { margin-top:28px; font-size:15.5px; }
+
+  .site-foot { padding:34px 0 40px; font-size:14px; color:var(--muted); border-top:1px solid var(--line); }
+  .callbar { display:none; }
+
+  @media (max-width:960px) {
+    nav { display:none; }
+    .hero .wrap, .direct .wrap, .plan, .history .wrap, .stay, .visit .wrap { grid-template-columns:1fr; gap:40px; }
+    .hero { padding:40px 0 64px; }
+    .arch-frame { max-width:440px; width:100%; margin:0 auto; }
+    .detail { position:static; }
+    .quotes { grid-template-columns:1fr; }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:76px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:64px; }
+    .brand { font-size:21px; }
+    .head-cta .btn, .head-cta .phone { display:none; }
+    section { padding:72px 0; }
+    .tile { min-width:calc(50% - 4px); min-height:110px; }
+    .extras { columns:1; }
+    .years li { grid-template-columns:76px 1fr; gap:16px; }
+    .years .y { font-size:26px; }
+    .quotes blockquote:first-child p { font-size:23px; }
+    .callbar { display:flex; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -8px 24px -16px rgba(31,35,38,.35); }
+    .callbar .btn { flex:1; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before { animation:none !important; transition:none !important; }
+    .arch { clip-path:none; }
+    .arch img { transform:none; }
+    .arch-frame::before { opacity:1; }
+    html { scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">Concept preview made by AppMend for the Parsonage Inn. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Parsonage Inn<small>St. Michaels, Maryland</small></a>
+    <nav aria-label="Main">
+      <a href="#rooms">Rooms</a><a href="#history">The house</a><a href="#stay">Breakfast</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a>
+    </nav>
+    <div class="head-cta">
+      <a class="phone" href="tel:+14107458383">410-745-8383</a>
+      <a class="btn" href="https://resnexus.com/resnexus/reservations/lodging/B74403A3-A048-4E60-8E78-999E2A7FF3A8">Book direct</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Book direct at the Parsonage Inn <i>since 1883, in brick</i></h1>
+        <p class="lede">A Victorian bed and breakfast at the north end of the St. Michaels historic district. Eight rooms, each with a private bath, a hot breakfast made from scratch, and bikes to borrow for the ride to the harbor.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://resnexus.com/resnexus/reservations/lodging/B74403A3-A048-4E60-8E78-999E2A7FF3A8">Check dates and book</a>
+          <a class="btn line" href="tel:+14107458383">Call 410-745-8383</a>
+        </div>
+        <div class="facts"><span><b>8</b> rooms, all private baths</span><span><b>3</b> with fireplaces in winter</span><span><b>210</b> North Talbot Street</span></div>
+      </div>
+      <figure class="arch-frame" style="margin:0">
+        <div class="arch"><img src="https://parsonage-inn.com/images/e90b36e6-f477-4400-b716-08006975fa2f.jpg" alt="The Parsonage Inn, a brick Victorian house on North Talbot Street" width="800" height="1000" fetchpriority="high"></div>
+        <figcaption class="caption">The Henry Clay Dodson House, built about 1883</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="direct">
+    <div class="wrap">
+      <h2>Why book with us, not a travel site</h2>
+      <ul>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Our lowest prices</b>Booking direct gets the best rate, with no resort fees or other added charges.</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Patriot cruise tickets, May to October</b>Stay two midweek nights (Sunday to Thursday) for one free cruise ticket, three or more for two. Ask when you book; travel-site bookings don't qualify.</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Add-ons arranged before you arrive</b>Chocolate-covered strawberries, wine, boat tour tickets in season, or the Romance Package.</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="rooms" aria-labelledby="rooms-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rooms-h">Eight rooms, each its own size</h2>
+        <p>All eight have a private bath. Pick a room to see its bed, size and what makes it different.</p>
+      </div>
+      <div class="plan">
+        <div>
+          <div class="tiles" id="tiles" role="group" aria-label="Rooms"></div>
+          <p class="plan-note">Fireplaces run November through March. Rooms 5, 6 and 7 welcome pets for a fee.</p>
+        </div>
+        <article class="detail" aria-live="polite">
+          <img src="https://parsonage-inn.com/images/c675cdf4-5de7-4732-807a-727bee366efa.jpg" alt="A guest room at the Parsonage Inn" width="800" height="500" loading="lazy">
+          <div class="body" id="detail"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="history" id="history" aria-labelledby="hist-h">
+    <div class="wrap">
+      <div>
+        <h2 id="hist-h">A house with a parson in its name</h2>
+        <p class="intro">Look up at the paneled brick chimneys. In 1972 historian Paul Touart called it one of the most extravagant late-19th-century homes in St. Michaels.</p>
+      </div>
+      <ol class="years">
+        <li><span class="y">1883</span><p>Henry Clay Dodson builds the house. It later becomes the Dr. Joseph Seth House, after Seth marries Dodson's daughter.</p></li>
+        <li><span class="y">1924</span><p>Dr. Seth sells it to Union United Methodist Church, and it serves as the parsonage.</p></li>
+        <li><span class="y">1985</span><p>The Workman family buys the house and turns it into a bed and breakfast.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stay" aria-labelledby="stay-h">
+    <div class="wrap stay">
+      <img src="https://parsonage-inn.com/images/4a4e6b57-b359-44ff-b7f1-cefb62d5ebf7.jpg" alt="A table on the brick patio at the Parsonage Inn" width="800" height="640" loading="lazy">
+      <div>
+        <h2 id="stay-h">Breakfast is hot, and made here</h2>
+        <p>A full chef's-choice breakfast, cooked from scratch and served at 8:00 or 9:15. Tell us about dietary needs when you book or check in. Coffee and tea wait in the parlor all day.</p>
+        <ul class="extras">
+          <li>Free 8-speed touring bikes</li>
+          <li>Off-street parking</li>
+          <li>WiFi and cable TV</li>
+          <li>Innkeeper on site</li>
+          <li>Summer pool and hot tub at our sister inn</li>
+          <li>Paddle board and kayak rentals nearby</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">What guests wrote</h2>
+      <div class="quotes">
+        <blockquote><p>"It is truly, an amazing little secret in St Michaels Maryland."</p><footer>Michael Smith, Google Reviews</footer></blockquote>
+        <blockquote><p>"Excellent location that is walkable to everything in town with cruising bikes available on-site for longer trips. The multi-course hot breakfast was delicious."</p><footer>Linnea H., Google Reviews</footer></blockquote>
+        <blockquote><p>"The staff was friendly and very helpful with suggestions for things to do and restaurant recommendations."</p><footer>Guest review, Hotels.com</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div>
+        <h2 id="visit-h">On North Talbot Street, walking distance to the harbor</h2>
+        <p>We sit at the northwest end of the National Historic District. Park off the street, take a bike, and the rest of St. Michaels is a short ride away.</p>
+        <p class="sister">Our sister property is <a href="https://www.georgebrookshouse.com/">the George Brooks House</a>, about half a mile past us on Route 33. Parsonage guests can use its pool and hot tub during the day, May through September.</p>
+      </div>
+      <div class="card">
+        <dl>
+          <div><dt>Address</dt><dd><a href="https://maps.google.com/?q=210+North+Talbot+Street+St.+Michaels+MD">210 North Talbot Street, St. Michaels, MD</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+14107458383">410-745-8383</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:parsinn@atlanticbb.net">parsinn@atlanticbb.net</a></dd></div>
+        </dl>
+        <div class="cta-row">
+          <a class="btn" href="https://resnexus.com/resnexus/reservations/lodging/B74403A3-A048-4E60-8E78-999E2A7FF3A8">Book direct</a>
+          <a class="btn line" href="tel:+14107458383">Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Parsonage Inn, 210 North Talbot Street, St. Michaels, MD. Concept preview by AppMend, not the official website.</div></footer>
+
+<div class="callbar">
+  <a class="btn line" href="tel:+14107458383">Call</a>
+  <a class="btn" href="https://resnexus.com/resnexus/reservations/lodging/B74403A3-A048-4E60-8E78-999E2A7FF3A8">Book direct</a>
+</div>
+
+<script>
+// Room data copied from parsonage-inn.com. a = floor area in sq ft, used to size each tile.
+const rooms = [
+  {n:1, name:"The Parson's Study", bed:"King", dim:"12' x 15'", a:180, where:"First floor", feat:"Wood-burning fireplace, wingback chairs, TV and a private bath with shower.", tags:["Wood-burning fireplace"]},
+  {n:2, name:"Dr. Jos. Seth Master Bedroom", bed:"King", dim:"12' x 15'", a:180, where:"Second floor", feat:"Our most popular room. Two upholstered chairs, TV, a shower open to the room, and a door to the sun deck.", tags:["Sun deck"]},
+  {n:3, name:"Martha's Bedroom", bed:"Queen", dim:"12' x 12'5\"", a:149, where:"Second floor", feat:"A chair, TV and private bath with shower.", tags:[]},
+  {n:4, name:"Hannah's Bedroom", bed:"Queen", dim:"12' x 11'", a:132, where:"Second floor", feat:"A chair, TV, private bath with shower, and access to the sun deck.", tags:["Sun deck"]},
+  {n:5, name:"Sunny Afternoons", bed:"Queen", dim:"12' x 14'", a:168, where:"Ground floor", feat:"Gas fireplace, wingback chair, TV, shower, and a private entrance to the parking lot.", tags:["Gas fireplace","Private entrance","Pets welcome (fee)"]},
+  {n:6, name:"A Nautical Adventure", bed:"Queen", dim:"11'4\" x 13'5\"", a:152, where:"Ground floor", feat:"Wingback chair and an ADA-accessible tub and shower with grab bars. Private entrance to the parking lot.", tags:["ADA accessible","Private entrance","Pets welcome (fee)"]},
+  {n:7, name:"Afternoon Hideaway", bed:"Queen", dim:"12' x 14'", a:168, where:"First floor", feat:"Gas fireplace, chaise lounge, TV, shower, and a private entrance to the parking lot.", tags:["Gas fireplace","Private entrance","Pets welcome (fee)"]},
+  {n:8, name:"The Dodson King Suite", bed:"King", dim:"11' x 16'", a:176, where:"Suite with sitting room", feat:"TV, chair and shower, plus a sitting room with a small table, two chairs and a refrigerator, and a small deck outside.", tags:["Sitting room","Refrigerator","Deck"]}
+];
+const tiles = document.getElementById('tiles'), detail = document.getElementById('detail');
+const book = "https://resnexus.com/resnexus/reservations/lodging/B74403A3-A048-4E60-8E78-999E2A7FF3A8";
+function show(i) {
+  const r = rooms[i];
+  tiles.querySelectorAll('.tile').forEach((t, j) => t.setAttribute('aria-pressed', j === i));
+  detail.innerHTML = `<h3>${r.name}</h3><p class="meta">Room ${r.n}, ${r.bed} bed, ${r.dim}, ${r.where}</p><p class="feat">${r.feat}</p>` +
+    (r.tags.length ? `<ul class="tags">${r.tags.map(t => `<li>${t}</li>`).join('')}</ul>` : '<div style="height:22px"></div>') +
+    `<a class="btn" href="${book}">Book ${r.name}</a>`;
+  detail.classList.remove('fade-swap'); void detail.offsetWidth; detail.classList.add('fade-swap');
+}
+rooms.forEach((r, i) => {
+  const b = document.createElement('button');
+  b.className = 'tile'; b.type = 'button'; b.style.setProperty('--a', r.a);
+  b.innerHTML = `<span class="no">${r.n}</span><span class="nm">${r.name}</span><span class="dim">${r.bed}, ${r.dim}</span>`;
+  b.addEventListener('click', () => { show(i); if (innerWidth < 960) detail.parentElement.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
+  tiles.appendChild(b);
+});
+show(1);
+</script>
+</body>
+</html>

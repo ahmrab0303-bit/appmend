@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Glencoe Family Dentistry: concept preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0f2b2a; --muted:#4f6b69; --sea:#0f766e; --mint:#e6f4f1; --cream:#fbf8f3; --sun:#f2b54a; --line:#dbe7e4; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:17px/1.6 Inter,system-ui,sans-serif; color:var(--ink); background:var(--cream); }
+  h1,h2,h3 { font-family:Fraunces,Georgia,serif; font-weight:600; letter-spacing:-.02em; line-height:1.08; margin:0; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  .preview { background:var(--ink); color:#cfe7e3; font-size:13px; text-align:center; padding:7px 12px; }
+  nav { position:sticky; top:0; z-index:10; background:rgba(251,248,243,.88); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  nav .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .brand { font-family:Fraunces,serif; font-size:21px; font-weight:600; display:flex; gap:10px; align-items:center; text-decoration:none; }
+  .brand svg { width:30px; height:30px; }
+  .links { display:flex; gap:26px; font-size:15px; }
+  .links a { text-decoration:none; color:var(--muted); }
+  .links a:hover { color:var(--ink); }
+  .btn { display:inline-flex; align-items:center; gap:8px; background:var(--sea); color:#fff; text-decoration:none; padding:12px 20px; border-radius:999px; font-weight:600; font-size:15px; transition:transform .2s, box-shadow .2s; }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 10px 24px -10px rgba(15,118,110,.7); }
+  .btn.ghost { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+  .hero { padding:80px 0 70px; position:relative; overflow:hidden; }
+  .hero .wrap { display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; }
+  .eyebrow { display:inline-block; background:var(--mint); color:var(--sea); font-weight:600; font-size:13px; letter-spacing:.08em; text-transform:uppercase; padding:6px 12px; border-radius:999px; margin-bottom:20px; }
+  .hero h1 { font-size:clamp(42px,6vw,74px); }
+  .hero h1 em { font-style:italic; color:var(--sea); }
+  .hero p { font-size:19px; color:var(--muted); max-width:46ch; margin:22px 0 30px; }
+  .cta-row { display:flex; gap:12px; flex-wrap:wrap; }
+  .orb { aspect-ratio:1; border-radius:42% 58% 55% 45% / 48% 42% 58% 52%; background:radial-gradient(circle at 30% 30%, #9ee0d4, var(--sea) 60%, #0b4f4a); position:relative; animation:morph 12s ease-in-out infinite; box-shadow:0 40px 80px -30px rgba(15,118,110,.55); }
+  .orb::after { content:""; position:absolute; inset:18%; border-radius:50%; background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.55), transparent 55%); }
+  .badge { position:absolute; background:#fff; border-radius:16px; padding:14px 16px; box-shadow:0 18px 40px -18px rgba(15,43,42,.4); font-size:14px; animation:float 6s ease-in-out infinite; }
+  .badge b { display:block; font-family:Fraunces,serif; font-size:24px; }
+  .b1 { left:-6%; bottom:14%; } .b2 { right:-4%; top:10%; animation-delay:-3s; }
+  @keyframes morph { 50% { border-radius:58% 42% 45% 55% / 52% 58% 42% 48%; transform:rotate(8deg); } }
+  @keyframes float { 50% { transform:translateY(-12px); } }
+  .strip { background:var(--ink); color:#e9f5f2; }
+  .strip .wrap { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; padding:26px 24px; font-size:15px; }
+  .strip b { display:block; font-family:Fraunces,serif; font-size:22px; color:var(--sun); }
+  section { padding:90px 0; }
+  .head { max-width:640px; margin-bottom:44px; }
+  .head h2 { font-size:clamp(32px,4.4vw,48px); }
+  .head p { color:var(--muted); font-size:18px; margin-top:14px; }
+  .services { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .svc { background:#fff; border:1px solid var(--line); border-radius:20px; padding:24px; transition:transform .3s, border-color .3s; }
+  .svc:hover { transform:translateY(-6px); border-color:var(--sea); }
+  .svc .ic { width:44px; height:44px; border-radius:12px; background:var(--mint); display:grid; place-items:center; margin-bottom:16px; font-size:22px; }
+  .svc h3 { font-size:21px; margin-bottom:8px; }
+  .svc p { color:var(--muted); font-size:15px; margin:0; }
+  .feature { background:var(--mint); border-radius:28px; padding:56px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .feature h2 { font-size:clamp(30px,4vw,44px); }
+  .big { font-family:Fraunces,serif; font-size:clamp(80px,12vw,150px); color:var(--sea); line-height:.9; }
+  .big small { font-size:.28em; display:block; color:var(--ink); }
+  .reviews { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .rev { background:#fff; border-radius:20px; padding:26px; border:1px solid var(--line); }
+  .stars { color:var(--sun); letter-spacing:2px; }
+  .rev p { margin:12px 0 16px; }
+  .rev span { font-weight:600; font-size:14px; color:var(--muted); }
+  .visit { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:24px; padding:32px; }
+  .card h3 { font-size:26px; margin-bottom:16px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:9px 0; border-bottom:1px solid var(--line); }
+  td:last-child { text-align:right; font-weight:500; }
+  tr.today td { color:var(--sea); font-weight:700; }
+  .final { text-align:center; background:var(--ink); color:#fff; border-radius:28px; padding:70px 24px; }
+  .final h2 { font-size:clamp(34px,5vw,56px); }
+  .final p { color:#b8d6d1; font-size:18px; margin:16px 0 28px; }
+  .final .btn { background:var(--sun); color:var(--ink); }
+  footer { padding:40px 0 100px; color:var(--muted); font-size:14px; }
+  .callbar { display:none; }
+  .reveal { opacity:0; transform:translateY(28px); transition:opacity .8s ease, transform .8s ease; }
+  .reveal.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce) { *,.reveal { animation:none!important; transition:none!important; opacity:1!important; transform:none!important; } }
+  @media (max-width:860px) {
+    .links, nav .btn { display:none; }
+    .brand { font-size:17px; }
+    .hero .wrap, .feature, .visit { grid-template-columns:1fr; }
+    .orb-wrap { max-width:320px; margin:0 auto; }
+    .services { grid-template-columns:1fr 1fr; }
+    .reviews { grid-template-columns:1fr; }
+    .strip .wrap { grid-template-columns:1fr 1fr; }
+    .feature { padding:32px; }
+    .callbar { display:flex; position:fixed; bottom:12px; left:12px; right:12px; z-index:20; gap:8px; }
+    .callbar a { flex:1; justify-content:center; }
+  }
+  @media (max-width:520px) { .services { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="preview">Concept preview made by AppMend for Glencoe Family Dentistry. This is not the official website.</div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-4-3-11-2-11 6 0 6 2 9 3 14 .6 3 3.4 3 4 0l1.5-6c.4-1.4 2.6-1.4 3 0L18 24c.6 3 3.4 3 4 0 1-5 3-8 3-14 0-8-7-9-9-6z" fill="#0f766e"/></svg>
+      Glencoe Family Dentistry
+    </a>
+    <div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+    <a class="btn" href="tel:+15192872139">Call 519-287-2139</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Welcoming new patients</span>
+      <h1>Full-service dental care, <em>close to home.</em></h1>
+      <p>Family check-ups, one-visit crowns, implants, wisdom teeth and sedation, all in one modern office on Main Street in Glencoe.</p>
+      <div class="cta-row">
+        <a class="btn" href="#book">Request an appointment</a>
+        <a class="btn ghost" href="tel:+15192872139">Call now</a>
+      </div>
+    </div>
+    <div class="orb-wrap reveal" style="position:relative">
+      <div class="orb"></div>
+      <div class="badge b1"><b>90 min</b>one-visit crowns</div>
+      <div class="badge b2"><b>38</b>patient reviews</div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>Kids to seniors</b>Care for the whole family</div>
+    <div><b>Open late</b>Wednesdays until 8 pm</div>
+    <div><b>Saturdays</b>8 am to 2 pm</div>
+    <div><b>Sedation</b>Options for nervous patients</div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Everything your smile needs, under one roof.</h2>
+      <p>No referrals to the city for most treatments. From a child's first visit to implants, we plan it, explain it and do it here.</p>
+    </div>
+    <div class="services">
+      <div class="svc reveal"><div class="ic">🧒</div><h3>Kids' dentistry</h3><p>The first visit matters most. We make it easy, so kids keep smiling for years.</p></div>
+      <div class="svc reveal"><div class="ic">✨</div><h3>Check-ups &amp; cleaning</h3><p>Preventive care with low-radiation digital X-rays.</p></div>
+      <div class="svc reveal"><div class="ic">👑</div><h3>One-visit crowns</h3><p>Designed, made and fitted in about 90 minutes, not over 2 or 3 visits.</p></div>
+      <div class="svc reveal"><div class="ic">🦷</div><h3>Dental implants</h3><p>Replace a single tooth or several, or secure your dentures, all in one location.</p></div>
+      <div class="svc reveal"><div class="ic">😴</div><h3>Surgery &amp; sleep dentistry</h3><p>Wisdom teeth removal with different levels of sedation, close to home.</p></div>
+      <div class="svc reveal"><div class="ic">🙂</div><h3>Dentures</h3><p>We find the solution that fits your life and stay with you from start to finish.</p></div>
+      <div class="svc reveal"><div class="ic">💎</div><h3>Cosmetic dentistry</h3><p>Whitening and cosmetic treatment. Your smile is an asset.</p></div>
+      <div class="svc reveal"><div class="ic">🗂️</div><h3>Treatment planning</h3><p>Clear consultations so you know your options and costs before anything starts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="feature reveal">
+      <div class="big">90<small>minutes for a porcelain crown</small></div>
+      <div>
+        <h2>One visit instead of three.</h2>
+        <p style="color:var(--muted);font-size:18px">With digital dentistry, we scan, design, mill and fit your crown in a single appointment. That means no temporary crown and no second trip.</p>
+        <a class="btn" href="#book">Ask about one-visit crowns</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal"><h2>Neighbours who trust us.</h2></div>
+    <div class="reviews">
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"Being able to have this done in our home town was invaluable. Keep up the great work!"</p><span>Cassie V.</span></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"Very professional and every step was explained to me. I felt very comfortable and confident."</p><span>Lorelei P.</span></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"Super clean environment. The staff there are amazing, super kind and supportive."</p><span>Carlie H.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap visit">
+    <div class="card reveal">
+      <h3>Office hours</h3>
+      <table id="hours">
+        <tr><td>Monday</td><td>9:00 am to 5:00 pm</td></tr>
+        <tr><td>Tuesday</td><td>9:00 am to 5:00 pm</td></tr>
+        <tr><td>Wednesday</td><td>9:00 am to 8:00 pm</td></tr>
+        <tr><td>Thursday</td><td>10:00 am to 5:00 pm</td></tr>
+        <tr><td>Friday</td><td>8:00 am to 2:00 pm</td></tr>
+        <tr><td>Saturday</td><td>Contact office</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+    </div>
+    <div class="card reveal">
+      <h3>Find us</h3>
+      <p style="font-size:18px;margin:0 0 18px">265 Main Street, Unit A<br>Glencoe, ON N0L 1M0</p>
+      <p style="margin:0 0 22px"><a href="tel:+15192872139">519-287-2139</a><br><a href="mailto:contact@glencoesmiles.com">contact@glencoesmiles.com</a></p>
+      <a class="btn ghost" href="https://maps.google.com/?q=265+Main+Street+Glencoe+ON" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2>New patients are welcome.</h2>
+      <p>Call us, or request a time and our team will get back to you during office hours.</p>
+      <a class="btn" href="tel:+15192872139">Call 519-287-2139</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Glencoe Family Dentistry · 265 Main Street, Unit A, Glencoe, ON. Concept preview by AppMend, not the official website.</div></footer>
+
+<div class="callbar"><a class="btn" href="tel:+15192872139">Call</a><a class="btn ghost" style="background:#fff" href="#book">Book</a></div>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 80 + 'ms'; io.observe(el); });
+  // highlight today's hours (Mon=row 0)
+  const rows = document.querySelectorAll('#hours tr'); rows[(new Date().getDay() + 6) % 7].classList.add('today');
+</script>
+</body>
+</html>
