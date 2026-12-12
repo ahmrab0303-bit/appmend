@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eklunds Mora, VVS, el och värme i norra Dalarna: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för Eklunds Mora AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --spruce:#1d3a32; --spruce-2:#28493f; --spruce-3:#3d6155; --snow:#f3f5f2; --white:#fff;
+    --ink:#17211d; --muted:#52605a; --line:#d4dbd6; --copper:#b5622f; --copper-lt:#d98a55;
+    --font:"Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--font); color:var(--ink); background:var(--snow); overflow-x:hidden; }
+  ::selection { background:var(--copper-lt); color:var(--ink); }
+  a { color:inherit; text-underline-offset:3px; }
+  :focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
+  h1, h2, h3 { margin:0; font-weight:700; line-height:1.02; letter-spacing:-.025em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--ink); color:#c8d2cd; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(243,245,242,.96); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.1; }
+  .brand b { display:block; font-size:22px; letter-spacing:-.02em; }
+  .brand span { font-size:13px; color:var(--muted); }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 22px; border-radius:999px; font:600 16px/1 var(--font); text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-copper, nav .btn { background:var(--copper); color:#fff; }
+  .btn-copper:hover, nav .btn:hover { background:#9d5226; color:#fff; text-decoration:none; }
+  .btn-line { border-color:var(--spruce); color:var(--spruce); }
+  .btn-line:hover { background:var(--spruce); color:#fff; }
+  .btn-snow { background:var(--snow); color:var(--spruce); }
+
+  .hero { padding:80px 0 88px; }
+  .hero .wrap { display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:end; }
+  .hero h1 { font-size:clamp(46px,6.4vw,90px); color:var(--spruce); }
+  .hero .lede { font-size:20px; color:var(--muted); max-width:46ch; margin:26px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+  .crafts { list-style:none; margin:0; padding:0; border-top:2px solid var(--spruce); }
+  .crafts li { display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--line); font-size:18px; }
+  .crafts li span { color:var(--muted); font-size:15px; }
+  .crafts-note { margin-top:14px; color:var(--muted); font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:44px; }
+  .head h2 { font-size:clamp(38px,4.8vw,64px); color:var(--spruce); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .areas { background:var(--spruce); color:#e2ebe6; }
+  .areas .head h2 { color:#fff; }
+  .areas .head p { color:#b9cac2; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--spruce-3); }
+  .area { padding:28px 26px 32px 0; border-bottom:1px solid var(--spruce-3); }
+  .area:not(:nth-child(3n+1)) { padding-left:26px; border-left:1px solid var(--spruce-3); }
+  .area h3 { font-size:26px; color:#fff; }
+  .area p { color:#b9cac2; margin-top:10px; font-size:16px; max-width:38ch; }
+  .area .chain { display:block; margin-top:4px; color:var(--copper-lt); font-size:14px; }
+
+  /* Signature moment: a copper pipe runs down the family history and is laid as you scroll */
+  .story .wrap { display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; }
+  .story .intro { position:sticky; top:110px; align-self:start; }
+  .story .intro h2 { font-size:clamp(38px,4.8vw,64px); color:var(--spruce); }
+  .story .intro p { color:var(--muted); font-size:18px; margin-top:18px; max-width:40ch; }
+  .line { position:relative; padding-left:64px; }
+  .pipe { position:absolute; left:14px; top:8px; bottom:8px; width:24px; }
+  .pipe svg { width:100%; height:100%; overflow:visible; }
+  .pipe .bg { stroke:var(--line); }
+  .pipe .cu { stroke:var(--copper); stroke-dasharray:1; stroke-dashoffset:var(--off,1); }
+  .era { position:relative; padding:0 0 46px; }
+  .era:last-child { padding-bottom:0; }
+  .era::before { content:""; position:absolute; left:-58px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--snow); border:3px solid var(--copper); }
+  .era b { display:block; font-size:15px; color:var(--copper); font-weight:600; font-variant-numeric:tabular-nums; }
+  .era h3 { font-size:28px; margin-top:4px; }
+  .era p { color:var(--muted); margin-top:8px; max-width:52ch; }
+
+  .voices { background:var(--white); border-block:1px solid var(--line); }
+  .quotes { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; }
+  .quotes blockquote { margin:0; }
+  .quotes blockquote p { font-size:22px; line-height:1.35; letter-spacing:-.01em; }
+  .quotes blockquote:first-child p { font-size:clamp(28px,3vw,38px); color:var(--spruce); font-weight:600; line-height:1.15; }
+  .quotes cite { display:block; margin-top:14px; font-style:normal; color:var(--muted); font-size:15px; }
+  .quotes-note { margin-top:36px; color:var(--muted); font-size:15px; }
+
+  .quote { background:var(--spruce); color:#e2ebe6; }
+  .quote .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:72px; align-items:start; }
+  .quote h2 { font-size:clamp(38px,4.8vw,64px); color:#fff; }
+  .quote .lede { color:#b9cac2; font-size:18px; margin:18px 0 26px; max-width:40ch; }
+  address { font-style:normal; font-size:18px; line-height:1.9; }
+  address a { color:#fff; }
+  form { display:grid; grid-template-columns:1fr 1fr; gap:16px; background:var(--spruce-2); padding:30px; border-radius:14px; }
+  form .full { grid-column:1 / -1; }
+  form label { font-weight:600; font-size:15px; color:#fff; }
+  form input, form select, form textarea { display:block; width:100%; margin-top:6px; font:16px var(--font); padding:12px 14px; border:1.5px solid var(--spruce-3); border-radius:8px; background:var(--spruce); color:#fff; }
+  form input:focus, form select:focus, form textarea:focus { border-color:var(--copper-lt); outline:none; }
+  form textarea { min-height:110px; resize:vertical; }
+  .fine { font-size:13px; color:#b9cac2; }
+  #err:empty { display:none; }
+  #err { color:#f6c9a8; }
+  .sent { display:none; background:var(--spruce-2); border:2px solid var(--copper-lt); border-radius:14px; padding:24px; }
+  .quote.done form { display:none; }
+  .quote.done .sent { display:block; }
+
+  footer { background:var(--ink); color:#a9b8b1; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#e2ebe6; }
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .story .wrap, .quote .wrap, .quotes { grid-template-columns:1fr; gap:36px; }
+    .story .intro { position:static; }
+    .grid { grid-template-columns:1fr 1fr; }
+    .area, .area:not(:nth-child(3n+1)) { padding:24px 20px 26px 0; border-left:0; }
+    .area:nth-child(even) { padding-left:20px; border-left:1px solid var(--spruce-3); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding:48px 0 64px; }
+    .hero .lede { font-size:18px; }
+    section { padding:64px 0; }
+    .grid { grid-template-columns:1fr; }
+    .area, .area:nth-child(even) { padding:22px 0; border-left:0; }
+    .line { padding-left:48px; }
+    .pipe { left:6px; }
+    .era::before { left:-46px; }
+    form { grid-template-columns:1fr; padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.2fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--spruce); }
+    .mbar .btn { padding:14px 10px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    .pipe .cu { stroke-dashoffset:0 !important; }
+    .btn { transition:none; }
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">Förhandsvisning gjord av AppMend för Eklunds Mora AB. Detta är inte den officiella hemsidan.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Eklunds Mora</b><span>VVS, el och värme i norra Dalarna</span></a>
+    <nav aria-label="Huvudmeny">
+      <a href="#omraden">Vi hjälper till med</a>
+      <a href="#historia">Vår historia</a>
+      <a href="#omdomen">Omdömen</a>
+      <a href="#offert">Kontakt</a>
+      <a class="btn" href="tel:+46250585000">Ring 0250-585 000</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Värme, sanitet, el, kyl och brasvärme i norra Dalarna</h1>
+        <p class="lede">Ett familjeföretag i Mora sedan 1996, med rötter i 1940-talet. Ett 40-tal medarbetare och över 25 servicefordon, från mindre servicejobb till större entreprenader.</p>
+        <div class="row">
+          <a class="btn btn-copper" href="#offert">Få ett kostnadsfritt förslag</a>
+          <a class="btn btn-line" href="tel:+46250585000">0250-585 000</a>
+        </div>
+      </div>
+      <div>
+        <ul class="crafts" aria-label="Yrken under samma tak">
+          <li>Rörmokare <span>VVS och badrum</span></li>
+          <li>Elektriker <span>Elkedjan</span></li>
+          <li>Kyltekniker <span>Värmepumpar</span></li>
+          <li>Snickare</li>
+          <li>Plattsättare</li>
+          <li>Murare <span>Kaminer och eldstäder</span></li>
+        </ul>
+        <p class="crafts-note">Alla under samma tak, så du har en kontakt genom hela projektet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="omraden" aria-labelledby="omraden-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="omraden-h">Det här hjälper vi till med</h2>
+        <p>Till villaägare, fastighetsägare och bostadsrättsföreningar, från första idé till färdiginstallerad produkt.</p>
+      </div>
+      <div class="grid">
+        <div class="area"><h3>Badrum och VVS</h3><span class="chain">Bad &amp; Värme</span><p>Kompletta badrumsrenoveringar, med 3D-ritningar innan arbetet börjar.</p></div>
+        <div class="area"><h3>Värmepumpar</h3><span class="chain">Thermia och Mitsubishi</span><p>Certifierade installationer. Vi har installerat Thermia sedan början av 2000-talet.</p></div>
+        <div class="area"><h3>Serviceavtal</h3><span class="chain">För värmepumpar</span><p>Löpande service på din värmepump, så att den håller längre.</p></div>
+        <div class="area"><h3>El</h3><span class="chain">Elkedjan</span><p>Elinstallationer för privatpersoner och företag, som certifierad medlem i Elkedjan.</p></div>
+        <div class="area"><h3>Kaminer och brasvärme</h3><span class="chain">Eldabutiken</span><p>Kaminer, eldstäder och brasvärme, från första planering till färdig montering.</p></div>
+        <div class="area"><h3>Butiken i Mora</h3><span class="chain">Skolvägen 6</span><p>Ett brett sortiment inom värme, sanitet, el, kyl och brasvärme.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="historia" aria-labelledby="historia-h">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="historia-h">Tre generationer Eklund</h2>
+        <p>Från en rörmontör på 1940-talet till ett 40-tal medarbetare i dag. Familjen driver fortfarande företaget.</p>
+      </div>
+      <div class="line" id="line">
+        <div class="pipe" aria-hidden="true">
+          <svg viewBox="0 0 24 100" preserveAspectRatio="none">
+            <path class="bg" d="M12 0 V100" stroke-width="8" vector-effect="non-scaling-stroke" fill="none" stroke-linecap="round"/>
+            <path class="cu" d="M12 0 V100" pathLength="1" stroke-width="8" vector-effect="non-scaling-stroke" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="era"><b>1940-talet</b><h3>Gunnar Eklund blir rörmontör</h3><p>Här börjar historien om Eklunds.</p></div>
+        <div class="era"><b>1996</b><h3>Hans och Anders grundar Eklunds VVS AB</h3><p>Sönerna följer sin fars väg. Med stark yrkesstolthet och lokalt engagemang växer företaget snabbt.</p></div>
+        <div class="era"><b>Början av 2000-talet</b><h3>De första värmepumparna från Thermia</h3><p>Ett val som lade grunden för den fortsatta tillväxten.</p></div>
+        <div class="era"><b>Andra generationen</b><h3>Peter och Stefan blir delägare</h3><p>Företaget utvecklas med nya tjänster och en större butiksyta.</p></div>
+        <div class="era"><b>2019</b><h3>Butiken byggs ut och blir en del av Eldabutiken</h3><p>En viktig milstolpe för brasvärmen i Mora.</p></div>
+        <div class="era"><b>I dag</b><h3>VD Stefan Eklund med Ida, Emil, Linnea, Patrik och Henrik Eklund</h3><p>Ett 40-tal medarbetare och fem affärsområden, med bas i Mora.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="voices" id="omdomen" aria-labelledby="omdomen-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="omdomen-h">Vad våra kunder säger</h2>
+        <p>Kundernas egna ord, hämtade från omdömessidan.</p>
+      </div>
+      <div class="quotes">
+        <blockquote><p>”Mycket väl bemött! Micke och Emil på rörmokeriet, full koll och effektiva!”</p><cite>Mikael W, Mora, januari 2026</cite></blockquote>
+        <blockquote><p>”Fick hjälp med nytt badrum! Mycket bra bemötande och riktigt bra produkter!”</p><cite>Laguna Montana, Mora, juni 2025</cite></blockquote>
+        <blockquote><p>”Bra å stort sortiment, personalen trevliga och hjälpsamma”</p><cite>Grå Matz Hedenström, juni 2025</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="offert" aria-labelledby="offert-h">
+    <div class="wrap">
+      <div>
+        <h2 id="offert-h">Få ett kostnadsfritt förslag</h2>
+        <p class="lede">Berätta vad du vill göra, så hör vi av oss med rådgivning och ett förslag. Eller ring 0250-585 000.</p>
+        <address>
+          <strong>Eklunds Mora AB</strong><br>
+          Skolvägen 6, 792 32 Mora<br>
+          <a href="tel:+46250585000">0250-585 000</a><br>
+          <a href="mailto:info@eklundsmora.se">info@eklundsmora.se</a>
+        </address>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label>Namn<input type="text" name="namn" autocomplete="name" required></label>
+          <label>Telefon<input type="tel" name="tel" autocomplete="tel" required></label>
+          <label class="full">Ort<input type="text" name="ort" autocomplete="address-level2" required></label>
+          <label class="full">Vad gäller det?
+            <select name="jobb">
+              <option>Badrumsrenovering</option>
+              <option>Värmepump</option>
+              <option>Serviceavtal för värmepump</option>
+              <option>El</option>
+              <option>Kamin eller eldstad</option>
+              <option>Annat</option>
+            </select>
+          </label>
+          <label class="full">Berätta kort om projektet<textarea name="msg"></textarea></label>
+          <div class="full row"><button class="btn btn-copper" type="submit">Skicka förfrågan</button></div>
+          <p class="full fine" id="err" role="alert"></p>
+        </form>
+        <div class="sent" role="status">
+          <p><strong>Förfrågan klar.</strong> Det här är en förhandsvisning, så inget skickades. På den riktiga sidan går den till Eklunds Mora, som hör av sig med ett förslag.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Innehåll från eklundsmora.se, december 2026. Förhandsvisning gjord av AppMend, inte den officiella hemsidan.</p>
+    <p>Org.nr 556500-1798. <a href="tel:+46250585000">0250-585 000</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-copper" href="tel:+46250585000">Ring 0250-585 000</a>
+  <a class="btn btn-snow" href="#offert">Offert</a>
+</div>
+
+<script>
+(function () {
+  // Lay the copper pipe as the history scrolls past the middle of the screen.
+  var line = document.getElementById('line'), cu = line.querySelector('.cu');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var ticking = false;
+    var draw = function () {
+      var r = line.getBoundingClientRect(), mid = innerHeight * 0.6;
+      var p = Math.min(1, Math.max(0, (mid - r.top) / r.height));
+      cu.style.setProperty('--off', (1 - p).toFixed(3));
+      ticking = false;
+    };
+    addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(draw); } }, { passive: true });
+    draw();
+  }
+
+  var sec = document.getElementById('offert'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    if (!f.namn.value.trim() || f.tel.value.replace(/\D/g, '').length < 7 || !f.ort.value.trim()) {
+      err.textContent = 'Fyll i namn, telefon och ort, så kan vi höra av oss med ett förslag.';
+      return;
+    }
+    sec.classList.add('done');
+  });
+})();
+</script>
+</body>
+</html>

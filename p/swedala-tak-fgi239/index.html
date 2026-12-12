@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Swedala Tak, takbyte och solceller: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för Swedala Tak AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:#132339; --navy-2:#1c3150; --navy-3:#34496a; --sky:#e4eaf0; --white:#fff;
+    --ink:#121c2a; --muted:#4f5c6c; --line:#c9d3dd; --yellow:#f4c300; --wood:#b98a5a; --batten:#caa06a;
+    --font:"Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--font); color:var(--ink); background:var(--sky); overflow-x:hidden; }
+  ::selection { background:var(--yellow); color:var(--ink); }
+  a { color:inherit; text-underline-offset:3px; }
+  :focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+  h1, h2, h3 { margin:0; font-weight:800; line-height:1; letter-spacing:-.03em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--ink); color:#c5cfda; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(228,234,240,.96); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:900; font-size:22px; letter-spacing:-.03em; color:var(--navy); }
+  .brand svg { width:34px; height:26px; }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 22px; border-radius:6px; font:700 16px/1 var(--font); text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease); }
+  .btn-y, nav .btn { background:var(--yellow); color:var(--navy); }
+  .btn-y:hover, nav .btn:hover { background:#ffd633; color:var(--navy); text-decoration:none; }
+  .btn-navy { background:var(--navy); color:#fff; }
+  .btn-navy:hover { background:var(--navy-2); }
+  .btn-ghost { border-color:var(--navy-3); color:#fff; }
+  .btn-ghost:hover { border-color:#fff; }
+
+  .hero { padding:72px 0 64px; }
+  .hero .wrap { display:grid; grid-template-columns:1fr 1.05fr; gap:40px; align-items:center; }
+  .hero h1 { font-size:clamp(48px,6.4vw,92px); color:var(--navy); }
+  .hero .lede { font-size:20px; color:var(--muted); max-width:42ch; margin:24px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  /* Signature moment: the roof is built layer by layer, timber first and tiles last */
+  .build { position:relative; }
+  .build svg { width:100%; height:auto; display:block; overflow:visible; }
+  .layer { opacity:0; transform:translateY(-26px); animation:lay .7s var(--ease) forwards; animation-delay:calc(var(--i) * .5s + .3s); }
+  .house { fill:#d3dbe4; }
+  .legend { list-style:none; margin:10px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:6px 24px; font-size:15px; }
+  .legend li { display:flex; gap:10px; align-items:center; opacity:0; animation:fade .5s var(--ease) forwards; animation-delay:calc(var(--i) * .5s + .5s); }
+  .legend i { width:22px; height:8px; border-radius:2px; background:var(--c); flex:none; }
+  @keyframes lay { to { opacity:1; transform:none; } }
+  @keyframes fade { to { opacity:1; } }
+
+  .facts { background:var(--navy); color:#dbe3ec; }
+  .facts dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; }
+  .facts dl > div { padding:24px 22px; border-left:1px solid var(--navy-3); }
+  .facts dl > div:first-child { border-left:0; padding-left:0; }
+  .facts dt { font-weight:800; font-size:20px; color:#fff; letter-spacing:-.01em; }
+  .facts dd { margin:4px 0 0; color:#9fb0c3; font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(38px,5vw,66px); color:var(--navy); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,1fr); counter-reset:s; border-top:3px solid var(--navy); }
+  .steps li { counter-increment:s; padding:22px 20px 26px 0; }
+  .steps li + li { padding-left:20px; border-left:1px solid var(--line); }
+  .steps li::before { content:counter(s); display:block; font-weight:900; font-size:44px; line-height:1; color:var(--navy); margin-bottom:14px; font-variant-numeric:tabular-nums; }
+  .steps h3 { font-size:21px; letter-spacing:-.02em; }
+  .steps p { color:var(--muted); font-size:15.5px; margin-top:8px; }
+
+  .offer { background:var(--white); border-block:1px solid var(--line); }
+  .offer .wrap { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
+  .pkg { border:2px solid var(--navy); border-radius:10px; padding:30px; }
+  .pkg h3 { font-size:30px; color:var(--navy); }
+  .pkg .price { font-weight:900; font-size:clamp(44px,5vw,64px); letter-spacing:-.03em; margin:10px 0 2px; color:var(--navy); font-variant-numeric:tabular-nums; }
+  .pkg .price small { font-size:.4em; font-weight:700; }
+  .pkg .lbl { color:var(--muted); font-size:15px; }
+  .pkg ul { margin:18px 0 0; padding:0 0 0 20px; }
+  .pkg li { margin:6px 0; }
+  .pkg .cond { margin-top:18px; font-size:14px; color:var(--muted); }
+  .why h2 { font-size:clamp(38px,5vw,60px); color:var(--navy); }
+  .why p { color:var(--muted); margin-top:18px; font-size:18px; max-width:50ch; }
+  .why .franchise { font-size:16px; }
+
+  .where { background:var(--navy); color:#dbe3ec; }
+  .where .head h2 { color:#fff; }
+  .where .head p { color:#9fb0c3; }
+  .lan { display:flex; flex-wrap:wrap; gap:8px 22px; font-weight:700; font-size:clamp(22px,2.4vw,32px); letter-spacing:-.02em; color:#fff; }
+  .lan span:nth-child(odd) { color:#9fb0c3; }
+
+  .bookit { background:var(--navy-2); color:#dbe3ec; }
+  .bookit .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:72px; align-items:start; }
+  .bookit h2 { font-size:clamp(38px,5vw,66px); color:#fff; }
+  .bookit .lede { color:#b4c2d2; font-size:18px; margin:18px 0 26px; max-width:40ch; }
+  address { font-style:normal; font-size:18px; line-height:1.9; }
+  address a { color:#fff; }
+  form { display:grid; grid-template-columns:1fr 1fr; gap:16px; background:var(--navy); padding:30px; border-radius:10px; }
+  form .full { grid-column:1 / -1; }
+  form label { font-weight:600; font-size:15px; color:#fff; }
+  form input, form select, form textarea { display:block; width:100%; margin-top:6px; font:16px var(--font); padding:12px 14px; border:1.5px solid var(--navy-3); border-radius:6px; background:var(--navy-2); color:#fff; }
+  form input:focus, form select:focus, form textarea:focus { border-color:var(--yellow); outline:none; }
+  form textarea { min-height:100px; resize:vertical; }
+  .fine { font-size:13px; color:#9fb0c3; }
+  #err:empty { display:none; }
+  #err { color:#ffe08a; }
+  .sent { display:none; background:var(--navy); border:2px solid var(--yellow); border-radius:10px; padding:24px; }
+  .bookit.done form { display:none; }
+  .bookit.done .sent { display:block; }
+
+  footer { background:var(--ink); color:#9fb0c3; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#dbe3ec; }
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .offer .wrap, .bookit .wrap { grid-template-columns:1fr; gap:36px; }
+    .steps { grid-template-columns:1fr 1fr; }
+    .steps li, .steps li + li { padding:22px 20px 22px 0; border-left:0; border-bottom:1px solid var(--line); }
+    .facts dl { grid-template-columns:1fr 1fr; }
+    .facts dl > div:nth-child(3) { border-left:0; padding-left:0; }
+    .facts dl > div:nth-child(n+3) { border-top:1px solid var(--navy-3); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding-top:44px; }
+    .hero .lede { font-size:18px; }
+    section { padding:64px 0; }
+    .steps { grid-template-columns:1fr; }
+    .legend { grid-template-columns:1fr; }
+    .facts dl { grid-template-columns:1fr; }
+    .facts dl > div, .facts dl > div:nth-child(3) { border-left:0; padding:14px 0; }
+    .facts dl > div + div { border-top:1px solid var(--navy-3); }
+    .pkg { padding:22px; }
+    form { grid-template-columns:1fr; padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.1fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--navy); }
+    .mbar .btn { padding:14px 8px; font-size:15px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    .layer, .legend li { animation:none; opacity:1; transform:none; }
+    .btn { transition:none; }
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">Förhandsvisning gjord av AppMend för Swedala Tak AB. Detta är inte den officiella hemsidan.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 34 26" aria-hidden="true"><path d="M2 24 L17 4 L32 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M9 24 L17 14 L25 24" fill="none" stroke="#f4c300" stroke-width="4" stroke-linejoin="round"/></svg>
+      Swedala Tak
+    </a>
+    <nav aria-label="Huvudmeny">
+      <a href="#sa-gar-det-till">Så går det till</a>
+      <a href="#erbjudande">Takerbjudande</a>
+      <a href="#har-finns-vi">Här finns vi</a>
+      <a href="#hembesok">Kontakt</a>
+      <a class="btn" href="#hembesok">Boka gratis hembesök</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Takbyte och solceller att lita på</h1>
+        <p class="lede">Swedala Tak byter ditt tak och installerar dina solceller på samma sätt i hela Sverige, från Ystad till Umeå. Med fokus på säkerhet, god arbetsmiljö och kvalitetssäkring ger vi 20 års totalgaranti.</p>
+        <div class="row">
+          <a class="btn btn-y" href="#hembesok">Boka gratis hembesök</a>
+          <a class="btn btn-navy" href="tel:+4620270300">Ring 020-270 300</a>
+        </div>
+      </div>
+      <div class="build">
+        <svg viewBox="0 0 600 400" role="img" aria-label="Takets lager: virke, tätskiktsduk, läkt och ytskikt">
+          <rect class="house" x="96" y="318" width="408" height="82"/>
+          <polygon class="house" points="96,318 300,122 504,318"/>
+          <g class="layer" style="--i:0"><polyline points="70,330 300,108 530,330" fill="none" stroke="#b98a5a" stroke-width="12" stroke-linejoin="round"/></g>
+          <g class="layer" style="--i:1"><polyline points="58,318 300,86 542,318" fill="none" stroke="#5d6d82" stroke-width="5" stroke-linejoin="round"/></g>
+          <g class="layer" style="--i:2"><polyline points="46,306 300,64 554,306" fill="none" stroke="#caa06a" stroke-width="9" stroke-dasharray="10 26" stroke-linejoin="round"/></g>
+          <g class="layer" style="--i:3"><polyline points="30,292 300,38 570,292" fill="none" stroke="#132339" stroke-width="18" stroke-dasharray="40 4" stroke-linejoin="round"/><path d="M286 40 L300 26 L314 40" fill="none" stroke="#f4c300" stroke-width="8" stroke-linejoin="round"/></g>
+        </svg>
+        <ul class="legend" aria-hidden="true">
+          <li style="--i:0;--c:#b98a5a">Svenskt certifierat virke</li>
+          <li style="--i:1;--c:#5d6d82">Ny tätskiktsduk</li>
+          <li style="--i:2;--c:#caa06a">Ny läkt, 25x48 mm</li>
+          <li style="--i:3;--c:#132339">Nytt ytskikt</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <dl>
+        <div><dt>Kostnadsfri takkontroll</dt><dd>Hembesök utan köpkrav</dd></div>
+        <div><dt>Offert med fast pris</dt><dd>Efter att vi sett taket</dd></div>
+        <div><dt>20 års totalgaranti</dt><dd>På både arbete och material</dd></div>
+        <div><dt>35 takmästare</dt><dd>I olika delar av landet</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="sa-gar-det-till" aria-labelledby="steg-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="steg-h">Så går ett takbyte till</h2>
+        <p>Att byta tak är ett stort beslut. Därför följer varje takbyte samma fem steg, var i landet du än bor.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Takkontroll och offert</h3><p>En erfaren takmästare undersöker taket både utvändigt och invändigt innan du får en offert.</p></li>
+        <li><h3>Gemensam planering</h3><p>Vi går igenom tidsplan, praktiska detaljer och särskilda önskemål tillsammans.</p></li>
+        <li><h3>Takläggning</h3><p>Takläggarna arbetar efter en tydlig process med god arbetsmiljö och höga säkerhetskrav.</p></li>
+        <li><h3>Kontroll och avslut</h3><p>Vi går igenom egenkontrollen tillsammans, så att du känner dig trygg med ditt nya tak.</p></li>
+        <li><h3>Garanti och uppföljning</h3><p>Du får dokumentation, garantibevis och ett uppföljningssamtal.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="offer" id="erbjudande" aria-labelledby="erbj-h">
+    <div class="wrap">
+      <div class="pkg">
+        <h3 id="erbj-h">Takpaket Optimal</h3>
+        <p class="price">195 900 <small>kr</small></p>
+        <p class="lbl">Exempelpris</p>
+        <ul>
+          <li>Trygg Total, 20 års totalgaranti</li>
+          <li>Nytt ytskikt och ny tätskiktsduk</li>
+          <li>Ny läkt (25x48 mm)</li>
+          <li>Svenskt certifierat virke</li>
+        </ul>
+        <p class="cond">Prisexemplet är uträknat 10 juni 2026 och gäller ett sadeltak med 150 kvm takyta utan skorsten. Priset kan variera med materialkostnad, ställningskostnad och transportkostnad beroende på var i landet projektet görs.</p>
+      </div>
+      <div class="why">
+        <h2>Samma tak i hela Sverige</h2>
+        <p>Swedala Tak började lägga tak 2014 i ett litet kontor i Smedjebacken. Under 2025 gjorde vi 1 150 tak- och solcellsinstallationer.</p>
+        <p>Vi byter också tak och monterar solceller i samma projekt, med integrerade solcellstak eller solceller på en del av taket.</p>
+        <p class="franchise">Swedala Tak är en franchiseorganisation. Våra takmästare driver egna takläggningsföretag under ett gemensamt varumärke, med ett servicekontor i Borlänge.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="where" id="har-finns-vi" aria-labelledby="where-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="where-h">Här finns vi</h2>
+        <p>Takmästare i 16 län. Hör av dig så kopplar vi dig till den som har ditt område.</p>
+      </div>
+      <p class="lan"><span>Dalarna</span><span>Gävleborg</span><span>Halland</span><span>Kalmar län</span><span>Kronoberg</span><span>Skåne</span><span>Stockholm</span><span>Södermanland</span><span>Örebro</span><span>Östergötland</span><span>Uppsala län</span><span>Västmanland</span><span>Jönköpings län</span><span>Västra Götaland</span><span>Värmland</span><span>Västerbottens län</span></p>
+    </div>
+  </section>
+
+  <section class="bookit" id="hembesok" aria-labelledby="hem-h">
+    <div class="wrap">
+      <div>
+        <h2 id="hem-h">Boka gratis hembesök</h2>
+        <p class="lede">Vi kontrollerar alltid ditt tak kostnadsfritt innan offert, helt utan köpkrav. Fyll i dina uppgifter så hör vi av oss inom kort.</p>
+        <address>
+          <strong>Swedala Tak AB</strong><br>
+          Humanistgatan 2a, 781 70 Borlänge<br>
+          <a href="tel:+4620270300">020-270 300</a><br>
+          <a href="mailto:info@swedalatak.se">info@swedalatak.se</a>
+        </address>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label>Namn<input type="text" name="namn" autocomplete="name" required></label>
+          <label>Telefon<input type="tel" name="tel" autocomplete="tel" required></label>
+          <label class="full">Postnummer<input type="text" name="postnr" inputmode="numeric" autocomplete="postal-code" required></label>
+          <label class="full">Vad gäller det?
+            <select name="jobb">
+              <option>Takbyte</option>
+              <option>Takbyte och solceller</option>
+              <option>Integrerat solcellstak</option>
+              <option>Solcellsinstallation</option>
+              <option>Kostnadsfri takkontroll</option>
+            </select>
+          </label>
+          <label class="full">Något mer vi bör veta?<textarea name="msg"></textarea></label>
+          <div class="full row"><button class="btn btn-y" type="submit">Boka hembesök</button></div>
+          <p class="full fine" id="err" role="alert"></p>
+        </form>
+        <div class="sent" role="status">
+          <p><strong>Bokningen är klar att skickas.</strong> Det här är en förhandsvisning, så inget skickades. På den riktiga sidan går den till takmästaren i ditt område.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Innehåll från swedalatak.se, december 2026. Förhandsvisning gjord av AppMend, inte den officiella hemsidan.</p>
+    <p>Org.nr 559139-0967. Godkänd för F-skatt.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-y" href="tel:+4620270300">Ring 020-270 300</a>
+  <a class="btn btn-ghost" href="#hembesok">Gratis hembesök</a>
+</div>
+
+<script>
+(function () {
+  var sec = document.getElementById('hembesok'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    if (!f.namn.value.trim() || f.tel.value.replace(/\D/g, '').length < 7 || f.postnr.value.replace(/\D/g, '').length !== 5) {
+      err.textContent = 'Fyll i namn, telefon och ett postnummer med fem siffror, så hittar vi takmästaren närmast dig.';
+      return;
+    }
+    sec.classList.add('done');
+  });
+})();
+</script>
+</body>
+</html>

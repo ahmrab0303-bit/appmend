@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gästrike Takmontage, takbyte i Gävle och Sandviken: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för Gästrike Takmontage AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --char:#262321; --char-2:#33302c; --char-3:#4a4641; --mist:#eef1f1; --white:#fff;
+    --ink:#1e1c1a; --muted:#58554f; --line:#d3d6d4; --water:#46b5c6; --water-dk:#2f93a4; --tile:#9a4a36;
+    --font:"Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--font); color:var(--ink); background:var(--mist); overflow-x:hidden; }
+  ::selection { background:var(--water); color:var(--ink); }
+  a { color:inherit; text-underline-offset:3px; }
+  :focus-visible { outline:3px solid var(--water); outline-offset:3px; }
+  h1, h2, h3 { margin:0; font-weight:800; line-height:1.02; letter-spacing:-.03em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:#141210; color:#c9c6c1; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:var(--char); color:#fff; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.1; }
+  .brand b { display:block; font-weight:900; font-size:21px; letter-spacing:-.02em; }
+  .brand span { font-size:13px; color:#aaa59e; }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:#d2cec8; }
+  nav a:hover { color:#fff; text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 22px; border-radius:8px; font:700 16px/1 var(--font); text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease); }
+  .btn-w, nav .btn { background:var(--water); color:var(--char); }
+  .btn-w:hover, nav .btn:hover { background:#6cc8d6; color:var(--char); text-decoration:none; }
+  .btn-ghost { border-color:var(--char-3); color:#fff; }
+  .btn-ghost:hover { border-color:#fff; }
+  .btn-char { background:var(--char); color:#fff; }
+  .btn-char:hover { background:var(--ink); }
+
+  .hero { background:var(--char); color:#fff; padding:64px 0 80px; }
+  .hero .wrap { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .hero h1 { font-size:clamp(42px,5.4vw,78px); }
+  .hero .lede { font-size:19px; color:#d2cec8; max-width:44ch; margin:22px 0 30px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  /* Signature moment: drag the water line across a mossy roof to see it washed */
+  .wash { position:relative; aspect-ratio:5/4; border-radius:10px; overflow:hidden; box-shadow:0 30px 60px -24px rgba(0,0,0,.7); --x:50%; touch-action:pan-y; }
+  .wash svg { position:absolute; inset:0; width:100%; height:100%; }
+  .wash .before { clip-path:inset(0 calc(100% - var(--x)) 0 0); }
+  .wash .handle { position:absolute; top:0; bottom:0; left:var(--x); width:3px; margin-left:-1.5px; background:var(--water); box-shadow:0 0 0 1px rgba(0,0,0,.25); pointer-events:none; }
+  .wash .handle::after { content:""; position:absolute; top:50%; left:50%; width:44px; height:44px; margin:-22px; border-radius:50%; background:var(--water); box-shadow:0 6px 18px rgba(0,0,0,.35); }
+  .wash .tag { position:absolute; top:14px; padding:4px 10px; border-radius:4px; background:rgba(20,18,16,.72); color:#fff; font-size:14px; font-weight:600; pointer-events:none; }
+  .wash .tag.l { left:14px; } .wash .tag.r { right:14px; }
+  .wash input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize; }
+  .wash:has(input:focus-visible) { outline:3px solid var(--water); outline-offset:4px; }
+  .wash-cap { margin-top:12px; font-size:14px; color:#aaa59e; }
+  .wash.intro { animation:sweep 1.8s .5s var(--ease) both; }
+  @property --x { syntax:'<percentage>'; inherits:true; initial-value:50%; }
+  @keyframes sweep { 0% { --x:92%; } 100% { --x:50%; } }
+
+  .facts { background:var(--char-2); color:#e8e5e0; }
+  .facts dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; }
+  .facts dl > div { padding:24px 22px; border-left:1px solid var(--char-3); }
+  .facts dl > div:first-child { border-left:0; padding-left:0; }
+  .facts dt { font-weight:900; font-size:30px; letter-spacing:-.03em; color:#fff; font-variant-numeric:tabular-nums; }
+  .facts dd { margin:2px 0 0; color:#aaa59e; font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(38px,4.8vw,64px); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .svc { display:grid; grid-template-columns:repeat(3,1fr); border-top:3px solid var(--ink); }
+  .svc > div { padding:26px 24px 30px 0; }
+  .svc > div + div { padding-left:24px; border-left:1px solid var(--line); }
+  .svc h3 { font-size:28px; }
+  .svc p { color:var(--muted); margin-top:8px; font-size:16px; }
+  .svc ul { margin:14px 0 0; padding:0 0 0 18px; font-size:16px; }
+  .svc li { margin:5px 0; }
+
+  .promise { background:var(--white); border-block:1px solid var(--line); }
+  .promise .wrap { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:start; }
+  .promise h2 { font-size:clamp(38px,4.8vw,60px); }
+  .promise ol { list-style:none; margin:28px 0 0; padding:0; counter-reset:s; }
+  .promise ol li { counter-increment:s; display:grid; grid-template-columns:44px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); font-size:18px; font-weight:600; }
+  .promise ol li::before { content:counter(s); font-weight:900; color:var(--water-dk); font-variant-numeric:tabular-nums; }
+  .promise ol li:last-child { color:var(--water-dk); }
+  .review { margin:0; }
+  .review p { font-size:clamp(20px,2vw,24px); line-height:1.45; letter-spacing:-.01em; }
+  .review cite { display:block; margin-top:16px; font-style:normal; color:var(--muted); font-size:15px; }
+  .review-meta { margin-top:28px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; }
+  .review-meta b { color:var(--ink); font-size:22px; }
+
+  .areas { display:grid; grid-template-columns:repeat(5,1fr); border-top:3px solid var(--ink); }
+  .areas > div { padding:22px 18px 22px 0; }
+  .areas > div + div { padding-left:18px; border-left:1px solid var(--line); }
+  .areas h3 { font-size:22px; }
+  .areas p { color:var(--muted); font-size:15px; margin-top:6px; }
+
+  .quote { background:var(--char); color:#e8e5e0; }
+  .quote .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:72px; align-items:start; }
+  .quote h2 { font-size:clamp(38px,4.8vw,64px); color:#fff; }
+  .quote .lede { color:#d2cec8; font-size:18px; margin:18px 0 26px; max-width:40ch; }
+  address { font-style:normal; font-size:18px; line-height:1.9; }
+  address a { color:#fff; }
+  form { display:grid; grid-template-columns:1fr 1fr; gap:16px; background:var(--char-2); padding:30px; border-radius:10px; }
+  form .full { grid-column:1 / -1; }
+  form label { font-weight:600; font-size:15px; color:#fff; }
+  form input, form select, form textarea { display:block; width:100%; margin-top:6px; font:16px var(--font); padding:12px 14px; border:1.5px solid var(--char-3); border-radius:6px; background:var(--char); color:#fff; }
+  form input:focus, form select:focus, form textarea:focus { border-color:var(--water); outline:none; }
+  form textarea { min-height:100px; resize:vertical; }
+  .fine { font-size:13px; color:#aaa59e; }
+  #err:empty { display:none; }
+  #err { color:#9fe3ee; }
+  .sent { display:none; background:var(--char-2); border:2px solid var(--water); border-radius:10px; padding:24px; }
+  .quote.done form { display:none; }
+  .quote.done .sent { display:block; }
+
+  footer { background:#141210; color:#aaa59e; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#e8e5e0; }
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .promise .wrap, .quote .wrap { grid-template-columns:1fr; gap:36px; }
+    .svc { grid-template-columns:1fr; }
+    .svc > div, .svc > div + div { padding:24px 0; border-left:0; border-bottom:1px solid var(--line); }
+    .areas { grid-template-columns:1fr 1fr; }
+    .areas > div, .areas > div + div { padding:18px 16px 18px 0; border-left:0; border-bottom:1px solid var(--line); }
+    .facts dl { grid-template-columns:1fr 1fr; }
+    .facts dl > div:nth-child(3) { border-left:0; padding-left:0; }
+    .facts dl > div:nth-child(n+3) { border-top:1px solid var(--char-3); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 64px; }
+    .hero .lede { font-size:18px; }
+    section { padding:64px 0; }
+    .areas { grid-template-columns:1fr; }
+    form { grid-template-columns:1fr; padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.2fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--char); }
+    .mbar .btn { padding:14px 8px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    .wash.intro { animation:none; }
+    .btn { transition:none; }
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">Förhandsvisning gjord av AppMend för Gästrike Takmontage AB. Detta är inte den officiella hemsidan.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="tiles" width="48" height="40" patternUnits="userSpaceOnUse">
+      <rect width="48" height="40" fill="#7d382a"/>
+      <path d="M0 20 Q12 4 24 20 Q36 4 48 20 V0 H0Z" fill="#a4503b"/>
+      <path d="M-24 40 Q-12 24 0 40 Q12 24 24 40 Q36 24 48 40 Q60 24 72 40 V20 H-24Z" fill="#9a4a36"/>
+      <path d="M0 20 Q12 4 24 20 Q36 4 48 20" fill="none" stroke="#6a2f23" stroke-width="2"/>
+    </pattern>
+    <filter id="grime"><feColorMatrix type="saturate" values=".35"/><feComponentTransfer><feFuncR type="linear" slope=".72"/><feFuncG type="linear" slope=".72"/><feFuncB type="linear" slope=".72"/></feComponentTransfer></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Gästrike Takmontage</b><span>Takbyten, taktvätt och solceller</span></a>
+    <nav aria-label="Huvudmeny">
+      <a href="#tjanster">Tjänster</a>
+      <a href="#arbetssatt">Så jobbar vi</a>
+      <a href="#omraden">Var vi arbetar</a>
+      <a href="#offert">Kontakt</a>
+      <a class="btn" href="#offert">Boka takoffert</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Trygga takbyten och solceller, med fast pris och en kontaktperson hela vägen</h1>
+        <p class="lede">Vi tar ansvar för hela projektet, från kostnadsfritt hembesök till slutbesiktning med fotodokumentation. Du betalar först när allt är klart.</p>
+        <div class="row">
+          <a class="btn btn-w" href="#offert">Boka takoffert</a>
+          <a class="btn btn-ghost" href="tel:+46262222490">Ring 026-222 24 90</a>
+        </div>
+      </div>
+      <div>
+        <div class="wash intro" id="wash">
+          <svg class="after" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="500" height="400" fill="url(#tiles)"/></svg>
+          <svg class="before" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="500" height="400" fill="url(#tiles)" filter="url(#grime)"/>
+            <g filter="url(#soft)" fill="#5f6f2e" opacity=".85">
+              <ellipse cx="80" cy="70" rx="60" ry="26"/><ellipse cx="220" cy="150" rx="80" ry="30"/><ellipse cx="120" cy="260" rx="70" ry="28"/>
+              <ellipse cx="380" cy="90" rx="70" ry="24"/><ellipse cx="420" cy="300" rx="80" ry="34"/><ellipse cx="300" cy="350" rx="60" ry="22"/>
+            </g>
+            <g filter="url(#soft)" fill="#3d4120" opacity=".5"><ellipse cx="260" cy="240" rx="140" ry="40"/><ellipse cx="60" cy="370" rx="90" ry="30"/></g>
+          </svg>
+          <div class="handle" aria-hidden="true"></div>
+          <span class="tag l" aria-hidden="true">Före</span><span class="tag r" aria-hidden="true">Efter taktvätt</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Dra för att jämföra taket före och efter taktvätt">
+        </div>
+        <p class="wash-cap">Dra i linjen. Illustration, inte ett foto av ett riktigt tak.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <dl>
+        <div><dt>600+</dt><dd>takomläggningar</dd></div>
+        <div><dt>800+</dt><dd>solcellsinstallationer</dd></div>
+        <div><dt>15 år</dt><dd>Täta Tak-garanti med Monier-system</dd></div>
+        <div><dt>4,9 av 5</dt><dd>i omdömen på Google</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="tjanster" aria-labelledby="tj-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="tj-h">Takbyten, taktvätt och solceller, alltid med fast pris</h2>
+        <p>Gästrike Takmontage grundades 2022 och har över tio års samlad erfarenhet. Vi är certifierad Monier Takpartner och monterar kompletta taksystem enligt tillverkarens krav.</p>
+      </div>
+      <div class="svc">
+        <div>
+          <h3>Takbyten</h3>
+          <p>Betongpannor, tegel, plåt och papp.</p>
+          <ul><li>Rivning och bortforsling ingår alltid i offerten</li><li>5 till 10 arbetsdagar</li><li>ROT-avdrag direkt på fakturan</li></ul>
+        </div>
+        <div>
+          <h3>Taktvätt</h3>
+          <p>Rengöring och takvård för tak som har fått mossa och smuts.</p>
+          <ul><li>Kostnadsfritt hembesök</li><li>Fast pris</li></ul>
+        </div>
+        <div>
+          <h3>Solceller och energilagring</h3>
+          <p>Dimensionering, montering, eldragning och dokumentation från samma företag.</p>
+          <ul><li>Installation på plåt, tegel och papptak</li><li>Batterilagring och elbilsladdning</li><li>Grön teknik-avdrag direkt på fakturan</li><li>Återbetalningstid vanligtvis 8 till 12 år</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise" id="arbetssatt" aria-labelledby="arb-h">
+    <div class="wrap">
+      <div>
+        <h2 id="arb-h">Fem steg, oavsett tak, taktvätt eller solceller</h2>
+        <ol>
+          <li>Kostnadsfritt hembesök</li>
+          <li>Planering och materialbeställning</li>
+          <li>Projektstart och genomförande</li>
+          <li>Slutkontroll och fotodokumentation</li>
+          <li>Betalning först när allt är klart</li>
+        </ol>
+      </div>
+      <div>
+        <blockquote class="review">
+          <p>”Jag anlitade Gästrike Takmontage AB för ett takbyte och är otroligt nöjd med arbetet och resultatet. De höll alla vad de sa tider, arbetade professionellt och visade tydlig kunskap genom varje moment. Allt var klart på bara en vecka – från att ställningarna byggdes till att arbetsplatsen var helt färdig och städad. Offert och faktura stämde exakt med vad de hade sagt från början, inga överraskningar eller dolda kostnader.”</p>
+          <cite>Pa Lo, takbyte, april 2026</cite>
+        </blockquote>
+        <p class="review-meta"><b>4,9 av 5</b> i omdömen på Google</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="omraden" aria-labelledby="omr-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="omr-h">Takläggare i hela Mellansverige</h2>
+        <p>Samma fasta pris och samma fotodokumentation överallt. Gävleborg är vår hemmaplan.</p>
+      </div>
+      <div class="areas">
+        <div><h3>Gävleborg</h3><p>Gävle, Sandviken, Hofors, Bollnäs, Söderhamn och Hudiksvall</p></div>
+        <div><h3>Dalarna</h3><p>Falun, Borlänge, Hedemora, Säter och Avesta</p></div>
+        <div><h3>Uppsala</h3><p>Uppsala, Tierp, Älvkarleby, Östhammar och Enköping</p></div>
+        <div><h3>Västmanland</h3><p>Västerås, Sala, Fagersta och Köping</p></div>
+        <div><h3>Norra Stockholm</h3><p>Bland annat Norrtälje och Sigtuna</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="offert" aria-labelledby="off-h">
+    <div class="wrap">
+      <div>
+        <h2 id="off-h">Boka takoffert</h2>
+        <p class="lede">Vid hembesöket går vi igenom takets skick, mäter ytan och kontrollerar underlag och plåtdetaljer. Sedan får du en offert med fast pris. Besöket kostar ingenting.</p>
+        <address>
+          <strong>Gästrike Takmontage AB</strong><br>
+          Industrivägen, Sandviken<br>
+          <a href="tel:+46262222490">026-222 24 90</a><br>
+          <a href="mailto:kontakt@gastriketakmontage.se">kontakt@gastriketakmontage.se</a>
+        </address>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label>Namn<input type="text" name="namn" autocomplete="name" required></label>
+          <label>Telefon<input type="tel" name="tel" autocomplete="tel" required></label>
+          <label class="full">Adress eller ort<input type="text" name="ort" autocomplete="street-address" required></label>
+          <label class="full">Vad gäller det?
+            <select name="jobb">
+              <option>Takbyte</option>
+              <option>Taktvätt</option>
+              <option>Solceller</option>
+              <option>Solceller och batteri</option>
+              <option>Takläckage</option>
+              <option>Annat</option>
+            </select>
+          </label>
+          <label class="full">Något mer vi bör veta?<textarea name="msg"></textarea></label>
+          <div class="full row"><button class="btn btn-w" type="submit">Skicka förfrågan</button></div>
+          <p class="full fine" id="err" role="alert"></p>
+        </form>
+        <div class="sent" role="status">
+          <p><strong>Förfrågan klar.</strong> Det här är en förhandsvisning, så inget skickades. På den riktiga sidan går den till Gästrike Takmontage, som ringer upp och bokar ett hembesök.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Innehåll från gastriketakmontage.se, december 2026. Förhandsvisning gjord av AppMend, inte den officiella hemsidan.</p>
+    <p>Org.nr 559366-8535. <a href="tel:+46262222490">026-222 24 90</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-w" href="tel:+46262222490">Ring 026-222 24 90</a>
+  <a class="btn btn-ghost" href="#offert">Takoffert</a>
+</div>
+
+<script>
+(function () {
+  var wash = document.getElementById('wash'), range = wash.querySelector('input');
+  range.addEventListener('input', function () {
+    wash.classList.remove('intro');
+    wash.style.setProperty('--x', range.value + '%');
+  });
+
+  var sec = document.getElementById('offert'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    if (!f.namn.value.trim() || f.tel.value.replace(/\D/g, '').length < 7 || !f.ort.value.trim()) {
+      err.textContent = 'Fyll i namn, telefon och var huset ligger, så kan vi boka ett hembesök.';
+      return;
+    }
+    sec.classList.add('done');
+  });
+})();
+</script>
+</body>
+</html>

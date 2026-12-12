@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gränsverkstad, bilverkstad i Töcksfors: förhandsvisning</title>
+<meta name="description" content="Förhandsvisning gjord av AppMend. Inte den officiella hemsidan för Gränsverkstad AB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @property --a { syntax:'<angle>'; inherits:false; initial-value:-90deg; }
+  :root {
+    --asphalt:#23272c; --asphalt-2:#2e333a; --asphalt-3:#454c55; --concrete:#e6e6e2; --white:#fff;
+    --ink:#17191c; --muted:#555b63; --line:#cfd0cc; --pblue:#1d4f9c; --pblue-dk:#163d79; --yellow:#f2c230;
+    --display:"Barlow Condensed", "Arial Narrow", sans-serif; --body:"Barlow", Arial, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--body); color:var(--ink); background:var(--concrete); overflow-x:hidden; }
+  ::selection { background:var(--yellow); color:var(--ink); }
+  a { color:inherit; text-underline-offset:3px; }
+  :focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+  h1, h2, h3 { font-family:var(--display); margin:0; line-height:.98; letter-spacing:-.01em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--ink); color:#c9cdd2; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:var(--asphalt); color:#fff; border-bottom:3px solid var(--yellow); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; gap:20px; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .psign { display:grid; place-items:center; width:38px; height:38px; background:var(--pblue); border:2px solid #fff; border-radius:5px; font:800 26px/1 var(--display); }
+  .brand b { display:block; font:800 23px/1 var(--display); letter-spacing:.01em; }
+  .brand span { font-size:13px; color:#aeb4bb; }
+  nav { display:flex; align-items:center; gap:24px; font-size:15px; }
+  nav a { text-decoration:none; color:#d4d8dc; }
+  nav a:hover { color:#fff; text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:13px 22px; border-radius:4px; font:700 18px/1 var(--display); letter-spacing:.02em; text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-y { background:var(--yellow); color:var(--ink); }
+  .btn-y:hover { background:#ffd451; }
+  .btn-ghost { border-color:var(--asphalt-3); color:#fff; }
+  .btn-ghost:hover { border-color:#fff; }
+  .btn-blue { background:var(--pblue); color:#fff; }
+  .btn-blue:hover { background:var(--pblue-dk); }
+
+  /* Hero: the garage level, with a yellow lane line running under it */
+  .hero { background:var(--asphalt); color:#fff; padding:64px 0 76px; position:relative; overflow:hidden; }
+  .hero::after { content:""; position:absolute; left:0; right:0; bottom:28px; height:6px; background:repeating-linear-gradient(90deg, var(--yellow) 0 64px, transparent 64px 104px); opacity:.85; }
+  .hero .wrap { display:grid; grid-template-columns:1.15fr 1fr; gap:56px; align-items:center; }
+  .hero h1 { font-size:clamp(48px,6.6vw,92px); font-weight:800; text-transform:none; }
+  .hero .lede { font-size:20px; color:#c9cdd2; max-width:40ch; margin:22px 0 30px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  /* Signature moment: a rainy windscreen; one wiper stroke clears it and shows whether the workshop is open */
+  .screen { position:relative; aspect-ratio:16/10; border-radius:46% 46% 10px 10px / 18% 18% 10px 10px; background:linear-gradient(170deg,#3a4652,#26303a 60%,#1d242c); border:6px solid #111418; overflow:hidden; box-shadow:0 30px 60px -20px rgba(0,0,0,.6); }
+  .status { position:absolute; inset:0; display:grid; place-content:center; text-align:center; padding:24px; }
+  .status .state { font:800 clamp(34px,4vw,54px)/1 var(--display); }
+  .status .state i { display:inline-block; width:.42em; height:.42em; border-radius:50%; background:var(--c,#7bd88f); margin-right:.3em; vertical-align:.08em; font-style:normal; }
+  .status .when { color:#c9cdd2; margin-top:10px; font-size:17px; }
+  .rain { position:absolute; inset:0; background-image:
+      radial-gradient(circle at 20% 30%, rgba(255,255,255,.55) 0 3px, transparent 4px),
+      radial-gradient(circle at 70% 18%, rgba(255,255,255,.45) 0 2px, transparent 3px),
+      radial-gradient(circle at 45% 70%, rgba(255,255,255,.5) 0 4px, transparent 5px),
+      radial-gradient(circle at 85% 60%, rgba(255,255,255,.4) 0 2px, transparent 3px),
+      radial-gradient(circle at 10% 80%, rgba(255,255,255,.45) 0 3px, transparent 4px);
+    background-size:90px 70px, 60px 80px, 110px 90px, 70px 60px, 80px 100px;
+    background-color:rgba(70,85,100,.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+    -webkit-mask-image:conic-gradient(from -90deg at 50% 100%, transparent 0 calc(var(--a) + 90deg), #000 calc(var(--a) + 90deg) 180deg, transparent 180deg);
+    mask-image:conic-gradient(from -90deg at 50% 100%, transparent 0 calc(var(--a) + 90deg), #000 calc(var(--a) + 90deg) 180deg, transparent 180deg);
+    animation:clear 1.5s .5s var(--ease) forwards; }
+  .wiper { position:absolute; left:50%; bottom:-2%; width:4px; height:92%; margin-left:-2px; background:#0d1013; border-radius:2px; transform-origin:50% 100%; transform:rotate(-90deg); animation:sweep 1.5s .5s var(--ease) forwards; }
+  .wiper::before { content:""; position:absolute; left:-4px; top:6%; width:12px; height:86%; background:#1a1e23; border-radius:3px; }
+  @keyframes clear { to { --a:90deg; } }
+  @keyframes sweep { 70% { transform:rotate(90deg); } 100% { transform:rotate(-90deg); } }
+
+  .facts { background:var(--asphalt-2); color:#e4e7ea; }
+  .facts dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; }
+  .facts dl > div { padding:22px 22px; border-left:1px solid var(--asphalt-3); }
+  .facts dl > div:first-child { border-left:0; padding-left:0; }
+  .facts dt { font:700 22px/1.1 var(--display); color:#fff; }
+  .facts dd { margin:4px 0 0; color:#aeb4bb; font-size:15px; }
+
+  section { padding:92px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:44px; }
+  .head h2 { font-size:clamp(40px,5vw,66px); font-weight:800; }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .jobs { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); border-top:3px solid var(--ink); }
+  .jobs li { padding:18px 18px 18px 0; border-bottom:1px solid var(--line); font:600 22px/1.15 var(--display); }
+  .jobs li small { display:block; font:400 15px/1.4 var(--body); color:var(--muted); margin-top:4px; }
+  .jobs li.el { color:var(--pblue); }
+
+  .brands { background:var(--white); border-block:1px solid var(--line); }
+  .marks { display:flex; flex-wrap:wrap; gap:6px 26px; font:700 clamp(28px,3.4vw,44px)/1.15 var(--display); color:var(--asphalt-3); }
+  .marks span:last-child { color:var(--pblue); }
+  .trust { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:56px; }
+  .trust h3 { font-size:28px; font-weight:700; }
+  .trust p { color:var(--muted); margin-top:8px; max-width:46ch; }
+
+  .ways { display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:3px solid var(--ink); }
+  .way { padding:24px 22px 26px 0; border-bottom:1px solid var(--line); }
+  .way + .way { padding-left:22px; border-left:1px solid var(--line); }
+  .way h3 { font-size:26px; font-weight:700; }
+  .way p { color:var(--muted); margin-top:8px; font-size:16px; }
+  .way a { color:var(--pblue); font-weight:600; }
+
+  .book { background:var(--asphalt); color:#e4e7ea; }
+  .book .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:64px; align-items:start; }
+  .book h2 { font-size:clamp(40px,5vw,66px); color:#fff; font-weight:800; }
+  .book .lede { color:#c9cdd2; font-size:18px; margin:18px 0 26px; max-width:40ch; }
+  address { font-style:normal; font-size:17px; line-height:1.85; }
+  address a { color:#fff; }
+  address .note { color:#aeb4bb; }
+  .hours { margin-top:24px; border-top:1px solid var(--asphalt-3); }
+  .hours div { display:flex; justify-content:space-between; padding:9px 0; border-bottom:1px solid var(--asphalt-3); font-variant-numeric:tabular-nums; }
+  form { display:grid; grid-template-columns:1fr 1fr; gap:16px; background:var(--asphalt-2); padding:30px; border-radius:6px; }
+  form .full { grid-column:1 / -1; }
+  form label { font-weight:600; font-size:15px; color:#fff; }
+  form input, form select, form textarea { display:block; width:100%; margin-top:6px; font:16px var(--body); padding:12px 14px; border:1.5px solid var(--asphalt-3); border-radius:4px; background:var(--asphalt); color:#fff; }
+  form input:focus, form select:focus, form textarea:focus { border-color:var(--yellow); outline:none; }
+  #regnr { text-transform:uppercase; font:700 20px var(--display); letter-spacing:.12em; }
+  form textarea { min-height:100px; resize:vertical; }
+  .fine { font-size:13px; color:#aeb4bb; }
+  #err:empty { display:none; }
+  #err { color:#ffd8a8; }
+  .sent { display:none; background:var(--asphalt-2); border:2px solid var(--yellow); border-radius:6px; padding:24px; }
+  .book.done form { display:none; }
+  .book.done .sent { display:block; }
+
+  footer { background:var(--ink); color:#aeb4bb; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#e4e7ea; }
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .book .wrap, .trust { grid-template-columns:1fr; gap:36px; }
+    .jobs { grid-template-columns:1fr 1fr; }
+    .ways { grid-template-columns:1fr 1fr; }
+    .way:nth-child(3) { padding-left:0; border-left:0; }
+    .facts dl { grid-template-columns:1fr 1fr; }
+    .facts dl > div:nth-child(3) { border-left:0; padding-left:0; }
+    .facts dl > div:nth-child(n+3) { border-top:1px solid var(--asphalt-3); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 64px; }
+    .hero .lede { font-size:18px; }
+    section { padding:64px 0; }
+    .jobs, .ways { grid-template-columns:1fr; }
+    .way, .way + .way { padding:20px 0; border-left:0; }
+    .facts dl { grid-template-columns:1fr; }
+    .facts dl > div, .facts dl > div:nth-child(3) { border-left:0; padding:14px 0; }
+    .facts dl > div + div { border-top:1px solid var(--asphalt-3); }
+    form { grid-template-columns:1fr; padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.2fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--asphalt); border-top:3px solid var(--yellow); }
+    .mbar .btn { padding:14px 10px; font-size:17px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    .rain, .wiper { animation:none; }
+    .rain { display:none; }
+    .wiper { transform:rotate(-90deg); }
+    .btn { transition:none; }
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">Förhandsvisning gjord av AppMend för Gränsverkstad AB. Detta är inte den officiella hemsidan.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Gränsverkstad, till toppen">
+      <span class="psign" aria-hidden="true">P</span>
+      <span><b>Gränsverkstad</b><span>Autoexperten bilverkstad i Töcksfors</span></span>
+    </a>
+    <nav aria-label="Huvudmeny">
+      <a href="#service">Service</a>
+      <a href="#marken">Bilmärken</a>
+      <a href="#boka">Boka tid</a>
+      <a href="#hitta">Hitta hit</a>
+      <a class="btn btn-y" href="tel:+4657329910">Ring 0573-299 10</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Bilverkstaden i p&#8209;huset på Töcksfors shoppingcenter</h1>
+        <p class="lede">Service och reparation av de flesta bilmärken, även elbilar. Du får en tid som passar och en cirkatid för när bilen är klar, så att du kan planera ditt besök på centret.</p>
+        <div class="row">
+          <a class="btn btn-y" href="#boka">Boka tid</a>
+          <a class="btn btn-ghost" href="tel:+4657329910">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            0573-299 10
+          </a>
+        </div>
+      </div>
+      <div class="screen" aria-live="polite">
+        <div class="status">
+          <p class="state" id="state"><i aria-hidden="true"></i><span>Öppettider</span></p>
+          <p class="when" id="when">Måndag till fredag 07:30 till 16:00</p>
+        </div>
+        <div class="rain" aria-hidden="true"></div>
+        <div class="wiper" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <dl>
+        <div><dt>De flesta bilmärken</dt><dd>Oavsett bilens ålder</dd></div>
+        <div><dt>Elbilar</dt><dd>Service och reparationer</dd></div>
+        <div><dt>Däckhotell</dt><dd>Sommar- och vinterdäck</dd></div>
+        <div><dt>Nere i p-huset</dt><dd>Älverudsvägen 1, Töcksfors</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="service" aria-labelledby="service-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="service-h">Det här gör vi på verkstaden</h2>
+        <p>Vi har kompetens och tillgång på delar för de flesta reparationer och för service, både för privatpersoner och företag. Hör av dig för offert och tidsbokning.</p>
+      </div>
+      <ul class="jobs">
+        <li>Standardservice<small>För de flesta bilmärken</small></li>
+        <li class="el">Elbilar<small>Service och reparationer</small></li>
+        <li>Felsökning<small>Med diagnosinstrument</small></li>
+        <li>Bromsar<small>Belägg och skivor</small></li>
+        <li>Kamrem</li>
+        <li>Avgassystem</li>
+        <li>AC<small>Fyllning och service</small></li>
+        <li>Växellådssköljning</li>
+        <li>Däck och däckhotell<small>Sommar och vinter</small></li>
+        <li>Dragkrok</li>
+        <li>Lampor och extraljus</li>
+        <li>Torkarblad</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="brands" id="marken" aria-labelledby="marken-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="marken-h">Märken vi ofta har inne</h2>
+        <p>Vi servar och reparerar de flesta bilmärken oavsett ålder på bilen.</p>
+      </div>
+      <p class="marks"><span>Volkswagen</span><span>Audi</span><span>Skoda</span><span>Kia</span><span>Volvo</span><span>Ford</span><span>Mercedes</span><span>Peugeot</span><span>Citroën</span><span>Mitsubishi</span><span>Toyota</span><span>och många fler</span></p>
+      <div class="trust">
+        <div>
+          <h3>Samma garanti som en märkesverkstad</h3>
+          <p>Bilar som repareras hos Autoexperten har samma garantier på delar och arbete som hos en märkesverkstad.</p>
+        </div>
+        <div>
+          <h3>Assistansförsäkring ingår vid service</h3>
+          <p>Gäller i hela Norden utan extra kostnad, och i Europa mot ett tillägg.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="satt" aria-labelledby="satt-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="satt-h">Fyra sätt att boka</h2>
+        <p>Välj det som passar dig. Du får ett datum, en tid och en cirkatid för när bilen är klar att hämta.</p>
+      </div>
+      <div class="ways">
+        <div class="way"><h3>Kom förbi</h3><p>När du ändå är på Töcksfors shoppingcenter. Vi finns nere i p-huset.</p></div>
+        <div class="way"><h3>Ring</h3><p>Kundmottagningen nås på <a href="tel:+4657329910">0573-299 10</a>.</p></div>
+        <div class="way"><h3>Skicka en förfrågan</h3><p>Fyll i <a href="#boka">formuläret här nedan</a>, så hör vi av oss med en tid.</p></div>
+        <div class="way"><h3>Fast pris</h3><p>Begär offert med fast pris via <a href="https://www.autoexperten.se/begar-offert-med-fastpris/" rel="noopener">Autoexperten</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="boka" aria-labelledby="boka-h">
+    <div class="wrap">
+      <div id="hitta">
+        <h2 id="boka-h">Boka tid</h2>
+        <p class="lede">Skriv registreringsnumret och vad bilen behöver, så återkommer vi med en tid. Eller ring 0573-299 10.</p>
+        <address>
+          <strong>Gränsverkstad AB</strong><br>
+          Töcksfors shoppingcenter<br>
+          Älverudsvägen 1, 670 10 Töcksfors<br>
+          <span class="note">Du hittar oss nere i p-huset.</span><br>
+          <a href="tel:+4657329910">0573-299 10</a><br>
+          <a href="mailto:info@gransverkstad.se">info@gransverkstad.se</a><br>
+          <span class="note">Verkstadschef Bosse Wakman</span>
+        </address>
+        <div class="hours" aria-label="Öppettider">
+          <div><span>Måndag till fredag</span><span>07:30 till 16:00</span></div>
+          <div><span>Lunchstängt</span><span>12:00 till 12:30</span></div>
+          <div><span>Lördag och söndag</span><span>Stängt</span></div>
+        </div>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label>Registreringsnummer<input id="regnr" type="text" name="regnr" maxlength="7" autocomplete="off" required></label>
+          <label>Telefon<input type="tel" name="tel" autocomplete="tel" required></label>
+          <label class="full">Namn<input type="text" name="namn" autocomplete="name" required></label>
+          <label class="full">Vad gäller det?
+            <select name="jobb">
+              <option>Service</option>
+              <option>Service av elbil</option>
+              <option>Bromsar</option>
+              <option>AC</option>
+              <option>Däckbyte eller däckhotell</option>
+              <option>Felsökning</option>
+              <option>Annat</option>
+            </select>
+          </label>
+          <label class="full">Önskad dag<input type="date" name="dag"></label>
+          <label class="full">Något mer vi bör veta?<textarea name="msg"></textarea></label>
+          <div class="full row"><button class="btn btn-y" type="submit">Skicka bokningsförfrågan</button></div>
+          <p class="full fine" id="err" role="alert"></p>
+        </form>
+        <div class="sent" role="status">
+          <p><strong>Förfrågan klar.</strong> Det här är en förhandsvisning, så inget skickades. På den riktiga sidan går förfrågan till verkstaden, som återkommer med en tid.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Innehåll från gransverkstad.se, december 2026. Förhandsvisning gjord av AppMend, inte den officiella hemsidan.</p>
+    <p><a href="tel:+4657329910">0573-299 10</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-y" href="tel:+4657329910">Ring 0573-299 10</a>
+  <a class="btn btn-ghost" href="#boka">Boka tid</a>
+</div>
+
+<script>
+(function () {
+  // Live open/closed status in Swedish time: Mon-Fri 07:30-16:00, lunch 12:00-12:30.
+  function status(day, min) {
+    if (day === 0 || day === 6) return ['Stängt i dag', 'Vi har öppet måndag till fredag 07:30 till 16:00', '#e0a33b'];
+    if (min < 450) return ['Öppnar 07:30', 'Måndag till fredag 07:30 till 16:00', '#e0a33b'];
+    if (min >= 720 && min < 750) return ['Lunchstängt', 'Vi öppnar igen 12:30', '#e0a33b'];
+    if (min < 960) return ['Öppet nu', 'Vi stänger 16:00. Ring 0573-299 10', '#7bd88f'];
+    return ['Stängt för i dag', 'Vi öppnar igen 07:30 nästa vardag', '#e0a33b'];
+  }
+  var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Stockholm', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+  var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+  var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+  var s = status(day, +get('hour') * 60 + +get('minute'));
+  console.assert(status(2, 600)[0] === 'Öppet nu' && status(2, 730)[0] === 'Lunchstängt' && status(6, 600)[0] === 'Stängt i dag');
+  document.querySelector('#state span').textContent = s[0];
+  document.querySelector('#state i').style.setProperty('--c', s[2]);
+  document.getElementById('when').textContent = s[1];
+
+  var sec = document.getElementById('boka'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    if (f.regnr.value.replace(/\s/g, '').length < 5 || f.tel.value.replace(/\D/g, '').length < 7 || !f.namn.value.trim()) {
+      err.textContent = 'Fyll i registreringsnummer, namn och telefon, så kan verkstaden ringa upp med en tid.';
+      return;
+    }
+    sec.classList.add('done');
+  });
+})();
+</script>
+</body>
+</html>
