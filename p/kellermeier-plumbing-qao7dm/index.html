@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kellermeier Plumbing, Heating and Cooling, Rockford MI: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of Kellermeier Plumbing, Heating and Cooling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --enamel:#f6f7f5; --white:#fff; --line:#d6dce1; --mist:#e8edf0;
+    --ink:#12263a; --steel:#4a5b6b; --copper:#b0612c; --copper-dk:#874a20; --frost:#2b6f9e;
+    --ok:#dcefe2; --ok-ink:#21543a;
+    --cond:"Barlow Condensed", "Arial Narrow", sans-serif;
+    --sans:"Public Sans", "Segoe UI", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--sans); color:var(--ink); background:var(--enamel); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible, button:focus-visible { outline:2px solid var(--copper); outline-offset:3px; border-radius:4px; }
+  h1, h2, h3 { margin:0; font-family:var(--cond); font-weight:700; line-height:.98; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--ink); color:#cfdae3; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(246,247,245,.95); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; gap:20px; }
+  .brand { text-decoration:none; line-height:1; }
+  .brand b { display:block; font-family:var(--cond); font-size:30px; letter-spacing:.01em; }
+  .brand span { font-size:12.5px; color:var(--steel); }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--steel); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:13px 20px; border-radius:6px; font-weight:600; font-size:15px; text-decoration:none; border:1.5px solid transparent; transition:background .2s var(--ease), border-color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-copper, nav .btn { background:var(--copper); color:#fff; }
+  .btn-copper:hover, nav .btn:hover { background:var(--copper-dk); color:#fff; text-decoration:none; }
+  .btn-line { border-color:var(--ink); color:var(--ink); background:transparent; }
+  .btn-line:hover { background:var(--ink); color:#fff; }
+
+  .hero { padding:76px 0 0; }
+  .hero .wrap { display:grid; grid-template-columns:1.4fr .85fr; gap:60px; align-items:start; }
+  .hero h1 { font-size:clamp(52px,7.4vw,104px); letter-spacing:-.005em; }
+  .hero .lede { font-size:20px; color:var(--steel); max-width:46ch; margin:24px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+
+  .card { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px; }
+  .card h2 { font-family:var(--sans); font-size:15px; font-weight:500; color:var(--steel); }
+  .status { display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:14px; border-radius:999px; padding:5px 12px; margin-top:12px; background:var(--mist); color:var(--steel); }
+  .status::before { content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
+  .status.open { background:var(--ok); color:var(--ok-ink); }
+  .card .hrs { font-family:var(--cond); font-size:44px; font-weight:600; line-height:1.05; margin:10px 0 4px; font-variant-numeric:tabular-nums; }
+  .card .note { color:var(--steel); font-size:15px; }
+  .card hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .card address { font-style:normal; line-height:1.7; }
+
+  /* Signature moment: a copper supply line runs across the page and fills once */
+  .pipe { display:block; width:100%; height:auto; margin-top:56px; }
+  .pipe .run { fill:none; stroke:var(--copper); stroke-width:10; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; animation:lay 2.4s var(--ease) .2s forwards; }
+  .pipe .flow { fill:none; stroke:#8fc3e6; stroke-width:3; stroke-linecap:round; stroke-dasharray:.04 1; stroke-dashoffset:.04; opacity:0; animation:flow 2.6s ease-in-out 2.4s forwards; }
+  .pipe .fit { fill:var(--copper-dk); opacity:0; animation:fit .4s var(--ease) forwards; }
+  .pipe .tag { font:600 15px var(--sans); fill:var(--steel); opacity:0; animation:fit .5s var(--ease) forwards; }
+  @keyframes lay { to { stroke-dashoffset:0; } }
+  @keyframes flow { 0% { opacity:1; stroke-dashoffset:.04; } 90% { opacity:1; } 100% { opacity:0; stroke-dashoffset:-1; } }
+  @keyframes fit { to { opacity:1; } }
+
+  .creds { border-block:1px solid var(--line); background:var(--white); }
+  .creds dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; }
+  .creds div { padding:24px 22px; border-left:1px solid var(--line); }
+  .creds div:first-child { border-left:0; padding-left:0; }
+  .creds dt { font-family:var(--cond); font-size:26px; font-weight:700; }
+  .creds dd { margin:4px 0 0; color:var(--steel); font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(42px,5.4vw,72px); }
+  .head p { color:var(--steel); font-size:18px; max-width:50ch; }
+
+  .trades { display:grid; grid-template-columns:repeat(3,1fr); gap:36px; }
+  .trade h3 { font-size:34px; padding-bottom:12px; border-bottom:4px solid var(--ink); }
+  .trade.heat h3 { border-color:var(--copper); }
+  .trade.cool h3 { border-color:var(--frost); }
+  .trade ul { list-style:none; margin:0; padding:0; }
+  .trade li { padding:12px 0; border-bottom:1px solid var(--line); }
+  .trade .fix { margin-top:16px; font-size:14px; color:var(--steel); }
+
+  .member { background:var(--ink); color:#dbe5ec; }
+  .member .head p { color:#a9bccb; }
+  .member h2 { color:#fff; }
+  .plans { display:grid; grid-template-columns:1fr 1fr 1.3fr; gap:24px; align-items:stretch; }
+  .plan { border:1px solid #2f4659; border-radius:8px; padding:28px; }
+  .plan h3 { font-size:30px; color:#fff; }
+  .plan .price { font-family:var(--cond); font-size:64px; font-weight:600; color:#fff; line-height:1; margin:18px 0 4px; font-variant-numeric:tabular-nums; }
+  .plan .price small { font-size:22px; color:#a9bccb; font-weight:500; }
+  .plan p { color:#a9bccb; font-size:15px; margin-top:10px; }
+  .perks h3 { font-family:var(--sans); font-size:16px; font-weight:600; color:#fff; margin-bottom:8px; }
+  .perks ul { margin:0; padding:0 0 0 18px; }
+  .perks li { padding:5px 0; }
+  .perks .small { font-size:14px; color:#94a9b9; margin-top:14px; }
+
+  .areas ul { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:10px; }
+  .areas li { border:1px solid var(--line); background:var(--white); border-radius:999px; padding:8px 16px; font-size:16px; }
+  .areas li.home { border-color:var(--copper); color:var(--copper-dk); font-weight:600; }
+
+  .contact { background:var(--white); border-top:1px solid var(--line); }
+  .contact .wrap { display:grid; grid-template-columns:1fr 1fr; gap:72px; }
+  .contact h2 { font-size:clamp(42px,5.4vw,72px); }
+  .contact .lede { color:var(--steel); font-size:18px; margin:18px 0 28px; max-width:42ch; }
+  .contact address { font-style:normal; font-size:18px; line-height:1.9; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-family:var(--cond); font-weight:700; font-size:34px; padding-bottom:10px; }
+  th, td { text-align:left; padding:13px 0; border-bottom:1px solid var(--line); font-weight:400; }
+  tr.is-today th, tr.is-today td { font-weight:700; }
+  tr.is-today th::after { content:"Today"; margin-left:10px; font-size:12px; font-weight:600; background:var(--ok); color:var(--ok-ink); padding:2px 8px; border-radius:999px; vertical-align:2px; }
+
+  footer { background:#0b1926; color:#9fb1bf; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#dbe5ec; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .contact .wrap { grid-template-columns:1fr; gap:36px; }
+    .trades { grid-template-columns:1fr 1fr; }
+    .plans { grid-template-columns:1fr 1fr; }
+    .perks { grid-column:1 / -1; }
+    .creds dl { grid-template-columns:1fr 1fr; }
+    .creds div:nth-child(3) { border-left:0; padding-left:0; }
+    .creds div:nth-child(n+3) { border-top:1px solid var(--line); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:64px; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 0; }
+    .hero .lede { font-size:18px; }
+    .pipe { margin-top:36px; }
+    section { padding:68px 0; }
+    .trades, .plans { grid-template-columns:1fr; }
+    .creds dl { grid-template-columns:1fr; }
+    .creds div, .creds div:nth-child(3) { border-left:0; padding:18px 0; }
+    .creds div + div { border-top:1px solid var(--line); }
+    .mbar { display:grid; grid-template-columns:1.4fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -10px 30px -16px rgba(18,38,58,.4); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+    .pipe .run { stroke-dashoffset:0; }
+    .pipe .fit, .pipe .tag { opacity:1; }
+    .pipe .flow { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for Kellermeier Plumbing, Heating and Cooling. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kellermeier home"><b>Kellermeier</b><span>Plumbing, Heating &amp; Cooling</span></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#membership">Membership</a>
+      <a href="#areas">Service areas</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:+16168665134"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(616) 866-5134</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Plumbing, heating and cooling for West Michigan homes since 1996.</h1>
+        <p class="lede">A Rockford team that is upfront and honest, sets clear expectations before the work starts, and does it right. No bait pricing.</p>
+        <div class="row">
+          <a class="btn btn-copper" href="tel:+16168665134"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (616) 866-5134</a>
+          <a class="btn btn-line" href="#services">See what we fix</a>
+        </div>
+      </div>
+      <aside class="card" aria-labelledby="today-h">
+        <h2 id="today-h">Office today</h2>
+        <span class="status" id="status">Office hours</span>
+        <p class="hrs" id="hrs">7:30 am to 4:30 pm</p>
+        <p class="note" id="note">Monday to Friday</p>
+        <hr>
+        <address>10732 Northland Dr NE<br>Rockford, MI 49341<br><a href="mailto:info@kellermeierplumbing.com">info@kellermeierplumbing.com</a></address>
+      </aside>
+    </div>
+    <svg class="pipe" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="run" pathLength="1" d="M10 90 H300 Q320 90 320 70 V40 Q320 20 340 20 H690 Q710 20 710 40 V70 Q710 90 730 90 H1110 Q1130 90 1130 70 V30"/>
+      <path class="flow" pathLength="1" d="M10 90 H300 Q320 90 320 70 V40 Q320 20 340 20 H690 Q710 20 710 40 V70 Q710 90 730 90 H1110 Q1130 90 1130 70 V30"/>
+      <rect class="fit" x="312" y="52" width="16" height="10" rx="2" style="animation-delay:.9s"/>
+      <rect class="fit" x="702" y="52" width="16" height="10" rx="2" style="animation-delay:1.6s"/>
+      <rect class="fit" x="1118" y="18" width="24" height="14" rx="3" style="animation-delay:2.4s"/>
+    </svg>
+  </section>
+
+  <div class="creds">
+    <div class="wrap">
+      <dl>
+        <div><dt>Since 1996</dt><dd>Serving West Michigan homeowners</dd></div>
+        <div><dt>Licensed</dt><dd>To test, repair and install residential and commercial plumbing</dd></div>
+        <div><dt>Bonded and insured</dt><dd>With a service guarantee</dd></div>
+        <div><dt>BBB accredited</dt><dd>A+ rating</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="svc-h">Three trades, one crew to call</h2>
+        <p>Water, heat and air all run through the same house. Kellermeier handles all three, from a dripping disposal to a full boiler replacement.</p>
+      </div>
+      <div class="trades">
+        <div class="trade">
+          <h3>Plumbing</h3>
+          <ul>
+            <li>Plumbing repair and installation</li>
+            <li>Water heaters</li>
+            <li>Drain cleaning</li>
+            <li>Sewer lines</li>
+            <li>Septic system maintenance</li>
+            <li>Garbage disposals</li>
+            <li>Water softening</li>
+            <li>Water treatment and testing</li>
+            <li>Backflow testing</li>
+            <li>New construction and remodeling</li>
+          </ul>
+        </div>
+        <div class="trade heat">
+          <h3>Heating</h3>
+          <ul>
+            <li>Heating repair</li>
+            <li>Heating replacement</li>
+            <li>Boilers</li>
+            <li>Heating preventative maintenance</li>
+            <li>New construction</li>
+          </ul>
+        </div>
+        <div class="trade cool">
+          <h3>Cooling</h3>
+          <ul>
+            <li>AC repair</li>
+            <li>AC replacement</li>
+            <li>Cooling preventative maintenance</li>
+            <li>New construction</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="member" id="membership" aria-labelledby="mem-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="mem-h">Service Membership</h2>
+        <p>Keep your home running smoothly year-round. One monthly plan covers plumbing, heating and cooling check-ups, billed monthly until you cancel.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Tank option</h3>
+          <p class="price">$19.99<small> / month</small></p>
+          <p>Includes an annual flush of a tank-type water heater.</p>
+        </div>
+        <div class="plan">
+          <h3>Tankless option</h3>
+          <p class="price">$27.99<small> / month</small></p>
+          <p>Includes an annual flush of one tankless water heater.</p>
+        </div>
+        <div class="perks">
+          <h3>Both plans include</h3>
+          <ul>
+            <li>Priority service during regular business hours</li>
+            <li>Full HVAC system evaluation twice a year</li>
+            <li>Annual whole-house plumbing inspection</li>
+            <li>Annual water quality test</li>
+            <li>$100 off the plumbing trip charge</li>
+            <li>$49.99 HVAC diagnostic fee (normally $105)</li>
+            <li>10% off HVAC service and repairs (not installation)</li>
+            <li>1-year labor warranty on all service items</li>
+          </ul>
+          <p class="small">Residential only. Drain cleaning is not included, nor are failed items from repairs you declined.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="area-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="area-h">Where the trucks go</h2>
+        <p>Based on Northland Drive in Rockford and working across the Grand Rapids area.</p>
+      </div>
+      <ul>
+        <li>Ada</li><li>Allendale</li><li>Belding</li><li>Belmont</li><li>Cascade</li><li>Cedar Springs</li>
+        <li>Comstock Park</li><li>Forest Hills</li><li>Grand Rapids</li><li>Grandville</li><li>Greenville</li>
+        <li>Hudsonville</li><li>Kentwood</li><li class="home">Rockford</li><li>Sparta</li><li>Standale</li><li>Walker</li><li>Wyoming</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <div class="wrap">
+      <div>
+        <h2 id="con-h">Call the office</h2>
+        <p class="lede">Tell us what is leaking, not heating or not cooling, and the team will set clear expectations before any work starts.</p>
+        <address>
+          <a href="tel:+16168665134">(616) 866-5134</a><br>
+          <a href="mailto:info@kellermeierplumbing.com">info@kellermeierplumbing.com</a><br>
+          10732 Northland Dr NE, Rockford, MI 49341
+        </address>
+        <div class="row" style="margin-top:28px">
+          <a class="btn btn-copper" href="tel:+16168665134">Call now</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=10732+Northland+Dr+NE+Rockford+MI+49341" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <table>
+        <caption>Office hours</caption>
+        <tbody id="week">
+          <tr data-d="1"><th scope="row">Monday</th><td>7:30 am to 4:30 pm</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>7:30 am to 4:30 pm</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>7:30 am to 4:30 pm</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>7:30 am to 4:30 pm</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>7:30 am to 4:30 pm</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>Closed</td></tr>
+          <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content from kellermeierphc.com, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+16168665134">(616) 866-5134</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-copper" href="tel:+16168665134">Call (616) 866-5134</a>
+  <a class="btn btn-line" href="mailto:info@kellermeierplumbing.com">Email</a>
+</div>
+
+<script>
+(function () {
+  // Office hours in Rockford's own time zone, so the status is right for every visitor.
+  var p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone:'America/Detroit', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23' })
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var mins = (+p.hour % 24) * 60 + +p.minute;
+  var weekday = day >= 1 && day <= 5;
+  var open = weekday && mins >= 450 && mins < 990;
+  var s = document.getElementById('status');
+  s.textContent = open ? 'Open now' : 'Closed now';
+  if (open) s.classList.add('open');
+  document.getElementById('hrs').textContent = weekday ? '7:30 am to 4:30 pm' : 'Closed today';
+  document.getElementById('note').textContent = open ? 'Closes at 4:30 pm' : (weekday && mins < 450 ? 'Opens at 7:30 am' : 'Opens Monday to Friday at 7:30 am');
+  var row = document.querySelector('#week tr[data-d="' + day + '"]');
+  if (row) row.classList.add('is-today');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Drayton Dental, Drayton ON: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of Drayton Dental.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f7faf9; --white:#fff; --line:#d6e0dc; --sky:#e1eef5;
+    --ink:#17231f; --muted:#52615a; --pine:#1f4a3c; --pine-dk:#143328; --sun:#f2c440; --sun-ink:#5a4300;
+    --disp:"Bricolage Grotesque", "Trebuchet MS", sans-serif;
+    --sans:"Figtree", "Segoe UI", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--sans); color:var(--ink); background:var(--bg); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline:2px solid var(--pine); outline-offset:3px; }
+  h1, h2, h3 { margin:0; font-family:var(--disp); font-weight:700; line-height:1.02; letter-spacing:-.02em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:var(--pine-dk); color:#cfe0d8; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(247,250,249,.95); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-family:var(--disp); font-weight:700; font-size:22px; letter-spacing:-.02em; }
+  .brand svg { width:30px; height:30px; color:var(--pine); }
+  nav { display:flex; align-items:center; gap:24px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 20px; border-radius:999px; font:600 15px var(--sans); text-decoration:none; border:1.5px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-pine, nav .btn { background:var(--pine); color:#fff; }
+  .btn-pine:hover, nav .btn:hover { background:var(--pine-dk); color:#fff; text-decoration:none; }
+  .btn-line { border-color:var(--line); background:var(--white); color:var(--ink); }
+  .btn-line:hover { border-color:var(--pine); }
+
+  .hero { padding:72px 0 64px; }
+  .hero .wrap { display:grid; grid-template-columns:1.2fr 1fr; gap:64px; align-items:start; }
+  .hero h1 { font-size:clamp(46px,6.4vw,86px); }
+  .hero .lede { font-size:20px; color:var(--muted); max-width:44ch; margin:22px 0 0; }
+
+  /* Signature moment: today's hours drawn on a ruler, with a sun marking the time now */
+  .day { margin-top:40px; }
+  .day .say { font-weight:600; font-size:18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .pill { font-size:13px; font-weight:600; border-radius:999px; padding:3px 11px; background:var(--sky); color:var(--muted); }
+  .pill.open { background:var(--pine); color:#fff; }
+  .ruler { position:relative; height:46px; margin-top:16px; border-radius:10px; background:repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px calc(100% / 12)) , var(--white); border:1px solid var(--line); }
+  .band { position:absolute; top:6px; bottom:6px; border-radius:7px; background:var(--pine); transform-origin:left; transform:scaleX(0); animation:grow 1.3s var(--ease) .3s forwards; }
+  .now { position:absolute; top:-9px; width:22px; height:22px; margin-left:-11px; border-radius:50%; background:var(--sun); box-shadow:0 0 0 4px var(--bg); opacity:0; animation:rise .7s var(--ease) 1.5s forwards; }
+  .now::after { content:""; position:absolute; left:10px; top:22px; width:2px; height:33px; background:var(--sun-ink); }
+  .ticks { display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-top:8px; font-variant-numeric:tabular-nums; }
+  @keyframes grow { to { transform:scaleX(1); } }
+  @keyframes rise { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:none; } }
+
+  .ask { background:var(--white); border:1px solid var(--line); border-radius:22px; padding:30px; }
+  .ask h2 { font-size:30px; }
+  .ask > p { color:var(--muted); margin-top:6px; font-size:15px; }
+  .ask form { display:grid; gap:16px; margin-top:22px; }
+  .ask label, .ask legend { font-weight:600; font-size:15px; }
+  .ask input[type=text], .ask input[type=tel] { display:block; width:100%; margin-top:6px; font:16px var(--sans); padding:12px 14px; border:1.5px solid var(--line); border-radius:12px; background:var(--bg); color:var(--ink); }
+  .ask input:focus { border-color:var(--pine); }
+  .ask fieldset { border:0; padding:0; margin:0; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  .chips label { font-weight:500; }
+  .chips input { position:absolute; opacity:0; width:1px; height:1px; }
+  .chips span { display:inline-block; padding:8px 16px; border:1.5px solid var(--line); border-radius:999px; cursor:pointer; transition:background .15s, border-color .15s; }
+  .chips input:checked + span { background:var(--pine); border-color:var(--pine); color:#fff; }
+  .chips input:focus-visible + span { outline:2px solid var(--pine); outline-offset:2px; }
+  .ask .done { display:none; background:var(--sky); border-radius:14px; padding:18px; }
+  .ask.sent form { display:none; }
+  .ask.sent .done { display:block; }
+  .ask .fine { font-size:13px; color:var(--muted); }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(38px,4.8vw,62px); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .services { background:var(--white); border-block:1px solid var(--line); }
+  .groups { display:grid; grid-template-columns:repeat(4,1fr); gap:36px; }
+  .group h3 { font-size:24px; padding-bottom:12px; border-bottom:2px solid var(--pine); }
+  .group ul { list-style:none; margin:0; padding:0; }
+  .group li { padding:10px 0; border-bottom:1px solid var(--line); }
+
+  .docs { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .doc { border-top:2px solid var(--ink); padding-top:18px; }
+  .doc h3 { font-size:34px; }
+  .doc p { color:var(--muted); margin-top:6px; }
+
+  .reviews { background:var(--pine); color:#e5efea; }
+  .reviews h2 { color:#fff; }
+  .reviews .head p { color:#b7cfc4; }
+  .head .score { font-family:var(--disp); font-size:clamp(80px,10vw,132px); line-height:.9; color:var(--sun); font-weight:700; }
+  .quotes { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .quotes figure { margin:0; border:1px solid #356552; border-radius:18px; padding:24px; }
+  .quotes blockquote { margin:0; font-size:18px; color:#fff; }
+  .quotes figcaption { margin-top:14px; font-size:14px; color:#b7cfc4; }
+
+  .care { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .care article { background:var(--white); border:1px solid var(--line); border-radius:22px; padding:30px; }
+  .care h3 { font-size:28px; }
+  .care p { color:var(--muted); margin-top:10px; }
+  .care .btn { margin-top:20px; }
+
+  .visit { background:var(--white); border-top:1px solid var(--line); }
+  .visit .wrap { display:grid; grid-template-columns:1fr 1fr; gap:72px; }
+  .visit h2 { font-size:clamp(38px,4.8vw,62px); }
+  .visit address { font-style:normal; font-size:18px; line-height:1.85; margin-top:22px; }
+  .visit .towns { color:var(--muted); font-size:15px; margin-top:24px; max-width:52ch; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  caption { text-align:left; font-family:var(--disp); font-weight:700; font-size:30px; padding-bottom:10px; }
+  th, td { text-align:left; padding:13px 0; border-bottom:1px solid var(--line); font-weight:400; }
+  tr.is-today th, tr.is-today td { font-weight:700; }
+  tr.is-today th::after { content:"Today"; margin-left:10px; font-size:12px; font-weight:600; background:var(--sun); color:var(--sun-ink); padding:2px 8px; border-radius:999px; vertical-align:2px; }
+
+  footer { background:var(--pine-dk); color:#a9c2b7; font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#e5efea; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .visit .wrap { grid-template-columns:1fr; gap:36px; }
+    .groups { grid-template-columns:1fr 1fr; }
+    .quotes { grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding:44px 0 56px; }
+    .hero .lede { font-size:18px; }
+    .ask { padding:22px; }
+    section { padding:68px 0; }
+    .groups, .quotes, .docs, .care { grid-template-columns:1fr; }
+    .ticks span:nth-child(even) { visibility:hidden; }
+    .mbar { display:grid; grid-template-columns:1.3fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--white); border-top:1px solid var(--line); box-shadow:0 -10px 30px -16px rgba(20,51,40,.4); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+    .band { transform:none; }
+    .now { opacity:1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for Drayton Dental. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M9 4c-4 0-6 3-6 7 0 5 2 7 3 12 .6 3 1.6 5 3 5s2-2 2.6-5c.4-2 1.2-3 2.4-3s2 1 2.4 3c.6 3 1.2 5 2.6 5s2.4-2 3-5c1-5 3-7 3-12 0-4-2-7-6-7-2.5 0-3.5 1.2-5 1.2S11.5 4 9 4Z"/></svg>Drayton Dental</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#dentists">Dentists</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours and directions</a>
+      <a class="btn" href="tel:+15196383800">519-638-3800</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Family dentist in Drayton. Request a time in 30 seconds.</h1>
+        <p class="lede">A family-focused office for cleanings, fillings and check-ups, with cosmetic and advanced care under the same roof. Now accepting patients covered by the Canadian Dental Care Plan.</p>
+        <div class="day" aria-live="polite">
+          <p class="say"><span class="pill" id="pill">Hours</span><span id="say">Monday to Thursday 9 am to 4:30 pm, Friday 9 am to 2 pm</span></p>
+          <div class="ruler" aria-hidden="true"><div class="band" id="band" style="left:16.667%;width:62.5%"></div><div class="now" id="now" hidden></div></div>
+          <div class="ticks" aria-hidden="true"><span>7</span><span>9</span><span>11</span><span>1</span><span>3</span><span>5</span><span>7 pm</span></div>
+        </div>
+      </div>
+
+      <aside class="ask" id="request" aria-labelledby="ask-h">
+        <h2 id="ask-h">Request an appointment</h2>
+        <p>Three questions. The front desk calls you back to confirm a time.</p>
+        <form id="form" novalidate>
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+          <fieldset>
+            <legend>Best time for you</legend>
+            <div class="chips">
+              <label><input type="radio" name="when" value="morning" checked><span>Morning</span></label>
+              <label><input type="radio" name="when" value="afternoon"><span>Afternoon</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Are you in pain right now?</legend>
+            <div class="chips">
+              <label><input type="radio" name="pain" value="no" checked><span>No</span></label>
+              <label><input type="radio" name="pain" value="yes"><span>Yes</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn-pine" type="submit">Send request</button>
+          <p class="fine" id="err" role="alert"></p>
+        </form>
+        <div class="done" role="status">
+          <p><strong>Request ready.</strong> This is a preview, so nothing was sent. On the live site this goes straight to the front desk.</p>
+          <p id="pain-note" class="fine" style="margin-top:8px" hidden>In pain? Call 519-638-3800 now. The office keeps time open every day for urgent cases.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="svc-h">Care for every age in the house</h2>
+        <p>From a child's first appointment to implants and dentures, all at one office on Andrews Drive.</p>
+      </div>
+      <div class="groups">
+        <div class="group"><h3>General</h3><ul>
+          <li>Teeth cleanings</li><li>Composite fillings</li><li>Dental bonding</li><li>Crowns and bridges</li><li>Root canal</li><li>Extractions</li><li>Dental implants</li><li>Dentures</li>
+        </ul></div>
+        <div class="group"><h3>Children</h3><ul>
+          <li>Child's first appointment</li><li>Teeth cleaning for kids</li><li>Fluoride treatment</li><li>Pediatric treatment and education</li><li>Orthodontics for teens</li>
+        </ul></div>
+        <div class="group"><h3>Cosmetic</h3><ul>
+          <li>Teeth whitening</li><li>Dental veneers</li><li>Invisalign</li><li>Orthodontics</li>
+        </ul></div>
+        <div class="group"><h3>Also</h3><ul>
+          <li>Wisdom teeth extraction</li><li>Nitrous sedation</li><li>Oral cancer screening</li><li>TMJ therapy</li><li>Tooth sensitivity treatment</li><li>Sports guards</li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dentists" aria-labelledby="doc-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="doc-h">Your dentists</h2>
+        <p>Two dentists and a front desk patients mention by name.</p>
+      </div>
+      <div class="docs">
+        <div class="doc"><h3>Dr. Joonsuk Mang</h3><p>DDS</p></div>
+        <div class="doc"><h3>Dr. Mohammed Wardah</h3><p>BDS</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="score">4.9</p>
+          <h2 id="rev-h">from 64 Google reviews</h2>
+        </div>
+        <p>A few of them, in patients' own words. Nervous patients and people who had been away from the dentist for years come up more than once.</p>
+      </div>
+      <div class="quotes">
+        <figure><blockquote>"Never have I had such a positive experience at a dental office."</blockquote><figcaption>D Rouleau</figcaption></figure>
+        <figure><blockquote>"They listened, they were able to deal with my issues, and gave me a completely pain free appointment."</blockquote><figcaption>Steven Lindenschmidt</figcaption></figure>
+        <figure><blockquote>"My first appointment with Drayton Dental was excellent."</blockquote><figcaption>Erica McManus</figcaption></figure>
+        <figure><blockquote>"Friendly, caring and very professional."</blockquote><figcaption>Chris</figcaption></figure>
+        <figure><blockquote>"I highly recommend this place. Pamela is always pleasant, accommodating, and easy to talk to."</blockquote><figcaption>Gem</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Emergencies and the Canadian Dental Care Plan">
+    <div class="wrap care">
+      <article>
+        <h3>Toothache or broken tooth?</h3>
+        <p>Dental emergencies are rare, but they come at the worst times. The office sets time aside every day for urgent cases. Call right away and the team will work to sort it out as soon as possible.</p>
+        <a class="btn btn-pine" href="tel:+15196383800">Call 519-638-3800</a>
+      </article>
+      <article>
+        <h3>Canadian Dental Care Plan</h3>
+        <p>Drayton Dental is enrolled with Sun Life to accept patients covered by the CDCP, to make care easier to afford for eligible Canadian residents. Call to ask whether you qualify.</p>
+        <a class="btn btn-line" href="tel:+15196383800">Ask about CDCP</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="vis-h">
+    <div class="wrap">
+      <div>
+        <h2 id="vis-h">Find us in Drayton</h2>
+        <address>
+          11 Andrews Drive W<br>Drayton, ON N0G 1P0<br>
+          <a href="tel:+15196383800">519-638-3800</a><br>
+          <a href="mailto:contact@draytondentist.com">contact@draytondentist.com</a>
+        </address>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+          <a class="btn btn-pine" href="#request">Request a time</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=11+Andrews+Drive+W+Drayton+ON+N0G+1P0" target="_blank" rel="noopener">Directions</a>
+        </div>
+        <p class="towns">Patients also come from Alma, Arthur, Elora, Elmira, Fergus, Floradale, Gowanstown, Harriston, Linwood, Listowel, Milverton, Moorefield, Mount Forest, Palmerston, Petherton, Riverstown and Wallenstein.</p>
+      </div>
+      <table>
+        <caption>Office hours</caption>
+        <tbody id="week">
+          <tr data-d="1"><th scope="row">Monday</th><td>9:00 am to 4:30 pm</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>9:00 am to 4:30 pm</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>9:00 am to 4:30 pm</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>9:00 am to 4:30 pm</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>9:00 am to 2:00 pm</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>Closed</td></tr>
+          <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content and reviews from draytondentist.com, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+15196383800">519-638-3800</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-pine" href="tel:+15196383800">Call 519-638-3800</a>
+  <a class="btn btn-line" href="#request">Request</a>
+</div>
+
+<script>
+(function () {
+  // Hours in Drayton's time zone. Ruler spans 7 am to 7 pm (720 minutes).
+  var p = {};
+  new Intl.DateTimeFormat('en-CA', { timeZone:'America/Toronto', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23' })
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var mins = (+p.hour % 24) * 60 + +p.minute;
+  var close = day >= 1 && day <= 4 ? 990 : day === 5 ? 840 : 0;
+  var closeTxt = close === 840 ? '2 pm' : '4:30 pm';
+  var pill = document.getElementById('pill'), say = document.getElementById('say'), band = document.getElementById('band'), now = document.getElementById('now');
+  if (!close) {
+    pill.textContent = 'Closed today';
+    say.textContent = 'Monday hours: 9 am to 4:30 pm';
+    now.remove(); // weekend: show Monday on the ruler, no time marker
+  } else {
+    band.style.width = ((close - 540) / 720 * 100) + '%';
+    var open = mins >= 540 && mins < close;
+    pill.textContent = open ? 'Open now' : 'Closed now';
+    if (open) pill.classList.add('open');
+    say.textContent = open ? 'Until ' + closeTxt + ' today' : (mins < 540 ? 'Opens at 9 am, until ' + closeTxt : (day === 5 ? 'Opens Monday at 9 am' : 'Opens tomorrow at 9 am'));
+  }
+  if (mins >= 420 && mins <= 1140) { now.style.left = ((mins - 420) / 720 * 100) + '%'; now.hidden = false; }
+  var row = document.querySelector('#week tr[data-d="' + day + '"]');
+  if (row) row.classList.add('is-today');
+
+  var box = document.getElementById('request'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.elements.name.value.trim() || form.elements.phone.value.replace(/\D/g, '').length < 10) {
+      err.textContent = 'Add your name and a 10-digit phone number so the office can call you back.';
+      return;
+    }
+    document.getElementById('pain-note').hidden = form.elements.pain.value !== 'yes';
+    box.classList.add('sent');
+  });
+})();
+</script>
+</body>
+</html>

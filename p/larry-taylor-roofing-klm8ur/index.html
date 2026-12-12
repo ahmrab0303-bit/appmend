@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Larry Taylor Roofing, Newquay Cornwall: concept preview</title>
+<meta name="description" content="Concept preview by AppMend. Not the official website of Larry Taylor Roofing Ltd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --slate:#283038; --slate-2:#323b45; --slate-3:#45505b; --lead:#9ba4ad; --mortar:#eef0ee; --white:#fff;
+    --ink:#1d2329; --muted:#56616b; --line:#d3d8db; --lichen:#d6c14a; --lichen-dk:#a8951f;
+    --font:"Archivo", "Arial", sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; font:17px/1.6 var(--font); color:var(--ink); background:var(--mortar); overflow-x:hidden; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline:2px solid var(--lichen); outline-offset:3px; }
+  h1, h2, h3 { margin:0; font-weight:850; font-stretch:118%; line-height:.95; letter-spacing:-.02em; text-wrap:balance; }
+  p { margin:0; }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 28px; }
+
+  .preview { background:#1a2026; color:#c4ccd3; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:20; background:rgba(40,48,56,.97); color:#fff; border-bottom:1px solid var(--slate-3); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:20px; }
+  .brand { text-decoration:none; line-height:1.05; }
+  .brand b { display:block; font-weight:850; font-stretch:122%; font-size:21px; letter-spacing:-.01em; }
+  .brand span { font-size:12.5px; color:var(--lead); font-stretch:100%; }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+  nav a { text-decoration:none; color:#c4ccd3; }
+  nav a:hover { color:#fff; text-decoration:underline; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 22px; border-radius:3px; font:700 15px var(--font); font-stretch:108%; text-decoration:none; border:2px solid transparent; cursor:pointer; transition:background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn-lichen, nav .btn { background:var(--lichen); color:var(--slate); }
+  .btn-lichen:hover, nav .btn:hover { background:#e6d265; text-decoration:none; color:var(--slate); }
+  .btn-ghost { border-color:var(--slate-3); color:#fff; }
+  .btn-ghost:hover { border-color:#fff; }
+  .btn-dark { background:var(--slate); color:#fff; }
+  .btn-dark:hover { background:var(--ink); }
+
+  .hero { background:var(--slate); color:#fff; padding:72px 0 0; overflow:hidden; }
+  .hero .wrap { display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:end; }
+  .hero h1 { font-size:clamp(50px,7.2vw,104px); }
+  .hero .lede { font-size:20px; color:#c4ccd3; max-width:42ch; margin:24px 0 32px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+  .hero .row { padding-bottom:72px; }
+
+  /* Signature moment: a roof of slates laid course by course, eaves first */
+  .roof { position:relative; align-self:stretch; min-height:420px; }
+  .courses { position:absolute; inset:auto 0 0 0; display:grid; gap:5px; }
+  .course { display:flex; gap:5px; }
+  .course:nth-child(even) { margin-left:-34px; }
+  .s { flex:none; width:64px; height:44px; border-radius:2px 2px 4px 4px; background:var(--c, #4a5560); box-shadow:inset 0 -3px 0 rgba(0,0,0,.18); opacity:0; transform:translateY(-14px); animation:lay .5s var(--ease) forwards; animation-delay:calc(var(--r) * 170ms + var(--i) * 24ms + 200ms); }
+  .s.lichen { background:radial-gradient(circle at 30% 60%, var(--lichen) 0 7px, transparent 8px), var(--c, #4a5560); }
+  .ridge { position:absolute; left:0; right:0; top:0; height:10px; background:var(--slate-3); border-radius:3px; opacity:0; animation:fade .6s var(--ease) forwards; animation-delay:1.5s; }
+  @keyframes lay { to { opacity:1; transform:none; } }
+  @keyframes fade { to { opacity:1; } }
+
+  .facts { background:var(--slate-2); color:#e6eaed; }
+  .facts dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; }
+  .facts div { padding:24px 22px; border-left:1px solid var(--slate-3); }
+  .facts div:first-child { border-left:0; padding-left:0; }
+  .facts dt { font-weight:800; font-stretch:115%; font-size:20px; color:#fff; }
+  .facts dd { margin:4px 0 0; color:var(--lead); font-size:15px; }
+
+  section { padding:96px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:end; margin-bottom:48px; }
+  .head h2 { font-size:clamp(40px,5.2vw,70px); }
+  .head p { color:var(--muted); font-size:18px; max-width:50ch; }
+
+  .jobs { display:grid; grid-template-columns:repeat(3,1fr); border-top:2px solid var(--ink); }
+  .job { padding:26px 24px 30px 0; border-bottom:1px solid var(--line); }
+  .job:not(:nth-child(3n+1)) { padding-left:24px; border-left:1px solid var(--line); }
+  .job h3 { font-size:26px; font-stretch:110%; }
+  .job p { color:var(--muted); margin-top:8px; font-size:16px; }
+
+  .man { background:var(--white); border-block:1px solid var(--line); }
+  .man .wrap { display:grid; grid-template-columns:1.1fr 1fr; gap:72px; align-items:start; }
+  .man blockquote { margin:0; font-weight:800; font-stretch:112%; font-size:clamp(32px,3.8vw,50px); line-height:1.05; letter-spacing:-.02em; }
+  .man .src { margin-top:16px; color:var(--muted); font-size:15px; }
+  .man ul { list-style:none; margin:0; padding:0; }
+  .man li { padding:16px 0; border-bottom:1px solid var(--line); }
+  .man li:first-child { border-top:1px solid var(--line); }
+  .man li b { display:block; }
+  .man li span { color:var(--muted); font-size:15px; }
+
+  .quote { background:var(--slate); color:#e6eaed; }
+  .quote .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:72px; align-items:start; }
+  .quote h2 { font-size:clamp(40px,5.2vw,70px); color:#fff; }
+  .quote .lede { color:#c4ccd3; font-size:18px; margin:20px 0 28px; max-width:40ch; }
+  .quote address { font-style:normal; font-size:18px; line-height:1.9; }
+  .quote address a { color:#fff; }
+  form { display:grid; grid-template-columns:1fr 1fr; gap:16px; background:var(--slate-2); padding:30px; border-radius:4px; }
+  form .full { grid-column:1 / -1; }
+  form label { font-weight:600; font-size:15px; color:#fff; }
+  form input, form select, form textarea { display:block; width:100%; margin-top:6px; font:16px var(--font); padding:12px 14px; border:1.5px solid var(--slate-3); border-radius:3px; background:var(--slate); color:#fff; }
+  form input:focus, form select:focus, form textarea:focus { border-color:var(--lichen); }
+  form textarea { min-height:110px; resize:vertical; }
+  form .fine { font-size:13px; color:var(--lead); }
+  .sent { display:none; background:var(--slate-2); border-left:4px solid var(--lichen); padding:24px; }
+  .quote.done form { display:none; }
+  .quote.done .sent { display:block; }
+
+  footer { background:#1a2026; color:var(--lead); font-size:14px; padding:28px 0 34px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:#e6eaed; }
+
+  .mbar { display:none; }
+
+  @media (max-width:980px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .head, .man .wrap, .quote .wrap { grid-template-columns:1fr; gap:36px; }
+    .hero .row { padding-bottom:0; }
+    .roof { min-height:300px; }
+    .jobs { grid-template-columns:1fr 1fr; }
+    .job, .job:not(:nth-child(3n+1)) { padding:24px 20px 26px 0; border-left:0; }
+    .job:nth-child(even) { padding-left:20px; border-left:1px solid var(--line); }
+    .facts dl { grid-template-columns:1fr 1fr; }
+    .facts div:nth-child(3) { border-left:0; padding-left:0; }
+    .facts div:nth-child(n+3) { border-top:1px solid var(--slate-3); }
+  }
+  @media (max-width:640px) {
+    body { font-size:16px; padding-bottom:78px; }
+    .wrap { padding:0 20px; }
+    header .wrap { height:62px; }
+    nav .btn { display:none; }
+    .hero { padding-top:44px; }
+    .hero .lede { font-size:18px; }
+    .roof { min-height:240px; }
+    .s { width:52px; height:36px; }
+    .course:nth-child(even) { margin-left:-28px; }
+    section { padding:68px 0; }
+    .jobs { grid-template-columns:1fr; }
+    .job, .job:nth-child(even) { padding:22px 0; border-left:0; }
+    .facts dl { grid-template-columns:1fr; }
+    .facts div, .facts div:nth-child(3) { border-left:0; padding:16px 0; }
+    .facts div + div { border-top:1px solid var(--slate-3); }
+    form { grid-template-columns:1fr; padding:22px; }
+    .mbar { display:grid; grid-template-columns:1.4fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:var(--slate); border-top:1px solid var(--slate-3); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+    .s, .ridge { opacity:1; transform:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview" role="note">Concept preview made by AppMend for Larry Taylor Roofing. This is not the official website.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Larry Taylor Roofing</b><span>Roofing, tiling and slating, Newquay</span></a>
+    <nav aria-label="Main">
+      <a href="#work">What we do</a>
+      <a href="#about">About Larry</a>
+      <a href="#quote">Free quote</a>
+      <a class="btn" href="tel:+447977222189"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>07977 222 189</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Cornwall roofer. Free quotes on any job.</h1>
+        <p class="lede">A family-run roofing firm in Newquay for over 35 years. From a few slipped slates to a full renovation, Larry Taylor oversees every job himself.</p>
+        <div class="row">
+          <a class="btn btn-lichen" href="tel:+447977222189"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 07977 222 189</a>
+          <a class="btn btn-ghost" href="#quote">Ask for a free quote</a>
+        </div>
+      </div>
+      <div class="roof" aria-hidden="true"><div class="courses" id="courses"><div class="ridge"></div></div></div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <dl>
+        <div><dt>Over 35 years</dt><dd>Family-run, based in Newquay</dd></div>
+        <div><dt>All of Cornwall</dt><dd>Every area of the county covered</dd></div>
+        <div><dt>FSB member</dt><dd>Federation of Small Businesses</dd></div>
+        <div><dt>Confederation of Builders</dt><dd>Member</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="work-h">Pitched roofs, flat roofs and everything that keeps the rain out</h2>
+        <p>Specialists in pitched and GRP flat roofs, with a trained team for the lead, chimneys and gutters around them.</p>
+      </div>
+      <div class="jobs">
+        <div class="job"><h3>Slating and tiling</h3><p>New roofs, re-roofs and slate repairs.</p></div>
+        <div class="job"><h3>GRP flat roofing</h3><p>Fibreglass flat roofs. In their words: the optimum product for your roof.</p></div>
+        <div class="job"><h3>Lead work</h3><p>All aspects of lead work.</p></div>
+        <div class="job"><h3>Chimney repairs</h3><p>Chimney repair work.</p></div>
+        <div class="job"><h3>Velux windows</h3><p>Velux roof window installation.</p></div>
+        <div class="job"><h3>Vertical slate hanging</h3><p>Slate hung on walls and gables.</p></div>
+        <div class="job"><h3>Gutters and fascias</h3><p>Gutters, fascias and box gutters.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="man" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div>
+        <h2 id="about-h" style="font-size:clamp(40px,5.2vw,70px);margin-bottom:28px">Every job overseen by Larry himself</h2>
+        <blockquote>"Solid work overhead."</blockquote>
+        <p class="src">Larry Taylor Roofing Ltd</p>
+      </div>
+      <ul>
+        <li><b>Larry oversees every job</b><span>A professional, friendly service that aims to keep the work stress free for you.</span></li>
+        <li><b>Quotes on any of the work</b><span>Send the details and you get a quote based on what you asked for.</span></li>
+        <li><b>Card payments</b><span>Most major credit cards accepted.</span></li>
+        <li><b>Based in Newquay</b><span>Newquay, Cornwall, TR7 1RY.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-h">
+    <div class="wrap">
+      <div>
+        <h2 id="quote-h">Free quote</h2>
+        <p class="lede">Tell us where the property is and what the roof needs. Or ring 07977 222 189.</p>
+        <address>
+          <a href="tel:+447977222189">07977 222 189</a><br>
+          <a href="mailto:info@larrytaylorroofingltd.co.uk">info@larrytaylorroofingltd.co.uk</a><br>
+          Newquay, Cornwall, TR7 1RY
+        </address>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label>Your name<input type="text" name="fullname" autocomplete="name" required></label>
+          <label>Phone<input type="tel" name="tel" autocomplete="tel" required></label>
+          <label class="full">Property address or town<input type="text" name="where" autocomplete="street-address" required></label>
+          <label class="full">What needs doing
+            <select name="job">
+              <option>Slate or tile repair</option>
+              <option>New roof or re-roof</option>
+              <option>GRP flat roof</option>
+              <option>Lead work</option>
+              <option>Chimney repair</option>
+              <option>Velux window</option>
+              <option>Vertical slate hanging</option>
+              <option>Gutters and fascias</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="full">Anything else we should know<textarea name="msg"></textarea></label>
+          <div class="full row"><button class="btn btn-lichen" type="submit">Send quote request</button></div>
+          <p class="full fine" id="err" role="alert"></p>
+        </form>
+        <div class="sent" role="status">
+          <p><strong>Request ready.</strong> This is a preview, so nothing was sent. On the live site it goes to Larry, who comes back with a quote.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Content from larrytaylorroofingltd.co.uk, December 2026. Concept preview by AppMend, not the official website.</p>
+    <p><a href="tel:+447977222189">07977 222 189</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-lichen" href="tel:+447977222189">Call 07977 222 189</a>
+  <a class="btn btn-ghost" href="#quote">Free quote</a>
+</div>
+
+<script>
+(function () {
+  // Build the slate roof: rows are laid from the eaves (bottom) up, like the real thing.
+  var box = document.getElementById('courses');
+  var tones = ['#3e4852', '#47525d', '#525e69', '#3a434c', '#4d5862'];
+  var rows = 7, perRow = 12;
+  for (var r = 0; r < rows; r++) {
+    var c = document.createElement('div');
+    c.className = 'course';
+    for (var i = 0; i < perRow; i++) {
+      var s = document.createElement('span');
+      s.className = 's' + ((r * 7 + i * 3) % 17 === 0 ? ' lichen' : '');
+      s.style.setProperty('--c', tones[(r * 3 + i * 2) % tones.length]);
+      s.style.setProperty('--r', rows - 1 - r);
+      s.style.setProperty('--i', i);
+      c.appendChild(s);
+    }
+    box.appendChild(c);
+  }
+
+  var sec = document.getElementById('quote'), form = document.getElementById('form'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    if (!f.fullname.value.trim() || f.tel.value.replace(/\D/g, '').length < 10 || !f.where.value.trim()) {
+      err.textContent = 'Add your name, a phone number and where the property is, so Larry can price the job.';
+      return;
+    }
+    sec.classList.add('done');
+  });
+})();
+</script>
+</body>
+</html>
